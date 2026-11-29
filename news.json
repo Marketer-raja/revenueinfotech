@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-29T13:05:07.189Z",
+  "updated": "2026-11-29T15:35:35.998Z",
   "items": [
+    {
+      "id": "n8n-1795966535997-0",
+      "title": "Government Cyber Incident Disrupts Online Benefits and Pensions Services",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-11-29T15:35:34.304Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Government Cyber Incident Disrupts Online Benefits and Pensions Services",
+        "summary": "The Department for Work and Pensions (DWP) has shut down online benefits and pensions services following what it calls a 'cyber incident.' The move, which affected millions of users, highlights concerns about cybersecurity vulnerabilities within state computer systems.",
+        "articleBody": "In an unprecedented step that underscores the seriousness of potential cyber threats to government operations, the UK's Department for Work and Pensions (DWP) took offline its critical online benefits and pension services on Thursday. This shutdown, prompted by what officials describe as a ‘serious cyber incident,’ left many recipients without access to their accounts or ability to submit required information.\n\nAccording to various experts consulted by BBC Newsnight, there is strong suspicion that hackers may have targeted these systems in an attempt to steal sensitive data. John Curry from Bath Spa University posited that when faced with such intrusions, 'the best thing to do is slam the front door shut,' referring to the DWP’s decision to halt service availability temporarily until security measures can be implemented.\n\nThe closure of these portals has caused significant distress among users who rely heavily on them for financial support and administrative tasks. Jacob Dwight, 21, a design graduate struggling financially due to missed meetings related to his Universal Credit account, expressed concerns about potential loss of income and Christmas funds. Benyamin Abdollahi, 19, faces similar anxieties over carer's allowance delays impacting both personal finances and university attendance.\n\nWhile assurances have been made that usual payments will continue despite reported delays, critics like PCS trade union point out ongoing issues with IT infrastructure investment within the DWP. The incident comes amid broader discussions around government cybersecurity standards following recent global cyber threats.",
+        "verificationNotes": "The information provided is directly from a reputable news source (BBC) which details the events surrounding the shutdown of online benefits services by the Department for Work and Pensions due to what it calls a 'cyber incident.' Experts are quoted discussing potential causes such as hacking attempts.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1795957507189-0",
       "title": "UK Government's Department for Work and Pensions Struggles with Cyber Incident",
