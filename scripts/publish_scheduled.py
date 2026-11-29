@@ -33,7 +33,35 @@ def main():
     print(f"Released {released} approved articles; {len(pending['items'])} queued.")
     if os.getenv("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as out: out.write(f"released={released}\n")
-    if released: path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+
+
+        if released:
+        published = [
+            item for item in data['items']
+            if item.get('status') == 'published'
+            and item.get('editorApproved') is True
+        ]
+
+        published.sort(
+            key=lambda item: parse(item.get('published'))
+            or datetime.min.replace(tzinfo=timezone.utc),
+            reverse=True
+        )
+
+        for index, item in enumerate(published):
+            if index == 0:
+                item['section'] = 'hero'
+            elif index <= 3:
+                item['section'] = 'brief'
+            else:
+                item['section'] = 'latest'
+
+        path.write_text(
+            json.dumps(data, ensure_ascii=False, indent=2) + '\n',
+            encoding='utf-8'
+        )
+
+    
     new=json.dumps(pending,ensure_ascii=False,indent=2)+'\n'
     if not queue.exists() or queue.read_text()!=new: queue.write_text(new)
 if __name__=='__main__':main()
