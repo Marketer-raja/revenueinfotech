@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-29T17:32:47.413Z",
+  "updated": "2026-11-29T18:20:46.655Z",
   "items": [
+    {
+      "id": "n8n-1795976446655-0",
+      "title": "Boston Scientific Reports Data Breach Exposing Personal Medical Information",
+      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-11-29T18:20:45.367Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Boston Scientific Reports Data Breach Exposing Personal Medical Information",
+        "summary": "Medical technology company Boston Scientific has notified affected individuals about a data breach resulting from a vishing attack on its cloud infrastructure.",
+        "articleBody": "In an incident that exposed sensitive personal and medical information, Boston Scientific is sending out notices to over 100,000 U.S.-based customers regarding unauthorized access of their details via social engineering techniques in the form of voice phishing (vishing). The cyberattack occurred between May 7-31, with Boston Scientific becoming aware of it on May 12. An investigation revealed that the actual breach took place on November 5.\n\nAccording to the Texas Attorney General's breach portal, the exposure included full names, physical addresses, Social Security Numbers, government-issued IDs, medical records, health insurance data, dates of birth, among other critical personal and healthcare information from approximately 118,000 individuals across multiple states. Notably, patient medical records, remote monitoring systems, connected devices, clinical case management applications were not compromised in this incident. \n\nBoston Scientific reassures no disruption occurred for its manufacturing or services during this event but recommends impacted customers use free credit reports and consider placing fraud alerts and freezes as a precautionary measure.",
+        "verificationNotes": "The news article is based on evidence provided by Boston Scientific's official statement to U.S authorities regarding the data breach.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1795973567413-0",
       "title": "AI-Driven Game Recreation Challenges Industry Norms",
