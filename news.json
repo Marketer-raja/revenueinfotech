@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-29T12:29:22.519Z",
+  "updated": "2026-11-29T13:05:07.189Z",
   "items": [
+    {
+      "id": "n8n-1795957507189-0",
+      "title": "UK Government's Department for Work and Pensions Struggles with Cyber Incident",
+      "url": "https://www.bbc.com/news/articles/cm1wrgqyq4d8o",
+      "source": "bbc.com",
+      "published": "2026-11-29T13:03:23.298Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology & Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "UK Government's Department for Work and Pensions Struggles with Cyber Incident",
+        "summary": "Following a 'cyber incident', the UK's Department for Work and Pensions (DWP) has shut down online benefits and pensions services, causing delays for millions of recipients. Experts suspect a hack, but the government maintains usual payments will continue.",
+        "articleBody": "The UK's Department for Work and Pensions (DWP) is grappling with a significant cyber incident that has forced the shutdown of online benefits and pensions services. This move, described as an 'extreme measure but also a very sensible one,' has caused delays for millions of recipients, including Jacob Dwight and Benyamin Abdollahi, who fear financial and personal consequences. Despite assurances from the government that usual payments will continue, the incident has raised concerns about the security of state computer systems and the adequacy of current cybersecurity protocols. Experts suggest that the DWP may have detected hacking activity and acted to prevent data theft. The incident highlights the ongoing challenges in maintaining the security of large, legacy systems, as highlighted by Matthew Gould, former Cabinet Office head of cyber security. While the government has not confirmed a hack, it is working with GCHQ to investigate the matter, and the DWP has assured claimants that they will not face sanctions for delays.",
+        "verificationNotes": "The information provided is based on multiple sources and expert opinions, including statements from government officials, cybersecurity experts, and affected individuals. The article does not invent information and is based on the evidence provided in the source text.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1795955362519-0",
       "title": "Can You Build a PC as Good as the PlayStation 5 Pro for the Same Price?",
