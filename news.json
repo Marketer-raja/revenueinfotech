@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-27T20:04:08.608Z",
+  "updated": "2026-11-29T12:29:22.519Z",
   "items": [
+    {
+      "id": "n8n-1795955362519-0",
+      "title": "Can You Build a PC as Good as the PlayStation 5 Pro for the Same Price?",
+      "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
+      "source": "engadget.com",
+      "published": "2026-11-29T12:29:21.234Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Gaming Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Can You Build a PC as Good as the PlayStation 5 Pro for the Same Price?",
+        "summary": "Building a PC similar to the PlayStation 5 Pro is feasible but requires careful component selection and potentially used or refurbished parts to match the console's performance at a similar cost.",
+        "articleBody": "Building a PC that matches the performance of the PlayStation 5 Pro can be done, but it requires meticulous component selection and often involves using used or refurbished parts. The PlayStation 5 Pro, priced at around $900, offers a gaming experience that can be replicated with a PC, albeit with some compromises. Key components like the CPU, GPU, and RAM need to be carefully chosen. For instance, the AMD Ryzen 5 9600X can be a good choice, but finding it used or discounted is crucial. The GPU, such as the NVIDIA GeForce RTX 3080 or AMD's Radeon RX 6800, should be considered, and it's advisable to opt for used or refurbished models to keep costs down. System RAM should be 16GB of DDR5, though it can be challenging to find at a low price. The final build can be kept under $1,000 with careful budgeting, but it may not include a controller, display, or Windows license. The Valve Steam Machine, while more expensive, offers a more compact form factor and can be a better choice for living room gaming.",
+        "verificationNotes": "The information provided is based on detailed analysis of component costs and availability, making it sufficient for the article. The article does not invent information and stays true to the original source text.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1795809848608-0",
       "title": "PS5 Black Friday Deals Offer Big Savings on Consoles, Games, and Accessories",
