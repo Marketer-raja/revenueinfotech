@@ -6,5 +6,12 @@
     "7bb1cad942f6c53e3242fba7e66c31b0c896c8e460b84c6817bcffd303afa7fc",
     "779e1a8d4dfa98f5188b6405d00eae4edd042bb0a414cf1ac905a8099da8a915"
   ],
-  "active": null
+  "active": {
+    "id": "e2aa76ead3794540b8b39b2e",
+    "keys": [
+      "f004e2fc38838729557bdb93c54abd5d6543cebec1d2b9fd25084e6765fa5492",
+      "f9575f8d936163bbc9a3829835ac294418803cd6da641a6aa6e20eff72f98f30",
+      "b27b5980b776ae518051583db35bd86365f8b88a23fb63f6aab07e5e50eb22df"
+    ]
+  }
 }
