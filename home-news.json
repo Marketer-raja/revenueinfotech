@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:12:24.487188+00:00",
+  "updated": "2026-11-29T16:55:39.930365+00:00",
   "auto": false,
   "editorApproved": true,
   "items": [
@@ -11,7 +11,7 @@
       "author": "RevenueInfoTech Editorial Desk",
       "source": "bleepingcomputer.com",
       "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "image": "https://revenueinfotech.com/logo/logo.png",
+      "image": "https://revenueinfotech.com/articles/illustrations/b5ecd07c144d84d624dec910.svg",
       "category": "Security",
       "sources": [],
       "section": "hero",
@@ -29,10 +29,10 @@
       "author": "RevenueInfoTech Editorial Desk",
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://revenueinfotech.com/logo/logo.png",
+      "image": "https://revenueinfotech.com/articles/illustrations/118082a70db910f982efac3a.svg",
       "category": "Technology",
       "sources": [],
-      "section": "latest",
+      "section": "brief",
       "status": "published",
       "editorApproved": true,
       "publishAt": "2026-11-29T16:12:23.942361+00:00",
@@ -47,10 +47,10 @@
       "author": "RevenueInfoTech Editorial Desk",
       "source": "thehackernews.com",
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "image": "https://revenueinfotech.com/logo/logo.png",
+      "image": "https://revenueinfotech.com/articles/illustrations/b809dff81ce59691ad53df60.svg",
       "category": "Security",
       "sources": [],
-      "section": "latest",
+      "section": "brief",
       "status": "published",
       "editorApproved": true,
       "publishAt": "2026-11-29T16:12:23.942361+00:00",
@@ -104,7 +104,7 @@
       "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
       "image": "",
       "category": "Artificial Intelligence",
-      "section": "brief",
+      "section": "latest",
       "published": "2026-11-14T11:02:08.910Z"
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
       "image": "",
       "category": "Data & Analytics",
-      "section": "brief",
+      "section": "latest",
       "published": "2026-11-14T07:59:24.632Z"
     },
     {
@@ -132,7 +132,7 @@
       "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTR_Cyberhaven_V4_Cover.png?w=840",
       "category": "Data & Analytics",
-      "section": "hero",
+      "section": "latest",
       "published": "2026-11-04T13:00:00+00:00"
     },
     {
@@ -146,7 +146,7 @@
       "url": "https://thehackernews.com/2026/11/critical-rails-flaw-lets-attackers.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaJWnScdkMx0R5_Zt00NtYVNjNavBR7IMrLzJM_tZGMTpZtAvV7uNWt6BQbBrlUzH-aBoj_ZmMEOG__aTA8VmfTeiHUR9gfqNe2eYf9fSM-sYQkmCOg10qZ3ZaKyM_RS1QUQhm8s5NMw-xnYaWMDgDakmFyp9tbJgQ4hOZTf0cxe9E6x7uWt3JeN6bS3k/s1600/ruby-rails.jpg",
       "category": "Cloud Computing",
-      "section": "brief",
+      "section": "latest",
       "published": "2026-11-04T12:07:04+00:00"
     },
     {
@@ -160,7 +160,7 @@
       "url": "https://thehackernews.com/2026/11/xen-hypervisor-flaws-let-one-malicious.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAVPXiuTBfhBnpwaZHMfSDWymKJrXbS88kOEO1Xuh5t11qAnwSKeFTHGQy6ZG9Sr2N-wRYrJg58x3lKFbybvU9p1a85lxaCHfBa61vO1DfjEhUi5Yzf6bQS1eN7Mu-s_sUwkE-JGc-UznJ1p0qfmwMDusXFzWawXKXMt6jj-vENxyQG12uAUDUe0p0gtg/s1600/xen.jpg",
       "category": "Software Development",
-      "section": "brief",
+      "section": "latest",
       "published": "2026-11-04T11:46:27+00:00"
     },
     {
@@ -174,7 +174,7 @@
       "url": "https://thehackernews.com/2026/11/radio-with-no-radar-why-agent-runtime.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQqFIm3V3DsL6rHtjhkN8qVT2sU-caHUEuPgeepdZ6lLsIJ-09GFg_HVVBgeHP36W0abqUeCuaNuAOIheSGYB9hxmHbQGcgREBBxStEFLijgx-Cd8C8Z8wLuxgFFu75O8hAAOcdjAxgCZ-iYoBvYS09AcITdqMnmLZOn2JdGaEp04SPrgYkgQ14dl1S0JS/s1600/reco.gif",
       "category": "Cybersecurity",
-      "section": "brief",
+      "section": "latest",
       "published": "2026-11-04T11:34:20+00:00"
     },
     {
