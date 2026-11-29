@@ -1,6 +1,63 @@
 {
-  "updated": "2026-11-29T15:35:35.998Z",
+  "updated": "2026-11-29T16:09:50.779Z",
   "items": [
+    {
+      "id": "n8n-1795968590779-2",
+      "title": "pCloud Pass Experiences Cyber Attack: User Data Potentially Compromised",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "thehackernews.com",
+      "published": "2026-11-29T16:09:48.948Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "pCloud Pass Experiences Cyber Attack: User Data Potentially Compromised",
+        "summary": "Cross-platform password manager pCloud Pass confirmed a cyber attack that exposed user email addresses but did not compromise sensitive data like passwords.",
+        "articleBody": "In an alarming development for users of cross-platform password manager pCloud Pass, the company has acknowledged being targeted by a cyber attack. According to reports on Reddit, several users received notifications about unknown devices connecting to their accounts despite having two-factor authentication (2FA) enabled.\n\nThe Swiss-based firm stated in response to these posts, 'A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team.' Despite this prompt action, some user email addresses were reportedly exposed and faced login attempts. However, it is important to note that no other critical information such as stored passwords or notes are believed to have been compromised due to encryption measures put in place by pCloud.\n\nPcloud also warned its users of potential phishing attacks aimed at tricking recipients into entering Master Passwords or recovery words through emails, phone calls, or chat messages. The company emphasized that their Cloud Storage services remained unaffected during this incident.",
+        "verificationNotes": "The news article was based on reports from Reddit posts and official statements provided by pCloud Pass regarding the cyber attack.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1795968590777-1",
+      "title": "OpenAI Files Counter-Suit Against Apple Over Alleged Trade Secret Theft",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-11-29T16:09:48.947Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "OpenAI Files Counter-Suit Against Apple Over Alleged Trade Secret Theft",
+        "summary": "OpenAI has filed a counter-suit against Apple alleging that it stole trade secrets through hiring former employees. The lawsuit claims OpenAI's new AI-enabled devices could outcompete Apple on its own turf.",
+        "articleBody": "In a surprising turn of events, the artificial intelligence (AI) company OpenAI has launched a countersuit against tech giant Apple over allegations of trade secret theft. This legal battle is part of an ongoing dispute between the two companies, with both sides accusing each other of unethical behavior in their pursuit to gain competitive advantage.\n\nApple initially sued OpenAI and two ex-employees who previously worked at Apple, claiming they had engaged in 'a pattern of theft' involving proprietary information. In response, OpenAI filed a counter-suit alleging that Apple gained confidential data by hiring one of its former employees during his six-month stint at OpenAI. The employee allegedly shared dozens of documents from OpenAI's internal communications on personal devices and presented company plans to senior Apple staff as requested.\n\nOpenAI further accused Apple of encouraging employees to use iCloud for work files so it could later accuse competitors of stealing trade secrets when these individuals leave the company. Apple denied all claims, stating their lawsuit was about deliberate theft rather than accidental retention.",
+        "verificationNotes": "The information provided is based directly on a published news article from BBC News with verified sources.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1795968590775-0",
+      "title": "College Board Confirms Data Breach After Unusual Password Changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-11-29T16:09:48.944Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "College Board Confirms Data Breach After Unusual Password Changes",
+        "summary": "Nonprofit College Board confirmed a data breach after students reported unexpected password changes during Thanksgiving week. The intrusion involved sophisticated AI tools used by threat actors who accessed systems for creating new accounts and submitting financial aid applications.",
+        "articleBody": "In an unprecedented security incident update on Friday, College Board disclosed that it had suffered a significant data breach following reports of unauthorized password resets among its users over the holiday season. This comes at a critical time when many high school seniors are applying to colleges and universities.\n\nThreat actors leveraged advanced artificial intelligence (AI) techniques to exploit vulnerabilities in the signup page for professional accounts, gaining access to sensitive user information such as names and email addresses. While existing account holders can still log into their profiles, new registrations have been temporarily halted due to ongoing investigations by third-party cybersecurity experts.\n\nThe organization also revealed another linked breach affecting a financial aid vendor storing submitted documents like tax returns. College Board is working closely with these vendors to assess potential impacts on student data security during this period of heightened vulnerability.\n\nParents expressed concerns about limited support options when initial issues were reported over Thanksgiving weekend—typically a busy time for college applications. With key deadlines approaching rapidly, especially around December 1st, the disruption poses significant challenges for affected families.\n\nCollege Board has assured users that they will receive password reset notifications and expects full restoration of services soon.",
+        "verificationNotes": "The information provided by BleepingComputer was comprehensive and directly supported all claims made in the article.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1795966535997-0",
       "title": "Government Cyber Incident Disrupts Online Benefits and Pensions Services",
