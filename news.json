@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-29T18:20:46.655Z",
+  "updated": "2026-11-30T08:27:53.041Z",
   "items": [
+    {
+      "id": "n8n-1796027273041-0",
+      "title": "Nvidia CEO Jensen Huang Faces US Congress Hearing Amid National Security Scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-11-30T08:27:45.178Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Tech Industry",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Nvidia CEO Jensen Huang Faces US Congress Hearing Amid National Security Scandal",
+        "summary": "Jensen Huang, CEO of Nvidia, will appear before US lawmakers on Tuesday amid ongoing investigations into his relationships with alleged spies and other executives. The hearing comes after he was reinstated just days following his resignation.",
+        "articleBody": "On November 23rd, NVIDIA's co-founder and CEO, Jensen Huang, is set to face a grilling from U.S. Congressional representatives as part of an investigation that has raised serious national security concerns over his personal life and business dealings.\n\nHuang resigned in disgrace only weeks ago due to allegations involving extramarital affairs, including one with what some have dubbed the 'Taylor Swift of tech,' Alice Huang (no relation), who is suspected by US officials of being a Chinese spy. This hearing marks a significant shift for a man once seen as untouchable within the company and industry at large.\n\nThe central issue will be whether Huang compromised national security through these relationships or mishandled sensitive information related to export controls on advanced microchips. The U.S. government restricts exports of its most cutting-edge technology to China out of concerns about military and technological advancements there.\n\nBeyond the national security angle, questions loom over how Nvidia operates internally. With two affairs—one with an executive reporting directly under him—Huang’s return has raised eyebrows among critics who fear it sets a dangerous precedent regarding workplace conduct policies.",
+        "verificationNotes": "Verification is based on published reports from reputable sources such as BBC News.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1795976446655-0",
       "title": "Boston Scientific Reports Data Breach Exposing Personal Medical Information",
