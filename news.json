@@ -1,6 +1,44 @@
 {
-  "updated": "2026-11-30T08:27:53.041Z",
+  "updated": "2026-11-30T09:08:34.060Z",
   "items": [
+    {
+      "id": "n8n-1796029714060-1",
+      "title": "New Android Malware 'Godfather Tech' Targets Over 50 Banks and Cryptocurrency Platforms",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "source": "thehackernews.com",
+      "published": "2026-11-30T09:08:32.540Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "New Android Malware 'Godfather Tech' Targets Over 50 Banks and Cryptocurrency Platforms",
+        "summary": "Cybersecurity researchers have uncovered details about a new Android banking and cryptocurrency malware called Godfather Tech, which impersonates over 180 financial institutions across multiple countries.",
+        "articleBody": "In what appears to be the latest development in mobile cybercrime, cybersecurity experts at CloudSEK disclosed findings on an advanced piece of Android malware known as Godfather Tech. This sophisticated threat is capable of mimicking up to 182 banks from 56 different countries along with 38 crypto and payment platforms.\n\nThe research stems from exposed development files that detail how this commercial-grade toolkit can facilitate remote device control and AI-assisted financial profiling. The malware offers features such as live screen streaming, fake update notifications, credential theft through PIN capture, and even liveness video recording for bank face-recognition checks—all aimed at facilitating fraudulent activities like unauthorized transfers.\n\nGodfather Tech leverages the Flying Eagle framework, which was first identified earlier in July. It includes a builder tool allowing developers to create custom booby-trapped applications complete with support for various vendor-specific permissions across major Android manufacturers including Xiaomi, Huawei, Honor, OPPO, vivo, Samsung, Transsion (Tecno, Infinix, itel), among others. These apps can evade detection by hiding their icons or preventing uninstallation via commands from its command-and-control panel.",
+        "verificationNotes": "The information provided is based on detailed findings and statements from CloudSEK's research without any contradictions found within the source material.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796029714059-0",
+      "title": "EasyDNS Reports Data Breach Exposing Customer Personal Information and AWS Keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-11-30T09:08:32.539Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "EasyDNS Reports Data Breach Exposing Customer Personal Information and AWS Keys",
+        "summary": "Canadian domain name registrar EasyDNS has disclosed that attackers breached its AWS account on November 25th, stealing personal data from approximately 100,000 customers.",
+        "articleBody": "In a recent announcement, Canadian domain name registrar easyDNS revealed it had suffered a significant breach of its Amazon Web Services (AWS) account last week. The attack compromised the personal information and AWS keys for around 100,000 active users.\n\nAccording to Mark Eftovic, founder and CEO of easyDNS, initial signs of unauthorized access were detected early Thursday morning when some customers reported their AWS keys being used without permission. By late afternoon, forensic analysis confirmed that hackers gained entry through an internal monitoring system on November 25th. They then copied customer database tables and accessed API keys before containing the threat later in the day.\n\nThe stolen data includes names, email addresses, physical addresses, phone numbers, limited billing details (last four digits of credit cards), and password hashes from 28,941 easyMail mailboxes across 14,780 domains. Notably, these passwords are SHA-256 hashed but not salted, making them more vulnerable to cracking attempts by cybercriminals.",
+        "verificationNotes": "Information is based on a BleepingComputer report which provides detailed insights into the breach incident.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796027273041-0",
       "title": "Nvidia CEO Jensen Huang Faces US Congress Hearing Amid National Security Scandal",
