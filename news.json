@@ -1,6 +1,44 @@
 {
-  "updated": "2026-11-30T09:08:34.060Z",
+  "updated": "2026-12-04T06:43:12.486Z",
   "items": [
+    {
+      "id": "n8n-1796366592486-1",
+      "title": "UK Bans Public Sector from Paying Ransoms in New Cybersecurity Measures",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T06:43:08.563Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "UK Bans Public Sector from Paying Ransoms in New Cybersecurity Measures",
+        "summary": "The UK government has announced a ban on public sector organizations paying ransoms following ransomware attacks as part of its National Cyber Action Plan.",
+        "articleBody": "In an effort to curb cybercrime activities that exploit critical national infrastructure, the United Kingdom is taking decisive action by banning certain sectors from making ransom payments after being targeted by such attacks. This move comes under the umbrella of the National Cyber Action Plan and will apply specifically to hospitals, councils, schools, power stations, transport hubs, and other key infrastructure providers deemed 'critical'. The new legislation mandates these entities not only refrain from paying but also report any incidents voluntarily or through mandatory requirements for medium- and large-sized private-sector companies.\n\nSecurity Minister Dan Jarvis emphasized in a statement: ‘Ransomware attacks are a direct threat to our national security... Through this plan, we aim to significantly boost cybersecurity measures.' These actions follow previous investments totaling £154 million towards bolstering cyber defenses, including funding for an AI Cyber Security Centre of Excellence. Additionally, the UK has seen over 300 businesses voluntarily reporting ransomware events since last year under its Report Fraud initiative.",
+        "verificationNotes": "The information provided is directly sourced from official statements made by the Cabinet Office and other relevant government bodies. The details align with recent legislative announcements regarding enhanced cybersecurity efforts in response to increasing ransomware threats.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796366592483-0",
+      "title": "Tech Giants Urge Update on Encryption Systems Amid Bitcoin Drop",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-04T06:43:08.549Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Giants Urge Update on Encryption Systems Amid Bitcoin Drop",
+        "summary": "Bitcoin has fallen by over 10% in a day due to concerns raised by tech giants regarding potential threats from artificial intelligence (AI) and quantum computing. The call for stronger encryption standards comes after warnings from cybersecurity firms and government agencies about vulnerabilities.",
+        "articleBody": "In recent developments, Bitcoin experienced its lowest price since November last year following an urgent warning issued by leading technology companies. These companies include OpenAI, Anthropic, Microsoft, Google, SpaceXSI, Meta, Nvidia, as well as the UK's National Security Agency (NSA). They have called upon organizations worldwide to update their encryption systems 'as soon as possible' to mitigate risks associated with AI advancements.\n\nThe NSA has warned that discoveries made by major tech firms could pose a significant threat to current encryption methods used in securing sensitive information such as cryptocurrency wallets. While no immediate widespread danger is present according to the agency, this news triggered a 10% drop in Bitcoin’s value within just one day. Currently priced at $51,575 (£39,842) on Binance, it remains under pressure from these concerns.\n\nIn response, several cybersecurity stocks and Anthropic's shares saw an upward trend following the announcement of new safety measures for artificial intelligence models. Tech giants have agreed to form internal teams with external auditors to monitor model safety until December 31st, 2026. They also pledged to implement technical controls ensuring AI systems remain safe during operation.",
+        "verificationNotes": "The information provided is based directly from a reputable source (BBC News), which details specific actions taken by tech companies in relation to encryption standards due to potential threats posed by advancements like AI.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796029714060-1",
       "title": "New Android Malware 'Godfather Tech' Targets Over 50 Banks and Cryptocurrency Platforms",
