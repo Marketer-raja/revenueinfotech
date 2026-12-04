@@ -44,6 +44,19 @@ patch('A({...rx,...J})','A({...rx,...J,siteTitle:rx.siteTitle,siteSubtitle:rx.si
 patch('adsEnabled:!0,headerAdEnabled:!0','adsEnabled:!1,headerAdEnabled:!0')
 patch('tickerText:rx.tickerText})','tickerText:rx.tickerText,adsEnabled:false})')
 
+# Use local default settings for Germany.
+patch(
+    'getSettings:()=>jn("/api/settings")',
+    'getSettings:()=>Promise.resolve({settings:{}})'
+)
+
+# Remove default sample bookmarks.
+patch(
+    '["art-1","art-3"]',
+    '[]',
+    2
+)
+
 html = html.replace(match.group(1), '/country/germany/app.js')
 html = re.sub(r'<title>.*?</title>', '<title>Germany Technology News | RevenueInfoTech</title>', html, count=1, flags=re.S)
 html = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>Verified German technology news, AI, cybersecurity, startups and digital innovation.', html, count=1)
