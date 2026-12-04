@@ -1,5 +1,5 @@
 
-name: Germany Telegram Bot Test
+name: Germany Telegram News Review
 
 on:
   workflow_dispatch:
@@ -8,31 +8,17 @@ permissions:
   contents: read
 
 jobs:
-  telegram-germany:
+  germany-review:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Test Germany Telegram Bot
+      - name: Checkout Germany branch
+        uses: actions/checkout@v4
+        with:
+          ref: international-news-v2
+
+      - name: Send Germany news to Telegram
         env:
-          BOT_TOKEN: ${{ secrets.TELEGRAM_GERMANY_BOT_TOKEN }}
-          CHAT_ID: ${{ secrets.TELEGRAM_GERMANY_CHAT_ID }}
-        run: |
-          if [ -z "$BOT_TOKEN" ] || [ -z "$CHAT_ID" ]; then
-            echo "Germany Telegram secrets are missing."
-            exit 1
-          fi
-
-          if ! [[ "$CHAT_ID" =~ ^-?[0-9]+$ ]]; then
-            echo "Invalid Telegram chat ID format."
-            exit 1
-          fi
-
-          curl --ipv4 --http1.1 \
-            --connect-timeout 20 \
-            --max-time 60 \
-            --fail-with-body \
-            --silent --show-error \
-            -X POST \
-            "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
-            --data-urlencode "chat_id=${CHAT_ID}" \
-            --data-urlencode "text=Germany RevenueInfoTech Bot connected successfully!"
+          TELEGRAM_GERMANY_BOT_TOKEN: ${{ secrets.TELEGRAM_GERMANY_BOT_TOKEN }}
+          TELEGRAM_GERMANY_CHAT_ID: ${{ secrets.TELEGRAM_GERMANY_CHAT_ID }}
+        run: python3 scripts/telegram_germany.py
