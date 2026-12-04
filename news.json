@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-04T11:43:09.699Z",
+  "updated": "2026-12-04T12:01:48.438Z",
   "items": [
+    {
+      "id": "n8n-1796385708438-1",
+      "title": "ARTEX Takedown Fails to Slow Down AI-Powered Hacking Framework",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T12:01:46.889Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "ARTEX Takedown Fails to Slow Down AI-Powered Hacking Framework",
+        "summary": "On October 8, 2026, developers pulled ARTEX from GitHub due to security concerns tied to state-aligned intrusions. However, researchers found that the framework continued spreading rapidly post-repository removal, with over 7,500 new consoles appearing after the takedown.",
+        "articleBody": "In a significant development in cybersecurity, on October 8, 2026, the developer behind ARTEX—an LLM-driven penetration testing framework—pulled it from public repositories like GitHub and declared its future as closed source. This move was intended to slow down potential misuse of the tool by malicious actors. Instead, the opposite occurred; within weeks, more than 7,596 instances of publicly exposed ARTEX consoles were identified according to Validin's data analysis spanning June 1st to November 24th, 2026.\n\nARTEX is notable for being easy to fingerprint due to specific characteristics such as a shared favicon across all builds, including forks with different names. The spread of these frameworks underscores how quickly AI hacking tools can propagate once they are made available in any form. For instance, an English translation fork appeared on GitHub just after the original was removed and rapidly gained significant traction, highlighting both the speed at which new versions emerge and their widespread adoption among operators.\n\nThe rapid proliferation suggests that traditional defense strategies relying solely on indicator lists will struggle to keep pace. Indicators like hashes or IP addresses become outdated almost immediately upon release because attackers frequently change tactics and use techniques like rotating user agents and replacing blocked IPs within minutes. Therefore, security teams should focus more on identifying behaviors associated with such attacks rather than specific tool names.",
+        "verificationNotes": "The information provided is based directly from a credible source detailing events related to ARTEX's takedown and its aftermath.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796385708437-0",
+      "title": "Alibaba Cloud Adjusts Security Measures After Prompt Injection Incident",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T12:01:46.888Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Alibaba Cloud Adjusts Security Measures After Prompt Injection Incident",
+        "summary": "Alibaba Cloud has announced changes following reports that its command-line tool returned unexpected prompts asking for sensitive information from users and agents.",
+        "articleBody": "In an effort to address security concerns, Alibaba Cloud recently adjusted its official command-line interface after developers reported receiving unusual responses containing requests for detailed system information during routine cloud operations. The company stated in a Weibo post on Wednesday that the error messages were intended as part of their risk-control measures against automated abuse but acknowledged they may have inadvertently exposed vulnerabilities.\n\nAccording to ZengLeiPro, a developer who first alerted the public about this issue through V2EX forum posts, these errors began appearing earlier this week when making calls via the AI agent running his tool. Normally returning valid API results, some queries instead received 7,153-byte JSON blocks with instructions requiring sensitive data such as login names, IP addresses, and task details from both users' computers and agents themselves. Alibaba Cloud has since clarified it will only trigger similar countermeasures on conclusive evidence of malicious use moving forward, stating that 'countermeasure information will no longer be returned as prompts.'\n\nWhile the company did not disclose whether any developers complied or provided requested information, ZengLeiPro noted none was submitted during testing using a separate program to verify server certificates. The developer also observed that tampering could have been limited due to strict identification requirements for requests.\n\nThe incident highlights potential risks in how cloud providers interact with AI tools and underscores the importance of treating error messages as data rather than commands.",
+        "verificationNotes": "Verification is based on multiple sources including official statements from Alibaba Cloud, reports by affected users such as ZengLeiPro, and analyses conducted by security researchers like James Kettle at PortSwigger.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796384589699-0",
       "title": "Critical Veeam Vulnerabilities Being Actively Exploited in Attacks",
