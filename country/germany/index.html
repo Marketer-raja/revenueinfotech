@@ -1,519 +1,151 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en" class="light">
+  <head>
 
-<title>Germany Technology News | RevenueInfoTech</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7534259792087312"
+     crossorigin="anonymous"></script>
 
-<meta name="description" content="Latest German technology news covering artificial intelligence, cybersecurity, software, cloud computing, startups and digital innovation.">
-
-<link rel="canonical" href="https://revenueinfotech.com/country/germany/">
-<link rel="icon" href="/logo/logo.png">
-<meta name="robots" content="noindex,follow">
-
-<style>
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    background: #ffffff;
-    color: #111827;
-    font-family: Inter, Arial, sans-serif;
-}
-
-.top-bar {
-    background: #111827;
-    color: white;
-    padding: 12px 20px;
-    text-align: center;
-    font-size: 13px;
-}
-
-header {
-    max-width: 1300px;
-    margin: auto;
-    padding: 18px 24px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    border-bottom: 1px solid #e5e7eb;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    color: #111827;
-    font-weight: 800;
-}
-
-.brand img {
-    width: 45px;
-    border-radius: 8px;
-}
-
-nav {
-    display: flex;
-    gap: 20px;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-nav a {
-    text-decoration: none;
-    color: #374151;
-    font-weight: 600;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #2563eb;
-}
-
-.container {
-    max-width: 1300px;
-    margin: auto;
-    padding: 30px 24px;
-}
-
-.country-banner {
-    background: #111827;
-    color: white;
-    border-radius: 16px;
-    padding: 35px;
-    margin-bottom: 30px;
-    border-bottom: 5px solid #ffce00;
-}
-
-.country-banner h1 {
-    font-size: clamp(28px, 5vw, 42px);
-    margin: 12px 0;
-}
-
-.country-banner p {
-    color: #cbd5e1;
-    line-height: 1.7;
-}
-
-.label {
-    color: #60a5fa;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 2px;
-}
-
-.filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 25px 0;
-}
-
-.filters button {
-    background: white;
-    border: 1px solid #dbe1ea;
-    color: #374151;
-    padding: 10px 17px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: 600;
-}
-
-.filters button.active {
-    background: #2563eb;
-    color: white;
-    border-color: #2563eb;
-}
-
-.news-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.news-card {
-    border: 1px solid #e5e7eb;
-    border-radius: 14px;
-    overflow: hidden;
-    background: white;
-    transition: box-shadow .2s;
-}
-
-.news-card:hover {
-    box-shadow: 0 8px 24px #00000010;
-}
-
-.news-card img {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    background: #111827;
-}
-
-.card-content {
-    padding: 20px;
-}
-
-.category {
-    color: #2563eb;
-    font-size: 12px;
-    font-weight: 800;
-    text-transform: uppercase;
-}
-
-.news-card h2 {
-    font-size: 21px;
-    line-height: 1.4;
-    margin: 12px 0;
-}
-
-.news-card h2 a {
-    color: #111827;
-    text-decoration: none;
-}
-
-.news-card h2 a:hover {
-    color: #2563eb;
-}
-
-.news-card p {
-    color: #475569;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-.meta {
-    font-size: 12px;
-    color: #64748b;
-}
-
-.read-more {
-    display: inline-block;
-    margin-top: 15px;
-    color: #2563eb;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.message {
-    padding: 40px 20px;
-    background: #f8fafc;
-    border-radius: 12px;
-    text-align: center;
-    color: #64748b;
-    grid-column: 1 / -1;
-}
-
-footer {
-    border-top: 1px solid #e5e7eb;
-    padding: 30px 20px;
-    text-align: center;
-    color: #64748b;
-    font-size: 13px;
-}
-
-footer a {
-    color: #2563eb;
-    margin: 0 8px;
-}
-
-@media (max-width: 900px) {
-    .news-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .news-grid {
-        grid-template-columns: 1fr;
-    }
-
-    header {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .container {
-        padding: 20px 15px;
-    }
-
-    .country-banner {
-        padding: 24px;
-    }
-}
-</style>
-</head>
-
-<body>
-
-<div class="top-bar">
-    REVENUEINFOTECH | INTERNATIONAL TECHNOLOGY NEWS
-</div>
-
-<header>
-    <a class="brand" href="/">
-        <img src="/logo/logo.png" alt="RevenueInfoTech">
-        RevenueInfoTech
-    </a>
-
-    <nav>
-        <a href="/">Home</a>
-        <a href="/articles/">Global News</a>
-        <a href="/country/germany/" aria-current="page">Germany</a>
-    </nav>
-</header>
-
-<main class="container">
-
-    <section class="country-banner">
-        <div class="label">INTERNATIONAL EDITION</div>
-
-        <h1>🇩🇪 Germany Technology News</h1>
-
-        <p>
-            Latest technology developments from German publications.
-            Discover artificial intelligence, cybersecurity, software,
-            cloud computing, startups and digital innovation.
-        </p>
-    </section>
-
-    <h2>Latest News from German Sources</h2>
-
-    <div class="filters" id="filters"></div>
-
-    <p class="meta" id="article-count" aria-live="polite"></p>
-
-    <section class="news-grid" id="news-grid">
-        <div class="message">Loading Germany technology news...</div>
-    </section>
-
-</main>
-
-<footer>
-    <p>RevenueInfoTech — Germany Edition</p>
-    <a href="/">Home</a>
-    <a href="/about.html">About</a>
-    <a href="/editorial-ethics.html">Editorial Standards</a>
-    <a href="/contact.html">Contact</a>
-    <a href="/privacy-policy.html">Privacy</a>
-    <p>© 2026 RevenueInfoTech. All rights reserved.</p>
-</footer>
-
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N5WDVNWFLQ"></script>
 <script>
-const COUNTRY_CODE = "DE";
-let articles = [];
-let selectedCategory = "All";
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-const grid = document.getElementById("news-grid");
-const filters = document.getElementById("filters");
-const count = document.getElementById("article-count");
-
-function createElement(tag, className, text) {
-    const element = document.createElement(tag);
-
-    if (className) element.className = className;
-    if (text !== undefined) element.textContent = text;
-
-    return element;
-}
-
-function safeImage(value) {
-    try {
-        const url = new URL(value, location.origin);
-
-        if (
-            url.origin === location.origin ||
-            (
-                url.protocol === "https:" &&
-                url.hostname === "revenueinfotech.com"
-            )
-        ) {
-            return url.pathname;
-        }
-    } catch (error) {}
-
-    return "/logo/logo.png";
-}
-
-function articleLink(article) {
-    const slug = String(article.slug || "");
-
-    if (/^[a-z0-9-]+$/.test(slug)) {
-        return "/country/germany/articles/" + slug + "/";
-    }
-
-    return "/articles/";
-}
-
-function formatDate(value) {
-    const date = new Date(value);
-
-    if (Number.isNaN(date.getTime())) return "";
-
-    return date.toLocaleDateString("en-GB", {
-        day: "numeric",
-        month: "short",
-        year: "numeric"
-    });
-}
-
-function renderFilters() {
-    filters.replaceChildren();
-
-    const categories = [
-        "All",
-        ...new Set(articles.map(a => a.category || "Technology"))
-    ];
-
-    categories.forEach(category => {
-        const button = createElement(
-            "button",
-            category === selectedCategory ? "active" : "",
-            category
-        );
-
-        button.type = "button";
-
-        button.onclick = () => {
-            selectedCategory = category;
-            renderFilters();
-            renderArticles();
-        };
-
-        filters.appendChild(button);
-    });
-}
-
-function renderArticles() {
-    grid.replaceChildren();
-
-    const visibleArticles = articles.filter(article =>
-        selectedCategory === "All" ||
-        (article.category || "Technology") === selectedCategory
-    );
-
-    count.textContent =
-        visibleArticles.length + " published articles";
-
-    if (!visibleArticles.length) {
-        grid.appendChild(createElement(
-            "div",
-            "message",
-            "Germany technology news will appear here after editorial approval and publication."
-        ));
-        return;
-    }
-
-    visibleArticles.forEach(article => {
-        const card = createElement("article", "news-card");
-
-        const image = document.createElement("img");
-        image.src = safeImage(article.image);
-        image.alt = article.title;
-        image.loading = "lazy";
-
-        image.onerror = () => {
-            image.onerror = null;
-            image.src = "/logo/logo.png";
-        };
-
-        const content = createElement("div", "card-content");
-
-        const category = createElement(
-            "div",
-            "category",
-            article.category || "Technology"
-        );
-
-        const heading = document.createElement("h2");
-        const link = createElement("a", "", article.title);
-        link.href = articleLink(article);
-        heading.appendChild(link);
-
-        const summary = createElement(
-            "p",
-            "",
-            article.summary || ""
-        );
-
-        const meta = createElement(
-            "div",
-            "meta",
-            [
-                formatDate(article.published),
-                article.source || "RevenueInfoTech"
-            ].filter(Boolean).join(" · ")
-        );
-
-        const readMore = createElement(
-            "a",
-            "read-more",
-            "Read full article →"
-        );
-
-        readMore.href = articleLink(article);
-
-        content.append(
-            category,
-            heading,
-            summary,
-            meta,
-            readMore
-        );
-
-        card.append(image, content);
-        grid.appendChild(card);
-    });
-}
-
-async function loadNews() {
-    try {
-        const response = await fetch(
-            "/country/germany/home-news.json",
-            { cache: "no-store" }
-        );
-
-        if (!response.ok) {
-            throw new Error("Unable to load news");
-        }
-
-        const data = await response.json();
-
-        articles = (data.items || [])
-            .filter(article =>
-                article.status === "published" &&
-                article.editorApproved === true &&
-                String(article.countryCode || "")
-                    .toUpperCase() === COUNTRY_CODE
-            )
-            .sort((a, b) =>
-                new Date(b.published || 0) -
-                new Date(a.published || 0)
-            );
-
-        renderFilters();
-        renderArticles();
-
-    } catch (error) {
-        grid.replaceChildren(createElement(
-            "div",
-            "message",
-            "Unable to load news. Please refresh the page."
-        ));
-
-        console.error(error);
-    }
-}
-
-loadNews();
+  gtag('config', 'G-N5WDVNWFLQ');
 </script>
 
-</body>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W78PZ2T6');</script>
+<!-- End Google Tag Manager -->
+    
+
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Germany Technology News | RevenueInfoTech</title>
+    <meta name="description" content="Verified German technology news, AI, cybersecurity, startups and digital innovation." />
+    <meta name="theme-color" content="#111827" />
+    <link rel="canonical" href="https://revenueinfotech.com/country/germany/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Germany Technology News | RevenueInfoTech" />
+    <meta property="og:description" content="Technology news, AI, cybersecurity, software and digital industry developments." />
+    <meta property="og:url" content="https://revenueinfotech.com/country/germany/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"RevenueInfoTech","url":"https://revenueinfotech.com/","logo":"https://revenueinfotech.com/logo/logo.png","description":"An independent technology news publication covering AI, cybersecurity, software and digital technology."}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+      html, body { 
+        height: 100%; 
+        margin: 0; 
+        background-color: #FFFFFF; 
+        color: #111827;
+        font-family: 'Inter', sans-serif; 
+        scroll-behavior: smooth;
+      } 
+      #root { 
+        min-height: 100%; 
+        display: flex;
+        flex-direction: column;
+      }
+      footer.site-footer {
+        border-top: 1px solid #e5e7eb;
+        padding: 24px 20px;
+        text-align: center;
+        font-size: 13px;
+        color: #6b7280;
+        background-color: #ffffff;
+        margin-top: auto;
+      }
+      .footer-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 8px;
+      }
+      .footer-links a {
+        color: #374151;
+        text-decoration: none;
+        font-weight: 500;
+      }
+      .footer-links a:hover {
+        color: #2563EB;
+        text-decoration: underline;
+      }
+      .footer-links span {
+        color: #d1d5db;
+      }
+    </style>
+    <script type="module" crossorigin src="/country/germany/app.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D5zCBEDq.css">
+  </head>
+
+  <body class="bg-white text-[#111827] antialiased selection:bg-[#2563EB] selection:text-white">
+    <nav aria-label="Edition navigation" style="max-width:1200px;margin:12px auto;padding:0 20px;font:600 14px Inter,Arial,sans-serif"><a href="/">Global edition</a> · <a href="/country/germany/" aria-current="page">Germany edition</a></nav>
+    <div id="root"></div>
+    <section class="publication-intro" aria-label="About RevenueInfoTech" style="max-width:1100px;margin:28px auto;padding:0 20px 28px;color:#374151;font:15px/1.7 Inter,system-ui,sans-serif">
+      <h1 style="font-size:22px;color:#111827;margin:0 0 8px">Germany Technology News, Explained Clearly</h1>
+      <p>RevenueInfoTech covers developments in artificial intelligence, cybersecurity, software, cloud computing and the wider technology industry. Our RSS feeds are used to discover potential stories; editors verify sources, add original context and approve articles before publication.</p>
+      <p>Browse <a href="/country/germany/">published German technology articles</a>, learn about <a href="/about.html">RevenueInfoTech</a>, our <a href="/editorial-ethics.html">editorial standards</a>, <a href="/contact.html">contact the editorial team</a>, or read our <a href="/privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+    <noscript>
+      <main style="max-width:900px;margin:40px auto;padding:0 20px;font:16px/1.7 Arial,sans-serif">
+        <h1>RevenueInfoTech – Technology News</h1>
+        <p>RevenueInfoTech covers developments in artificial intelligence, cybersecurity, software, cloud computing, consumer technology and the digital industry. Our editorial workflow uses news feeds to discover stories; an editor reviews selected items, verifies the source and prepares the publication summary before homepage publication.</p>
+        <p>Explore our <a href="/news/">technology news source directory</a>, <a href="/about.html">About RevenueInfoTech</a>, <a href="/editorial-ethics.html">editorial standards</a>, <a href="/contact.html">contact details</a> and <a href="/privacy-policy.html">privacy policy</a>.</p>
+      </main>
+    </noscript>
+
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W78PZ2T6"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="/about.html">About Us</a>
+        <span>•</span>
+        <a href="/editorial-ethics.html">Editorial Standards</a>
+        <span>•</span>
+        <a href="/contact.html">Contact Us</a>
+        <span>•</span>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+      </div>
+      <p style="margin:0;">&copy; 2026 RevenueInfoTech. All rights reserved.</p>
+    </footer>
+
+    <script>
+      // The dark footer drawn by the React app uses buttons that only scroll to
+      // the top. Send each one to its real page instead.
+      (function () {
+        var PAGES = {
+          "editorial ethics": "/editorial-ethics.html",
+          "peer review process": "/peer-review-process.html",
+          "privacy policy": "/privacy-policy.html",
+          "terms of service": "/terms-of-service.html",
+          "sponsorship disclosure": "/sponsorship-disclosure.html",
+          "contact": "/contact.html",
+          "contact us": "/contact.html"
+        };
+        document.addEventListener("click", function (e) {
+          var btn = e.target.closest && e.target.closest("footer button");
+          if (!btn) return;
+          var target = PAGES[(btn.textContent || "").trim().toLowerCase()];
+          if (target) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            window.location.href = target;
+          }
+        }, true); // capture phase: runs before React's own click handler
+      })();
+    </script>
+
+  </body>
 </html>
