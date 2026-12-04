@@ -1,9 +1,11 @@
 {
-  "offset": 384398631,
+  "offset": 384398632,
   "activeBatch": null,
   "notifiedIds": [
     "f70a74ea865f1bfaebb14c97"
   ],
-  "approvedIds": [],
+  "approvedIds": [
+    "f70a74ea865f1bfaebb14c97"
+  ],
   "rejectedIds": []
 }
