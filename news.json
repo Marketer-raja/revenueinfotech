@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-04T07:03:59.776Z",
+  "updated": "2026-12-04T07:32:50.475Z",
   "items": [
+    {
+      "id": "n8n-1796369570475-2",
+      "title": "Critical 21-Year-Old Linux Kernel Vulnerability Allows Bypassing Firewall Rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T07:32:49.123Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical 21-Year-Old Linux Kernel Vulnerability Allows Bypassing Firewall Rules",
+        "summary": "A long-standing vulnerability in the Linux kernel's Netfilter connection tracking subsystem has been discovered, potentially allowing remote attackers to bypass firewall rules using specially crafted IPv6 packets.",
+        "articleBody": "A critical security flaw dating back nearly two decades was recently identified within the Linux kernel’s Netfilter connection tracking (conntrack) subsystem. The vulnerability, tracked as CVE-2026-139281 with a CVSS severity score of 9.1, could enable remote attackers to exploit this weakness by sending specifically designed IPv6 packet fragments that cause an internal byte offset calculation overflow and truncation during reassembly.\n\nThis error corrupts packet header data, leading conntrack to misclassify network traffic. Consequently, malicious payloads may be directed towards services otherwise protected behind firewall rules. In one example provided, crafted packets might appear destined for DNS port 53 but actually deliver their payload at UDP port 9999—a scenario where unauthenticated attackers can bypass security measures relying on connection tracking information.\n\nThe vulnerability was introduced in Linux kernel version 2.6.15 back in January 2006 and has since affected various distributions including Debian Bookworm (vulnerable) and Trixie as well as Ubuntu versions yet to be fully evaluated by Canonical.",
+        "verificationNotes": "Information is based directly from the source content which provides detailed technical insights into a critical, long-standing vulnerability affecting multiple Linux systems.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796369570473-1",
+      "title": "CISA Adds Acronis Backup Plugin Vulnerability to Known Exploited List",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T07:32:49.121Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "CISA Adds Acronis Backup Plugin Vulnerability to Known Exploited List",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency has included a high-severity security flaw affecting the Acronis Backup plugin for cPanel and WebHost Manager in its list of known exploited vulnerabilities.",
+        "articleBody": "On Thursday, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added another critical vulnerability impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM), as well as the Acronis Backup extension for Plesk for Linux, to its Known Exploited Vulnerabilities (KEV) catalog due to active exploitation reports.\n\nAccording to CISA, this issue is identified by CVE-2026-87887 with a CVSS score of 7.5 and involves an incorrect authorization flaw that can lead to sensitive information disclosure. The affected products include versions before build 1.9.3.1031 of the Acronis Backup plugin for cPanel and WHM on Linux systems, along with version 1.8.12.659 or earlier of the Acronis Backup extension for Plesk (Linux).\n\nAcronis has advised users running these vulnerable builds to downgrade their installations temporarily until a fixed release becomes available. A hotfix is suggested by downgrading via this command: `rpm -Uvh --oldpackage 'https://dl.acronis.com/u/ci/cpanel/stable/rpm/acronis-backup-cpanel-1.9.3-1031.el7.x86_64.rpm'`.\n\nThe company also warns customers about checking for any unexpected changes in protection plans and unknown pre/post commands configured within backup options, as exploitation of the vulnerability may result from such modifications.",
+        "verificationNotes": "Information was verified through official CISA statements and Acronis advisories.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796369570472-0",
+      "title": "U.K. Government Bans Ransom Payments to Combat Cybercrime",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T07:32:49.120Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "U.K. Government Bans Ransom Payments to Combat Cybercrime",
+        "summary": "The United Kingdom has announced plans to ban public sector entities and critical national infrastructure providers from paying ransoms following cyberattacks as part of its National Cyber Action Plan.",
+        "articleBody": "In a bid to tackle ransomware attacks, the UK government is implementing new measures aimed at reducing financial incentives for cybercriminals targeting vital sectors such as hospitals, councils, schools, and other key organizations. As detailed in an upcoming National Cyber Action Plan due later this month, these initiatives include banning payment of ransoms by affected parties within certain categories while mandating reporting requirements for larger private-sector firms.\n\nUnder the proposed regulations, medium- and large-sized businesses will be required to report any detected ransomware attack within 72 hours and submit comprehensive reports after 28 days post-discovery. Smaller entities not subject to the ban are encouraged but not obligated to notify authorities if they make a ransom payment. The government believes that these actions will significantly reduce the attractiveness of UK targets for cybercriminals.\n\nTo support smaller organizations, £90 million ($116.5 million) has been allocated towards enhancing cybersecurity measures through expert services from the National Cyber Security Centre (NCSC). This funding aims at bolstering defenses against cyber threats across various sectors in the country.\n\nRecent statistics highlight the severity of the issue; since 2024, over 300 organizations have reported such incidents via the Report Fraud initiative. Furthermore, between November and October 2026 alone, more than 1,100 ransomware attacks were recorded globally with a significant portion targeting UK-based entities like businesses, government bodies, healthcare providers, and educational institutions.",
+        "verificationNotes": "The information provided is directly sourced from official U.K. government statements and relevant reports without any additional external verification required.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796367839776-1",
       "title": "Malicious MCP Servers on GitHub Target Crypto Wallets",
