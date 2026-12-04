@@ -346,7 +346,7 @@ function articleLink(article) {
     const slug = String(article.slug || "");
 
     if (/^[a-z0-9-]+$/.test(slug)) {
-        return "/articles/" + slug + "/";
+        return "/country/germany/articles/" + slug + "/";
     }
 
     return "/articles/";
@@ -476,7 +476,7 @@ function renderArticles() {
 async function loadNews() {
     try {
         const response = await fetch(
-            "/home-news.json",
+            "/country/germany/home-news.json",
             { cache: "no-store" }
         );
 
