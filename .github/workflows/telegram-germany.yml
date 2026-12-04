@@ -17,7 +17,14 @@ jobs:
           BOT_TOKEN: ${{ secrets.TELEGRAM_GERMANY_BOT_TOKEN }}
           CHAT_ID: ${{ secrets.TELEGRAM_GERMANY_CHAT_ID }}
         run: |
-          curl --fail-with-body --silent --show-error \
+          curl --ipv4 --http1.1 \
+            --retry 4 \
+            --retry-all-errors \
+            --retry-delay 5 \
+            --connect-timeout 20 \
+            --max-time 60 \
+            --fail-with-body \
+            --silent --show-error \
             -X POST \
             "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${CHAT_ID}" \
