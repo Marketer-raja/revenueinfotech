@@ -4,8 +4,8 @@
   "notifiedIds": [
     "f70a74ea865f1bfaebb14c97"
   ],
-  "approvedIds": [
-    "f70a74ea865f1bfaebb14c97"
-  ],
-  "rejectedIds": []
+  "approvedIds": [  ],
+  "rejectedIds": [
+    "ARTICLE_ID"
+  ]
 }
