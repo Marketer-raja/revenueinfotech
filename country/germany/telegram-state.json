@@ -19,13 +19,16 @@
       "f254558cca87e8837f16fc80": "d58293a53a6cd5967964f21cb6be8be52c7d6a67386159a15b556d9d0976c019"
     },
     "sent": 6,
-    "ready": false
+    "ready": true
   },
   "notifiedIds": [
     "f70a74ea865f1bfaebb14c97",
     "0329a44059ca813ca2633c80",
     "c32d1639edaf3d5568787e7f",
-    "9fa15a1f3a574246a8e86936"
+    "9fa15a1f3a574246a8e86936",
+    "139af045d9e05c11ddd84a8b",
+    "1313940666f1d8b72394c23d",
+    "f254558cca87e8837f16fc80"
   ],
   "approvedIds": [],
   "rejectedIds": [
