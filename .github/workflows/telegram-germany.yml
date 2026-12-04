@@ -15,7 +15,7 @@ jobs:
       - name: Test Germany Telegram Bot
         env:
           BOT_TOKEN: ${{ secrets.TELEGRAM_GERMANY_BOT_TOKEN }}
-          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CHAT_ID: ${{ secrets.TELEGRAM_GERMANY_CHAT_ID }}
         run: |
           curl --fail-with-body --silent --show-error \
             -X POST \
