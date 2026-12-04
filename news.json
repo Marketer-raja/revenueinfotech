@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04T09:33:29.829Z",
+  "updated": "2026-12-04T11:43:09.699Z",
   "items": [
+    {
+      "id": "n8n-1796384589699-0",
+      "title": "Critical Veeam Vulnerabilities Being Actively Exploited in Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T11:43:08.150Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical Veeam Vulnerabilities Being Actively Exploited in Attacks",
+        "summary": "Two critical vulnerabilities (CVE-2026-58072 and CVE-2026-58073) patched by Veeam in August are now being actively exploited, according to reports from the Canadian Centre for Cyber Security.",
+        "articleBody": "Vulnerabilities identified as part of a recent patch cycle have been quickly turned into active attacks. The two severe flaws—tracked under CVE identifiers 2026-58072 and 2026-58073—are affecting the Veeam Service Provider Console version 9.2.1.33875 and earlier builds. These issues were reported through HackerOne and pertain specifically to this Windows-based centralized management platform used by Managed Service Providers (MSPs) in their backup and disaster recovery operations.\n\nThreat actors with low privileges can exploit these vulnerabilities for remote code execution, while unauthenticated attackers may impersonate managed agents and obtain credentials. Veeam released security updates addressing both flaws but advised customers to upgrade to version 9.3.0.35057 or later as a precautionary measure against potential exploitation.\n\nThe Canadian Centre for Cyber Security has warned that the attacks are already underway, highlighting the urgency of patching systems. These vulnerabilities have been previously targeted by ransomware gangs due to their ability to steal sensitive data and disrupt restoration efforts.",
+        "verificationNotes": "Information is based on reports from BleepingComputer and statements made by cybersecurity organizations like the Canadian Centre for Cyber Security.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796376809829-2",
       "title": "PyPI Malware Campaign Uses DevGating to Evade Detection",
