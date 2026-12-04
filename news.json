@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-04T08:13:10.933Z",
+  "updated": "2026-12-04T09:33:29.829Z",
   "items": [
+    {
+      "id": "n8n-1796376809829-2",
+      "title": "PyPI Malware Campaign Uses DevGating to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T09:33:27.909Z",
+      "excerpt": "",
+      "image": "",
+      "category": "cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "PyPI Malware Campaign Uses DevGating to Evade Detection",
+        "summary": "Island researchers uncovered an evolving campaign targeting the Python Package Index (PyPI) that leverages a technique called DevGating. By tying decryption keys to a victim’s loaded Python dependencies, the malware remains dormant until it is imported into a real project, then establishes persistence via a .pth file and fetches additional code from a remote store.",
+        "articleBody": "Island security researchers Idan Revivo and Ofek Ronen revealed that an \"active and evolving\" campaign has been targeting PyPI since September 25, 2026. The attackers use a novel technique dubbed DevGating, which derives a decryption key from the names of Python modules that a victim’s environment has already loaded—most commonly a dependency of the popular requests package. The payload remains dormant until a developer imports the malicious package into a real project, at which point the key is generated, the payload is decrypted, and the malware executes.\n\nThe campaign spans four waves and eight malicious packages, including mailreader, confext, webreader, pafer, resion, pafex, colook, and basic‑crypt. A key feature is that the main payload is split across two separate PyPI accounts: a front package (e.g., mailreader) contains a benign‑looking library and a disguised pickle file, while a helper package (e.g., confext) contains code that unpickles the payload. Static analysis of either package in isolation fails to reveal the malicious behavior, exposing a gap between security tooling and real‑world usage.\n\nOnce activated, the malware creates a .pth file that guarantees execution on every Python interpreter start, regardless of whether the package has been uninstalled. It then retrieves additional code from npoint.io, a one‑way JSON store that the operator can rewrite at any time. Earlier waves delivered a remote‑access trojan (RAT).\n\nIsland researchers emphasize that the DevGating approach exploits the fact that developers routinely import multiple third‑party packages. The technique allows the malware to remain hidden during sandbox detonation or functional testing, only activating when the specific dependency fingerprint is present in a developer’s environment.",
+        "verificationNotes": "Information sourced from the Hacker News article dated 2026‑12‑08, which details the DevGating technique, affected packages, and campaign timeline.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796376809828-1",
+      "title": "Critical CODESYS Runtime Flaw Enables Password‑Free Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T09:33:27.904Z",
+      "excerpt": "",
+      "image": "",
+      "category": "cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical CODESYS Runtime Flaw Enables Password‑Free Remote Code Execution",
+        "summary": "A newly disclosed vulnerability in CODESYS Control, the runtime software powering millions of PLCs, allows attackers to execute arbitrary code over the network without authentication. The flaw, CVE‑2026‑127148, has a CVSS score of 9.8 and affects 26 product variants across multiple vendors. Fixed versions 3.5.22.50 and 4.24.0.0 are available or planned for release in December 2026. Operators are urged to restrict online services, segment networks, and use VPNs until vendor patches are applied.",
+        "articleBody": "CODESYS Control, the runtime platform used by a broad spectrum of programmable logic controllers (PLCs) from manufacturers such as Beckhoff, WAGO, and Raspberry Pi, has been found to contain a critical flaw that permits remote code execution without any authentication. The vulnerability, identified as CVE‑2026‑127148, is an out‑of‑bounds write in the components that process online‑service traffic. It carries a CVSS score of 9.8 and was disclosed through CERT@VDE by CODESYS GmbH.\n\nThe flaw affects 26 product variants, split into two groups. Thirteen of them—including Control RTE (SL), Control Win (SL), Runtime Toolkit, Gateway, HMI (SL), Safety SIL2, and the Development System 3—have a fixed version 3.5.22.50 already available. The remaining thirteen, which include Linux‑based runtimes, Control for Raspberry Pi SL, PLCnext SL, and Edge Gateway for Linux, will receive the 4.24.0.0 update later this month.\n\nLimes Security’s PLC2SHELL research project, which uncovered the flaw, demonstrated successful exploitation on Windows, Linux, VxWorks, and a physical Schneider Electric Modicon M241 controller. No public exploitation has been reported yet, but the flaw is considered automatable.\n\nUntil patches are deployed, CISA recommends restricting online services with firewalls, network segmentation, and strong VPN authentication. Operators of Linux‑based products should monitor the upcoming 4.24.0.0 release.\n\nThe vulnerability underscores the risk of exposing CODESYS runtimes to untrusted networks, especially since many devices ship with the runtime embedded in firmware, delaying patch availability until device manufacturers release updates.",
+        "verificationNotes": "Information sourced from The Hacker News article detailing CVE‑2026‑127148, patch status, and vendor recommendations.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796376809825-0",
+      "title": "Woolworths Exposes 14 Million Australian Records in Data Breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T09:33:27.893Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Woolworths Exposes 14 Million Australian Records in Data Breach",
+        "summary": "Australia’s largest supermarket chain, Woolworths Group, confirmed a cyberattack that accessed a customer database holding personal details of 14 million Australians. The breach, which did not involve credit card or financial data, prompted the company to temporarily shut down its website and rewards app while working with national security bodies to investigate the scope and impact.",
+        "articleBody": "Woolworths Group, the biggest supermarket chain in Australia and New Zealand, announced that attackers accessed a customer database containing the personal information of 14 million Australians. The breach exposed customers’ first name, surname, date of birth, address, email, phone number and Everyday Rewards card number. Credit card information, bank details and passwords were not affected.\n\nThe company said the incident has not impacted its operations; stores and the online shop remain open. Woolworths temporarily restricted access to its website and Everyday Rewards app to protect customer data and reward point balances. It has notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner and is collaborating with cybersecurity experts to investigate the full impact.\n\nWoolworths has not disclosed when the breach was discovered or whether a ransom demand was made. The retailer has no record of other major incidents, though its MyDeal subsidiary suffered a 2.2 million‑customer breach four years ago. The incident follows a similar breach at Coles, Australia’s second‑largest retailer, though no connection between the two attacks has been confirmed.\n\nThe company urged customers to remain vigilant against phishing attempts, reminding them that Woolworths and Everyday Rewards will never ask for passwords or direct them to click suspicious links.",
+        "verificationNotes": "Information sourced from BleepingComputer article dated 2024‑12‑04. All facts are directly referenced and no new claims are introduced.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796371990932-0",
       "title": "New Unpatched Zimbra Flaw Lets Hackers Maintain Access After Password Changes",
