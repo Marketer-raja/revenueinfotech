@@ -5,11 +5,16 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: germany-telegram-review
+  cancel-in-progress: false
 
 jobs:
   germany-review:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout Germany branch
@@ -17,7 +22,12 @@ jobs:
         with:
           ref: international-news-v2
 
-      - name: Send Germany news to Telegram
+      - name: Configure Git
+        run: |
+          git config user.name "revenueinfotech-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Review Germany articles
         env:
           TELEGRAM_GERMANY_BOT_TOKEN: ${{ secrets.TELEGRAM_GERMANY_BOT_TOKEN }}
           TELEGRAM_GERMANY_CHAT_ID: ${{ secrets.TELEGRAM_GERMANY_CHAT_ID }}
