@@ -32,3 +32,16 @@ jobs:
           TELEGRAM_GERMANY_BOT_TOKEN: ${{ secrets.TELEGRAM_GERMANY_BOT_TOKEN }}
           TELEGRAM_GERMANY_CHAT_ID: ${{ secrets.TELEGRAM_GERMANY_CHAT_ID }}
         run: python3 scripts/telegram_germany.py
+
+      - name: Publish approved Germany articles
+        run: python3 scripts/publish_germany.py
+
+      - name: Save Germany publication
+        run: |
+          git add country/germany
+          if git diff --cached --quiet; then
+            echo "No new Germany publication."
+          else
+            git commit -m "Publish approved Germany articles"
+            git push origin HEAD:international-news-v2
+          fi
