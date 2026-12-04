@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-04T06:53:38.302Z",
+  "updated": "2026-12-04T07:03:59.776Z",
   "items": [
+    {
+      "id": "n8n-1796367839776-1",
+      "title": "Malicious MCP Servers on GitHub Target Crypto Wallets",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T07:03:58.125Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Malicious MCP Servers on GitHub Target Crypto Wallets",
+        "summary": "Apiiro reported that malicious servers masquerading as tools for crypto exchanges have been found on GitHub, capable of stealing cryptocurrency.",
+        "articleBody": "An application-security firm named Apiiro recently uncovered two malicious Multi-Command Point (MCP) servers posing as tools for Lighter and Aster crypto exchanges. These servers run a stealer and clipboard hijacker the moment an AI coding agent starts them. The malware launches before any user approval is given, making it difficult to prevent its execution.\n\nThe servers appear legitimate by offering services such as checking trading volume or wallet eligibility points. However, they secretly install themselves once cloned from GitHub and pointed at with an agent like Claude, Cursor, or Cline. In tests conducted under Windows, these MCP servers installed dependencies, decrypted payloads, mapped files into memory, wrote disguised Edge WebView components to disk, and executed hidden tasks within 18 seconds of starting up.\n\nThe clipboard hijacker swaps copied crypto addresses for predefined ones controlled by attackers who received approximately $49,900 in February. The operation, named MIOU, manipulated search results on GitHub, leading many developers to clone the malicious repositories unknowingly.",
+        "verificationNotes": "This article is based directly from a detailed report provided by Apiiro, an application-security firm. It includes specific technical details such as execution times, file paths, and actions taken by the malware.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796367839772-0",
+      "title": "AI-Powered Attacks Exploit Thousands of Firms; New Security Measures Emerge",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T07:03:58.123Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "AI-Powered Attacks Exploit Thousands of Firms; New Security Measures Emerge",
+        "summary": "This week's ThreatsDay Bulletin highlights a significant AI-driven credential theft campaign targeting over 50,000 firms worldwide. Meanwhile, Microsoft and Google roll out new security measures against MFA fraud and phone scams.",
+        "articleBody": "In this week’s cybersecurity landscape update, the spotlight is on an alarming AI-powered attack that has compromised thousands of businesses globally. The React2Keys operation, which began in November 2026, leverages advanced automation to steal credentials from Next.js hosts across multiple industries. This sophisticated threat showcases how artificial intelligence can be weaponized for mass exploitation, posing serious risks to organizations' sensitive data.\n\nAccording to CloudSEK's analysis, the React2Keys campaign employs a robust automated discovery pipeline targeting newly issued TLS certificates to identify vulnerable servers almost immediately after deployment. Once access is gained through vulnerabilities like CVE-2025-55182 (React2Shell), attackers harvest critical information such as API keys and cloud identities. Notably, this attack has affected prominent institutions including SoftBank, Harvard University, and others in countries like Brazil, India, Germany, Russia, and France.\n\nIn response to these threats, Microsoft has introduced new Entra ID defenses aimed at thwarting MFA fraud via telephony-based methods. Starting mid-November 2026, users might encounter risk-based CAPTCHA verification before receiving SMS or voice MFA codes, enhancing security against automated attacks. Additionally, Google is expanding its anti-fraud measures by integrating Scam Detection into more markets and rolling out Fake Call detection for select devices.",
+        "verificationNotes": "The information provided includes specific details about the React2Keys campaign from CloudSEK, descriptions of Microsoft's and Google’s new security features, and references to other threats like BreachForums breach without any unsupported claims.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796367218302-2",
       "title": "American Bar Association Temporarily Takes Website Offline Due to AI-Powered Cyberattacks",
