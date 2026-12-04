@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04T12:31:53.059Z",
+  "updated": "2026-12-04T13:03:04.002Z",
   "items": [
+    {
+      "id": "n8n-1796389384002-0",
+      "title": "Tech Giants Agree on Principles Guiding AI Development",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-04T13:03:02.205Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Giants Agree on Principles Guiding AI Development",
+        "summary": "Leading tech companies like Nvidia, Google, and Microsoft have agreed upon a set of principles aimed at guiding responsible artificial intelligence development. These guidelines were drawn up following discussions with King Charles III during an AI summit.",
+        "articleBody": "Big technology firms such as Nvidia, Google, and Microsoft have committed to ten key principles for governing their approach to the development and application of artificial intelligence (AI). This agreement followed meetings between these major players and government officials and academics in Scotland earlier this year. The Dumfries House Principles are designed to promote human-centric advancements while ensuring that technological power is accountable and serves humanity's best interests.\n\nThese principles include commitments to prudence, fairness, environmental protection, and transparency. They emphasize that those wielding significant influence over AI must be held responsible and ensure safety remains a priority throughout all stages of system design and use. Sir John Lazar from the Royal Academy of Engineering stated, 'We need clear accountability at each stage of an AI system’s lifecycle.'\n\nThe framework was developed by The Ditchley Foundation, which fosters UK-US relations through meetings like the one convened by King Charles III in Dumfries House, Ayrshire. During this meeting, Nvidia CEO Jensen Huang highlighted the importance of leading with responsibility but faced criticism during recent Senate hearings for perceived lack of accountability.\n\nWhile these principles represent a step towards ethical AI development, they also underscore ongoing challenges related to corporate transparency and governmental oversight.",
+        "verificationNotes": "Information is based on published reports from reliable sources such as BBC News.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796387513058-0",
       "title": "GitHub Intrusion Reveals Extensive Espionage Campaign",
