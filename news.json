@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04T12:01:48.438Z",
+  "updated": "2026-12-04T12:31:53.059Z",
   "items": [
+    {
+      "id": "n8n-1796387513058-0",
+      "title": "GitHub Intrusion Reveals Extensive Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T12:31:51.690Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "GitHub Intrusion Reveals Extensive Espionage Campaign",
+        "summary": "A cyber espionage campaign known as Operation ShadowCloud has been active since November 2024, targeting government sectors in Asia and Africa using backdoors like GitDoor and GraphDoor. The operation was first documented by Kaspersky last month and further analyzed by Apiiro.",
+        "articleBody": "In an analysis of GitHub commit history conducted on December 2, 2026, security firm Apiiro revealed that a Chinese-speaking group behind the shadowy 'Operation ShadowCloud' had used public repositories for command-and-control (C2) operations over two years. This campaign targeted victims across five continents, including the U.S., Peru, Brazil, Argentina, Italy, Uganda, Zambia, Kyrgyzstan, Afghanistan, Pakistan, India, Laos, Thailand, Cambodia, Singapore, Malaysia, Vietnam, Taiwan, and the Philippines.\n\nApiiro identified 80,409 espionage commands sent via GitHub against these targets from November 2024 to November 23, 2026. The group requested more than 2,900 distinct files related to government and diplomacy, military and defense, credentials, mailbox data, and messaging app information such as LINE, Signal, Telegram, and WhatsApp. Notably, one of their recent attacks targeted the Philippines' National Nutrition Council on that same day.\n\nThe threat actors have also been observed uploading a total of 494 Windows programs through repositories linked to Kuomintang (KMT), including a kernel exploit for CVE-2026-42980 and tools designed specifically for espionage purposes like decrypting desktop Signal databases.",
+        "verificationNotes": "This news article is based directly on evidence from Apiiro's report published by The Hacker News in December 2026. All details, such as command history dates, affected countries, and specific backdoor techniques used, are accurately reported according to the source content.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796385708438-1",
       "title": "ARTEX Takedown Fails to Slow Down AI-Powered Hacking Framework",
