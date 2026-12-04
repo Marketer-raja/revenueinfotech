@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04T07:53:18.494Z",
+  "updated": "2026-12-04T08:13:10.933Z",
   "items": [
+    {
+      "id": "n8n-1796371990932-0",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Maintain Access After Password Changes",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-04T08:13:09.182Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "New Unpatched Zimbra Flaw Lets Hackers Maintain Access After Password Changes",
+        "summary": "Rapid7 identified nine security flaws affecting Zimbra Collaboration Suite, with five of them having no public fix as yet. One flaw allows attackers who take over a mailbox to maintain persistent access even after password changes.",
+        "articleBody": "Cybersecurity firm Rapid7 has uncovered multiple vulnerabilities in the self-hosted email and calendar platform Zimbra Collaboration Suite that could allow unauthorized users to gain long-term access to mailboxes despite password changes by owners. The report details nine distinct issues, including one critical flaw (CVE-2026-137843) allowing an attacker-controlled account to retain loginAs rights indefinitely.\n\nAccording to the researchers, this persistence trick exploits a 'loginAs' right which enables one user's credentials to open another user’s mailbox session without relying on their current session or password. This means changing passwords alone is not sufficient for removing such persistent access.\n\nZimbra released version 10.1.22 with updates intended to address some of these flaws but did not include fixes for all identified vulnerabilities. Five other findings are listed as having no public fix at present: CVE-2026-93627 through -93648 and CVE-2026-137843. These issues range from calendar manipulation (allowing unauthorized changes) to stored cross-site scripting attacks that can run malicious scripts within the user’s webmail origin.\n\nAdministrators are advised to update their systems, review mailbox permissions, and ensure comprehensive security measures against potential threats.",
+        "verificationNotes": "The information provided is directly sourced from a cybersecurity report by Rapid7 detailing vulnerabilities in Zimbra Collaboration Suite.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796370798493-0",
       "title": "Acronis Releases Hotfixes to Address Actively Exploited cPanel Backup Plugin Vulnerability",
