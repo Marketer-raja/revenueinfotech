@@ -1,3 +1,5 @@
+import time
+import urllib.error
 import os, json, hashlib, urllib.request, subprocess
 from pathlib import Path
 from datetime import datetime, timezone
