@@ -21,6 +21,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: international-news-v2
+          fetch-depth: 0
 
       - name: Configure Git
         run: |
@@ -45,3 +46,80 @@ jobs:
             git commit -m "Publish approved Germany articles"
             git push origin HEAD:international-news-v2
           fi
+
+      - name: Deploy Germany news to main
+        id: deploy
+        run: |
+          set -e
+
+          SOURCE_COMMIT=$(git rev-parse HEAD)
+
+          git fetch origin main
+          git checkout -B germany-deployment origin/main
+
+          for path in \
+            country/germany/index.html \
+            country/germany/home-news.json \
+            country/germany/articles \
+            country/germany/images
+          do
+            if git cat-file -e "$SOURCE_COMMIT:$path" 2>/dev/null; then
+              git checkout "$SOURCE_COMMIT" -- "$path"
+            fi
+          done
+
+          if git diff --cached --quiet; then
+            echo "No new Germany deployment."
+            echo "deployed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Deploy Germany technology news"
+            git push origin HEAD:main
+            echo "deployed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Send Germany publication confirmation
+        if: steps.deploy.outputs.deployed == 'true'
+        env:
+          TELEGRAM_GERMANY_BOT_TOKEN: ${{ secrets.TELEGRAM_GERMANY_BOT_TOKEN }}
+          TELEGRAM_GERMANY_CHAT_ID: ${{ secrets.TELEGRAM_GERMANY_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          with open("country/germany/home-news.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          count = len(data.get("items", []))
+
+          text = (
+              "🇩🇪 Germany publication update\n\n"
+              "Germany news files committed to the main branch successfully.\n\n"
+              f"Total published articles: {count}\n\n"
+              "Website:\n"
+              "https://revenueinfotech.com/country/germany/\n\n"
+              "Check the website after Cloudflare completes deployment."
+          )
+
+          token = os.environ["TELEGRAM_GERMANY_BOT_TOKEN"]
+
+          payload = {
+              "chat_id": os.environ["TELEGRAM_GERMANY_CHAT_ID"],
+              "text": text
+          }
+
+          request = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json"},
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              result = json.loads(response.read())
+              if not result.get("ok"):
+                  raise RuntimeError("Telegram notification failed")
+
+          print("Germany deployment confirmation sent.")
+          PY
