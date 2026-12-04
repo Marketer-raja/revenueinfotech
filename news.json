@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04T07:43:06.819Z",
+  "updated": "2026-12-04T07:53:18.494Z",
   "items": [
+    {
+      "id": "n8n-1796370798493-0",
+      "title": "Acronis Releases Hotfixes to Address Actively Exploited cPanel Backup Plugin Vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T07:53:16.791Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Acronis Releases Hotfixes to Address Actively Exploited cPanel Backup Plugin Vulnerability",
+        "summary": "Acronis has released hotfixes addressing a high-severity vulnerability (CVE-2026-87887) in its Acronis Backup plugin for cPanel, WHM, and Plesk due to an incorrect authorization weakness.",
+        "articleBody": "Acronis has taken swift action following the discovery of a critical security flaw affecting their backup solutions. The vulnerability, tracked as CVE-2026-87887, stems from an improper authorization mechanism that allows unprivileged remote attackers access to sensitive information through the Acronis Backup extension for web-hosting control panels like cPanel & WHM and Plesk.\n\nAccording to Acronis' advisory issued on Thursday, this high-severity issue is being actively exploited in targeted attacks against users with affected deployments. To mitigate risks, Acronis recommends immediate upgrades or downgrades depending on current software versions:\n\nFor version 1.9.3 users of Acronis Backup for cPanel & WHM, a hotfix has been made available; however, those using version 1.9.4 are advised to downgrade first before applying updates. Detailed instructions have been provided by the company for executing these changes via command line.\n\nAdditionally, CISA (Cybersecurity and Infrastructure Security Agency) added CVE-2026-87887 to its Known Exploited Vulnerabilities Catalog and mandated that Federal Civilian Executive Branch agencies secure their systems within two weeks under BOD 26-04. While this directive primarily targets federal entities, it strongly urges all security teams—both public and private—to patch affected systems immediately.",
+        "verificationNotes": "The information is derived from a reliable source detailing Acronis' response to the vulnerability and guidance provided for users.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796370186819-1",
       "title": "Critical vBulletin Flaw Allows Unauthenticated Command Execution",
