@@ -25,16 +25,73 @@ def article_id(a):
 def fingerprint(a):
     return hashlib.sha256(json.dumps(a, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
+   
 def telegram(method, payload):
-    req = urllib.request.Request(f'https://api.telegram.org/bot{TOKEN}/{method}', data=json.dumps(payload).encode(), headers={'Content-Type':'application/json'}, method='POST')
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            result = json.loads(r.read())
-    except Exception as exc:
-        raise RuntimeError(f'Telegram {method} failed: {type(exc).__name__}') from None
-    if not result.get('ok'):
-        raise RuntimeError(f'Telegram {method} failed')
-    return result['result']
+    max_attempts = 5
+
+    for attempt in range(max_attempts):
+        delay = 5 * (2 ** attempt)
+
+        req = urllib.request.Request(
+            f"https://api.telegram.org/bot{TOKEN}/{method}",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+
+        try:
+            with urllib.request.urlopen(
+                req, timeout=60
+            ) as response:
+                result = json.loads(response.read())
+
+            if not result.get("ok"):
+                raise RuntimeError(
+                    f"Telegram {method} rejected the request"
+                )
+
+            return result["result"]
+
+        except urllib.error.HTTPError as exc:
+            code = exc.code
+
+            if code == 429:
+                try:
+                    data = json.loads(exc.read())
+                    delay = max(
+                        delay,
+                        int(data.get("parameters", {})
+                            .get("retry_after", 10))
+                    )
+                except Exception:
+                    pass
+
+            elif code not in (500, 502, 503, 504):
+                raise RuntimeError(
+                    f"Telegram {method}: HTTP {code}"
+                ) from None
+
+            error = f"HTTP {code}"
+
+        except (urllib.error.URLError,
+                TimeoutError,
+                ConnectionError) as exc:
+            error = type(exc).__name__
+
+        if attempt == max_attempts - 1:
+            raise RuntimeError(
+                f"Telegram {method} failed "
+                f"after {max_attempts} attempts: {error}"
+            ) from None
+
+        print(
+            f"Telegram {method}: {error}. "
+            f"Retrying in {delay} seconds.",
+            flush=True
+        )
+
+        time.sleep(delay)
+
 
 def send(text, keyboard=None):
     payload = {'chat_id':CHAT_ID,'text':text,'link_preview_options':{'is_disabled':True}}
