@@ -1,261 +1,146 @@
-
-import os
-import json
-import hashlib
-import urllib.request
-import subprocess
+import os, json, hashlib, urllib.request, subprocess
 from pathlib import Path
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = ROOT / "country/germany"
-
-TOKEN = os.environ["TELEGRAM_GERMANY_BOT_TOKEN"]
-CHAT_ID = int(os.environ["TELEGRAM_GERMANY_CHAT_ID"])
-
-DRAFTS = BASE / "editorial-drafts.json"
-STATE = BASE / "telegram-state.json"
-QUEUE = BASE / "scheduled-news.json"
-
-
-def read(path):
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def save(path, data):
-    path.write_text(
-        json.dumps(data, ensure_ascii=False, indent=2),
-        encoding="utf-8"
-    )
-
+BASE = ROOT / 'country/germany'
+DRAFTS = BASE / 'editorial-drafts.json'
+STATE = BASE / 'telegram-state.json'
+QUEUE = BASE / 'scheduled-news.json'
+TOKEN = os.environ['TELEGRAM_GERMANY_BOT_TOKEN']
+CHAT_ID = int(os.environ['TELEGRAM_GERMANY_CHAT_ID'])
 
 def now():
     return datetime.now(timezone.utc).isoformat()
 
+def read(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+def article_id(a):
+    source = str(a.get('originalUrl') or a.get('url') or a.get('title')).split('?')[0].split('#')[0].rstrip('/')
+    return hashlib.sha256(source.encode()).hexdigest()[:24]
+
+def fingerprint(a):
+    return hashlib.sha256(json.dumps(a, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 def telegram(method, payload):
-    request = urllib.request.Request(
-        f"https://api.telegram.org/bot{TOKEN}/{method}",
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST"
-    )
-
-    with urllib.request.urlopen(request, timeout=30) as response:
-        result = json.loads(response.read())
-
-    if not result.get("ok"):
-        raise RuntimeError("Telegram API request failed")
-
-    return result["result"]
-
+    req = urllib.request.Request(f'https://api.telegram.org/bot{TOKEN}/{method}', data=json.dumps(payload).encode(), headers={'Content-Type':'application/json'}, method='POST')
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            result = json.loads(r.read())
+    except Exception as exc:
+        raise RuntimeError(f'Telegram {method} failed: {type(exc).__name__}') from None
+    if not result.get('ok'):
+        raise RuntimeError(f'Telegram {method} failed')
+    return result['result']
 
 def send(text, keyboard=None):
-    payload = {
-        "chat_id": CHAT_ID,
-        "text": text,
-        "link_preview_options": {
-            "is_disabled": True
-        }
-    }
-
+    payload = {'chat_id':CHAT_ID,'text':text,'link_preview_options':{'is_disabled':True}}
     if keyboard:
-        payload["reply_markup"] = {
-            "inline_keyboard": keyboard
-        }
+        payload['reply_markup']={'inline_keyboard':keyboard}
+    return telegram('sendMessage',payload)
 
-    return telegram("sendMessage", payload)
+def persist(drafts,state,queue):
+    for path,data in [(DRAFTS,drafts),(STATE,state),(QUEUE,queue)]:
+        path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    subprocess.run(['git','add',str(DRAFTS),str(STATE),str(QUEUE)],cwd=ROOT,check=True)
+    code=subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode
+    if code==1:
+        subprocess.run(['git','commit','-m','Update Germany bulk editorial review'],cwd=ROOT,check=True)
+        subprocess.run(['git','push','origin','HEAD:international-news-v2'],cwd=ROOT,check=True)
+    elif code!=0:
+        raise RuntimeError('Git state check failed')
 
+def eligible(a,state):
+    aid=article_id(a)
+    return (a.get('countryCode')=='DE' and a.get('status')=='draft' and not a.get('editorApproved') and aid not in state['approvedIds'] and aid not in state['rejectedIds'] and bool(a.get('title')) and bool(a.get('summary')) and len(str(a.get('articleBody','')).split())>=150 and len(str(a.get('articleBody','')))>=600 and str(a.get('originalUrl') or a.get('url') or '').startswith('https://'))
 
-def article_id(article):
-    source = str(
-        article.get("originalUrl")
-        or article.get("url")
-        or article.get("title")
-    ).split("?")[0].split("#")[0].rstrip("/")
+def chunks(text):
+    while len(text)>1800:
+        pos=text.rfind('\n',0,1800)
+        if pos<900: pos=text.rfind(' ',0,1800)
+        if pos<900: pos=1800
+        yield text[:pos]
+        text=text[pos:].lstrip()
+    if text: yield text
 
-    return hashlib.sha256(
-        source.encode("utf-8")
-    ).hexdigest()[:24]
-
-
-def persist(drafts, state, queue):
-    save(DRAFTS, drafts)
-    save(STATE, state)
-    save(QUEUE, queue)
-
-    subprocess.run([
-        "git", "add",
-        str(DRAFTS), str(STATE), str(QUEUE)
-    ], cwd=ROOT, check=True)
-
-    result = subprocess.run(
-        ["git", "diff", "--cached", "--quiet"],
-        cwd=ROOT
-    )
-
-    if result.returncode == 1:
-        subprocess.run([
-            "git", "commit", "-m",
-            "Update Germany editorial review state"
-        ], cwd=ROOT, check=True)
-
-        subprocess.run([
-            "git", "push", "origin",
-            "HEAD:international-news-v2"
-        ], cwd=ROOT, check=True)
-
-    elif result.returncode != 0:
-        raise RuntimeError("Git state check failed")
-
+def acknowledge(callback, text):
+    try: telegram('answerCallbackQuery',{'callback_query_id':callback['id'],'text':text})
+    except Exception: print('Callback acknowledgement unavailable.')
 
 def main():
-    drafts = read(DRAFTS)
-    state = read(STATE)
-    queue = read(QUEUE)
-
-    state.setdefault("offset", 0)
-    state.setdefault("notifiedIds", [])
-    state.setdefault("approvedIds", [])
-    state.setdefault("rejectedIds", [])
-
-    articles = drafts.get("items", [])
-    queue.setdefault("items", [])
-
-    updates = telegram("getUpdates", {
-        "offset": state["offset"],
-        "timeout": 0,
-        "allowed_updates": ["callback_query"]
-    })
-
+    drafts,state,queue=read(DRAFTS),read(STATE),read(QUEUE)
+    for k,v in [('offset',0),('notifiedIds',[]),('approvedIds',[]),('rejectedIds',[]),('activeBatch',None)]: state.setdefault(k,v)
+    queue.setdefault('items',[])
+    articles=drafts['items']
+    lookup={article_id(a):a for a in articles}
+    updates=telegram('getUpdates',{'offset':state['offset'],'timeout':0,'allowed_updates':['callback_query']})
     for update in updates:
-        callback = update.get("callback_query", {})
-        message = callback.get("message", {})
-        sender = callback.get("from", {}).get("id")
-        chat = message.get("chat", {}).get("id")
-
-        state["offset"] = update["update_id"] + 1
-
-        if sender != CHAT_ID or chat != CHAT_ID:
+        cb=update.get('callback_query',{})
+        state['offset']=update['update_id']+1
+        if cb.get('from',{}).get('id')!=CHAT_ID or cb.get('message',{}).get('chat',{}).get('id')!=CHAT_ID:
+            persist(drafts,state,queue); continue
+        action,_,bid=cb.get('data','').partition(':')
+        batch=state['activeBatch']
+        if action not in ('batchapprove','batchreject') or not batch or batch['id']!=bid or not batch.get('ready'):
+            persist(drafts,state,queue); acknowledge(cb,'Old or inactive review. Use the latest batch.'); continue
+        selected=[lookup.get(aid) for aid in batch['ids']]
+        if any(a is None or not eligible(a,state) or fingerprint(a)!=batch['fingerprints'][article_id(a)] for a in selected):
+            state['activeBatch']=None
+            persist(drafts,state,queue)
+            acknowledge(cb,'Drafts changed. Review the new batch.')
+            send('Germany batch changed; no articles were approved. A fresh review is required.')
             continue
+        stamp=now()
+        for a in selected:
+            aid=article_id(a)
+            if action=='batchapprove':
+                a.update(status='scheduled',editorApproved=True,approvedAt=stamp,publishAt=stamp)
+                if not any(article_id(q)==aid for q in queue['items']): queue['items'].append(dict(a))
+                state['approvedIds'].append(aid)
+            else:
+                a.update(status='rejected',editorApproved=False,rejectedAt=stamp)
+                state['rejectedIds'].append(aid)
+        state['notifiedIds']=list(dict.fromkeys(state['notifiedIds']+batch['ids']))
+        state['activeBatch']=None
+        persist(drafts,state,queue)
+        acknowledge(cb,'Decision saved')
+        send(f"🇩🇪 {len(selected)} Germany articles " + ('approved and added to the publication queue.' if action=='batchapprove' else 'rejected.'))
+        return # one decision/batch per run
+    persist(drafts,state,queue)
+    batch=state['activeBatch']
+    if batch and batch.get('ready'):
+        print('Existing batch awaiting decision.'); return
+    if not batch:
+        # Migrate unresolved individual notifications into bulk review once.
+        candidates=[]; seen=set()
+        for a in articles:
+            aid=article_id(a)
+            if eligible(a,state) and aid not in seen:
+                candidates.append(a); seen.add(aid)
+        candidates=candidates[:10]
+        if not candidates:
+            print('No eligible Germany drafts.'); return
+        ids=[article_id(a) for a in candidates]
+        batch={'id':os.urandom(12).hex(),'ids':ids,'fingerprints':{article_id(a):fingerprint(a) for a in candidates},'sent':0,'ready':False}
+        state['activeBatch']=batch
+        persist(drafts,state,queue)
+    selected=[lookup.get(aid) for aid in batch['ids']]
+    if any(a is None or not eligible(a,state) or fingerprint(a)!=batch['fingerprints'][article_id(a)] for a in selected):
+        state['activeBatch']=None; persist(drafts,state,queue)
+        print('Drafts changed; run again for a new review.'); return
+    for i in range(batch['sent'],len(selected)):
+        a=selected[i]
+        text=f"🇩🇪 Germany article {i+1}/{len(selected)}\n\n{a['title']}\n\n{a['summary']}\n\n{a['articleBody']}\n\nSource: {a.get('originalUrl') or a.get('url')}"
+        for part in chunks(text): send(part)
+        batch['sent']=i+1; persist(drafts,state,queue)
+    count=len(selected)
+    summary='🇩🇪 Germany — Bulk editorial review\n\n'+f'{count} articles ready for review.\n\n'+'\n'.join(f'{i+1}. {a["title"][:180]}' for i,a in enumerate(selected))+'\n\nVerify every article and source before approving.'
+    # Record readiness before exposing actionable buttons; recover delivery failures by rerunning after inspecting Telegram.
+    send(summary,[[{'text':f'✅ Approve all {count}','callback_data':'batchapprove:'+batch['id']},{'text':'❌ Reject batch','callback_data':'batchreject:'+batch['id']} ]])
+    batch['ready']=True
+    state['notifiedIds']=list(dict.fromkeys(state['notifiedIds']+batch['ids']))
+    persist(drafts,state,queue)
+    print(f'Germany bulk review sent: {count} articles.')
 
-        action, _, aid = callback.get(
-            "data", ""
-        ).partition(":")
-
-        if action not in ("approve", "reject"):
-            continue
-
-        article = next((
-            a for a in articles
-            if article_id(a) == aid
-            and a.get("countryCode") == "DE"
-            and a.get("status") == "draft"
-        ), None)
-
-        if article is None:
-            continue
-
-        if aid in state["approvedIds"]:
-            continue
-
-        if aid in state["rejectedIds"]:
-            continue
-
-        if action == "approve":
-            article["status"] = "scheduled"
-            article["editorApproved"] = True
-            article["approvedAt"] = now()
-            article["publishAt"] = now()
-
-            if not any(
-                article_id(a) == aid
-                for a in queue["items"]
-            ):
-                queue["items"].append(dict(article))
-
-            state["approvedIds"].append(aid)
-
-            confirmation = (
-                "✅ Germany article approved.\n\n"
-                + article["title"]
-                + "\n\nAdded to publication queue."
-            )
-
-        else:
-            article["status"] = "rejected"
-            article["editorApproved"] = False
-            article["rejectedAt"] = now()
-
-            state["rejectedIds"].append(aid)
-
-            confirmation = (
-                "❌ Germany article rejected.\n\n"
-                + article["title"]
-            )
-
-        persist(drafts, state, queue)
-
-        try:
-            telegram("answerCallbackQuery", {
-                "callback_query_id": callback["id"]
-            })
-        except Exception:
-            print("Callback acknowledgement expired.")
-
-        send(confirmation)
-
-    persist(drafts, state, queue)
-
-    notified = set(state["notifiedIds"])
-    approved = set(state["approvedIds"])
-    rejected = set(state["rejectedIds"])
-
-    eligible = [
-        article for article in articles
-        if article.get("countryCode") == "DE"
-        and article.get("status") == "draft"
-        and not article.get("editorApproved")
-        and article_id(article) not in notified
-        and article_id(article) not in approved
-        and article_id(article) not in rejected
-    ]
-
-    for article in eligible[:10]:
-        aid = article_id(article)
-
-        text = (
-            "🇩🇪 RevenueInfoTech Germany\n\n"
-            f"Title: {article.get('title', '')}\n\n"
-            f"Category: {article.get('category', '')}\n\n"
-            f"Summary:\n{article.get('summary', '')}\n\n"
-            f"Full Article:\n"
-            f"{article.get('articleBody', '')}\n\n"
-            f"Source:\n{article.get('originalUrl', '')}"
-        )
-
-        for start in range(0, len(text), 1800):
-            send(text[start:start + 1800])
-
-        send(
-            "Review the source and article before approving.",
-            [[
-                {
-                    "text": "✅ Approve",
-                    "callback_data": f"approve:{aid}"
-                },
-                {
-                    "text": "❌ Reject",
-                    "callback_data": f"reject:{aid}"
-                }
-            ]]
-        )
-
-        state["notifiedIds"].append(aid)
-        persist(drafts, state, queue)
-
-    print("Germany Telegram review completed.")
-
-
-if __name__ == "__main__":
-    main()
+if __name__=='__main__': main()
