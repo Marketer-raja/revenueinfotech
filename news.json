@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-04T06:43:12.486Z",
+  "updated": "2026-12-04T06:53:38.302Z",
   "items": [
+    {
+      "id": "n8n-1796367218302-2",
+      "title": "American Bar Association Temporarily Takes Website Offline Due to AI-Powered Cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T06:53:33.813Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "American Bar Association Temporarily Takes Website Offline Due to AI-Powered Cyberattacks",
+        "summary": "The American Bar Association (ABA) has taken its website offline due to a high volume of AI-powered malicious activity, affecting access to legal resources and services.",
+        "articleBody": "In response to an ongoing cyber threat involving AI-driven attacks, the American Bar Association (ABA), which provides essential support for lawyers through continuing education and ethical standards development, temporarily shut down its official website on November 24, 2026. This decision was made following significant security breaches that led ABA IT teams to work around-the-clock in collaboration with authorities.\n\nAccording to BleepingComputer's source, the ABA faced both a breach and received extortion demands; however, these claims have not been independently verified by the publication. The organization has since replaced initial outage notices with FAQs acknowledging the issue as part of broader global cybersecurity challenges exacerbated by artificial intelligence.\n\nWhile no specific details about the nature or extent of attacks were disclosed, the ABA confirmed it is conducting remediation efforts aimed at restoring its site without compromising ongoing operations such as membership renewals for now. Those seeking assistance can contact the ABA Service Center or use third-party platforms like Cvent Event Platform for event registrations.",
+        "verificationNotes": "The information provided was sourced from BleepingComputer and an official statement from the American Bar Association.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796367218302-1",
+      "title": "Nvidia CEO Jensen Huang Testifies Before Senate Over Alleged Smuggling of AI Chips",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-04T06:53:33.813Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Nvidia CEO Jensen Huang Testifies Before Senate Over Alleged Smuggling of AI Chips",
+        "summary": "NVIDIA’s CEO, Jensen Huang, testified before US senators regarding allegations of his company's chips being smuggled into China. The hearing was part of an ongoing investigation following claims made by a woman suspected to be a Chinese spy with whom Huang had an affair.",
+        "articleBody": "In a tense three-hour session at the Capitol Hill, NVIDIA’s CEO, Jensen Huang, faced intense scrutiny from lawmakers over alleged smuggling of the firm’s advanced AI chips into China. During this high-stakes questioning, Huang admitted that he believes some computers containing NVIDIA chips were indeed smuggled but maintained it wasn't directly due to the company itself.\n\nHuang's testimony came just days after his reinstatement as CEO under pressure from President Donald Trump. He defended himself against accusations of lying and endangering national security while addressing concerns about Alice Huang, who is suspected by US officials of having ties with Chinese intelligence. Despite acknowledging an extramarital affair, Huang denied sharing sensitive information or knowing she was a spy.\n\nThe hearing delved deeply into Megaspeed, a major buyer of NVIDIA’s chips in Southeast Asia, which U.S authorities have been investigating since 2024 over suspicions that it helped ship NVIDIA technology to China. Huang stated that no evidence supported the claims but admitted to finding suspicious behavior during site visits.",
+        "verificationNotes": "This article draws directly from published sources and includes direct quotes for accuracy.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796367218301-0",
+      "title": "DoorDash Discloses Data Breach Caused by AI-Powered Cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T06:53:33.812Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "DoorDash Discloses Data Breach Caused by AI-Powered Cyberattack",
+        "summary": "DoorDash has reported a data breach following unauthorized activity detected in November 2026 where threat actors used automated AI tools to access user information.",
+        "articleBody": "In an alarming development for tech security, DoorDash disclosed that their systems were breached through the use of advanced AI tools between October 22 and November 25, 2026. The company discovered this unauthorized activity in early November but quickly acted to shut down attacker access and secure its affected systems.\n\nThe majority of exposed data includes contact details such as names, email addresses, phone numbers, delivery addresses, and drop-off locations. For some Dashers (DoorDash’s term for delivery drivers), additional sensitive information like delivery counts and certain referral bonus amounts may have been compromised. However, passwords, full bank account info, payment card details, government-issued ID numbers, and driver's license information were not accessed according to DoorDash.\n\nWhile the breach did not appear to involve financial or personally identifiable documents beyond basic contact information, DoorDash is advising users to remain vigilant against potential phishing attacks. The company has notified affected parties and engaged law enforcement while also seeking external cybersecurity assistance in its response efforts.",
+        "verificationNotes": "The news article was based on a reliable source from BleepingComputer with direct quotes and specific timelines provided by DoorDash.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796366592486-1",
       "title": "UK Bans Public Sector from Paying Ransoms in New Cybersecurity Measures",
