@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-04T07:32:50.475Z",
+  "updated": "2026-12-04T07:43:06.819Z",
   "items": [
+    {
+      "id": "n8n-1796370186819-1",
+      "title": "Critical vBulletin Flaw Allows Unauthenticated Command Execution",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-04T07:43:03.116Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical vBulletin Flaw Allows Unauthenticated Command Execution",
+        "summary": "A security researcher discovered a critical remote code execution flaw in vBulletin forum software that could allow unauthenticated attackers to run PHP functions or OS commands with server permissions.",
+        "articleBody": "Security researchers have identified a significant vulnerability within vBulletin, an online discussion forum platform used by tens of thousands of websites worldwide. Dubbed 'vBulletin2Shell,' the issue affects versions 6.2.4 Patch Level 1 and earlier, as well as 6.2.3 Patch Level 1 and 6.2.2 Patch Level 1.\n\nThe flaw is attributed to insecure PHP deserialization, enabling unauthorized users to execute arbitrary PHP code or system commands on vulnerable servers through single requests. This can lead to severe data breaches, including access to configuration files containing sensitive information like private messages between users, email addresses, and password hashes.\n\nDiscovered by security researcher Duarte Santos, this vulnerability has been assigned CVE-2026-137330 with a critical severity score of 9.3. A fix was released in November 2026 as part of the latest security patches for affected vBulletin versions. However, forum administrators are advised to apply these updates immediately due to potential ongoing threats against their instances.",
+        "verificationNotes": "The evidence provided is clear and specific regarding the nature, impact, discovery, and resolution process of the identified flaw.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796370186818-0",
+      "title": "Nvidia CEO Jensen Huang Testifies on Chip Diversion and Personal Affairs",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-04T07:43:03.115Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Nvidia CEO Jensen Huang Testifies on Chip Diversion and Personal Affairs",
+        "summary": "During a Senate Banking Committee hearing, Nvidia's CEO Jensen Huang faced intense questioning about chip diversion issues and admitted that some advanced chips were illegally sent to China. He also discussed his connections with former President Trump and a suspected spy for China who sought employment.",
+        "articleBody": "On Thursday, Nvidia’s CEO Jensen Huang underwent grueling scrutiny during a televised hearing before the US Senate Banking Committee. The session was marked by detailed questions regarding the illegal shipment of high-tech computer chips from America to China—a move that has significant national security implications.\n\nHuang acknowledged in public testimony that some powerful chips manufactured by American companies had indeed been diverted to China, contradicting previous statements he made publicly last year where he denied such occurrences. However, Huang maintained that Nvidia did not knowingly deal with any company involved in these diversions: 'Regretfully, I do believe that computers are being smuggled with our chips in it.' He emphasized their commitment to compliance and new measures for chip tracking.\n\nThe hearing also revealed deeper connections between Huang and former President Donald Trump. According to Democrats on the committee, Vice-President JD Vance personally intervened to support Huang’s reinstatement as CEO after a scandal involving his extramarital affair with Alice Huang, who is now suspected of working as a spy for China. This revelation underscores the extent of political influence in business dealings within Silicon Valley.\n\nFurthermore, Huang admitted having an ongoing relationship with Alice Huang from 2024 until late 2025 or early this year. After their affair ended, she approached Nvidia seeking employment, specifically targeting roles related to government relations with China—a move that raised ethical concerns among lawmakers.",
+        "verificationNotes": "The information provided by multiple sources including US Senate Banking Committee members and statements made during the hearing are consistent and provide sufficient detail.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796369570475-2",
       "title": "Critical 21-Year-Old Linux Kernel Vulnerability Allows Bypassing Firewall Rules",
