@@ -63,8 +63,10 @@ def local_candidates(prompt, schema):
             DISABLED.add('OLLAMA'); print('OLLAMA paused:',type(e).__name__,flush=True)
 
 
+
 def candidates(prompt, schema=None):
     schema = schema or DRAFT_SCHEMA
     prompt += "\nReturn exactly one JSON object matching this schema: " + json.dumps(schema)
-   yield from cloud_candidates(prompt, schema)
-   yield from local_candidates(prompt, schema)
+    yield from cloud_candidates(prompt, schema)
+    yield from local_candidates(prompt, schema)
+
