@@ -1,6 +1,30 @@
 {
   "offset": 384398659,
-  "activeBatch": null,
+  "activeBatch": {
+    "id": "40869ba43742f8906c51ed41",
+    "ids": [
+      "07354a10a40ec47ed0662799",
+      "d4b94611b6750a4b3d62e475",
+      "fffb8de8e7411e631f35af02",
+      "345e73dd7d4162b0e42fdf4d",
+      "f145a76b0fb7722303bbb72c",
+      "ff797abb15e8ac6c808254a6",
+      "f5c431c5ef95f9e3106d8839",
+      "bd5bf9bcd9c57b3138e4bef0"
+    ],
+    "fingerprints": {
+      "07354a10a40ec47ed0662799": "01357cd4be03ae8842a66d8a1aa6b41f70d847a3dcbd4c7347bdebc77175ad12",
+      "d4b94611b6750a4b3d62e475": "619e9f7416a4a3ace8c01fbf7e33883d715034237c12d42194b0153160165521",
+      "fffb8de8e7411e631f35af02": "8c068dced87206039fcc603c6783aac950cdbdf104177b4155140d69eca26f14",
+      "345e73dd7d4162b0e42fdf4d": "1cc43926fd10f1fe9453c2e0febd1e3fad979b0ab685bcc898991892923c964e",
+      "f145a76b0fb7722303bbb72c": "b1cea121d3f11a8660561f5a303b3a22453b3554ad6f2e7e9b4985d0e4f4d361",
+      "ff797abb15e8ac6c808254a6": "44d7dc5c1f2ab69956c1c5258030d2322a7fa2d8ab5de2a1fceaeb0a5850ddb7",
+      "f5c431c5ef95f9e3106d8839": "1fc02f40dc6902b051221e025f08d40ea72a908b973458e8d770ef0310a688ba",
+      "bd5bf9bcd9c57b3138e4bef0": "a0ef00317fac8ffd3478c8229787c53e5da68b49d0e3db345e06578e5db97157"
+    },
+    "sent": 0,
+    "ready": false
+  },
   "notifiedIds": [
     "f70a74ea865f1bfaebb14c97",
     "0329a44059ca813ca2633c80",
