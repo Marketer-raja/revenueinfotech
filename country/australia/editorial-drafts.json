@@ -32,9 +32,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9jcnlwdG9jdXJyZW5jeS1tYXJrZXQtZHJvcHMtYWZ0ZXItdXMtYWdlbmN5LXdhcm5zLW9uLWVuY3J5cHRpb24v",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T11:59:30.922Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T11:59:30.922Z",
+      "approvedAt": "2026-12-05T14:24:45.494392+00:00",
+      "publishAt": "2026-12-05T14:24:45.494392+00:00"
     }
   ],
   "updated": "2026-12-05T11:59:30.922Z",
