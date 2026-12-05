@@ -20,7 +20,7 @@ def decode(raw):
     return obj
 
 def cloud_candidates(prompt, schema):
-    configs=[('GROQ','https://api.groq.com/openai/v1/chat/completions','openai/gpt-oss-120b'),('GEMINI','https://generativelanguage.googleapis.com/v1beta/models','gemini-3.8-flash'),('OPENROUTER','https://openrouter.ai/api/v1/chat/completions','openrouter/free'),('MISTRAL','https://api.mistral.ai/v1/chat/completions','mistral-small-latest')]
+    configs=[('GROQ','https://api.groq.com/openai/v1/chat/completions','openai/gpt-oss-120b'),('GEMINI','https://generativelanguage.googleapis.com/v1beta/models','gemini-3.5-flash-lite'),('OPENROUTER','https://openrouter.ai/api/v1/chat/completions','openrouter/free'),('MISTRAL','https://api.mistral.ai/v1/chat/completions','mistral-small-latest')]
     for name,url,model in configs:
         key=os.getenv(name+'_API_KEY','')
         if not key or os.getenv(name+'_FREE_CONFIRMED')!='yes' or name in DISABLED: continue
