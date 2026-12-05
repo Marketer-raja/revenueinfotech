@@ -1,7 +1,17 @@
 {
   "offset": 74634345,
   "notifiedIds": [
-    "dd6c7c0b81fa6a2682af7f89"
+    "dd6c7c0b81fa6a2682af7f89",
+    "4cb410eec76a91d97d0f4e52",
+    "dbdd52416c36af29ae2a251c",
+    "0a0a7f3767b1c3746272d92d",
+    "8de8275105f8781eacfc982c",
+    "3421d5257cee7e3ba60e8226",
+    "6bb0458d7477c66d3d93d7e3",
+    "fbac2905621932ad0d6f92fe",
+    "c25d6aef8f59b5a0f27a8334",
+    "fd73a9425ab10c69c484ece8",
+    "b37fe343b270a5a9e385f95a"
   ],
   "approvedIds": [
     "dd6c7c0b81fa6a2682af7f89"
@@ -34,6 +44,6 @@
       "b37fe343b270a5a9e385f95a": "fffe46d616ce07133b476a84efd353c0a49a977af18901edb8b753ad27d64bc2"
     },
     "sent": 10,
-    "ready": false
+    "ready": true
   }
 }
