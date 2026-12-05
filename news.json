@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T05:23:07.650Z",
+  "updated": "2026-12-05T05:56:26.086Z",
   "items": [
+    {
+      "id": "n8n-1796450186086-0",
+      "title": "Critical JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-05T05:56:24.114Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+        "summary": "Hackers are exploiting a recently disclosed authentication bypass vulnerability (CVE-2026-136858) in JetBrains' self-hosted build automation platform, TeamCity On-Premises.",
+        "articleBody": "Security researchers from watchTowr have reported that hackers are actively targeting the JetBrains TeamCity On-Premises version with a critical vulnerability. The flaw allows attackers to hijack build agents by guessing their IDs or using default values starting at '1'. This can lead to unauthorized access and manipulation of builds, potentially exposing sensitive credentials or executing malicious code.\n\nTeamCity is used for software development processes like compiling code, running tests, and automatic deployment. A build agent acts as worker software assigned tasks by the server. With this vulnerability, an attacker could impersonate trusted workers, compromising security in various ways such as reporting false results or modifying output files.\n\nJetBrains has released updates (2026.1.7, 2026.2.3, and 2026.3) addressing the issue but recommends users update immediately. They also offer a patch plugin for versions 2021.2 and later that can be installed without restarting the server on newer TeamCity editions. Administrators should look out for specific log entries indicating potential hijack attempts to ensure their systems remain secure.",
+        "verificationNotes": "The information provided is based directly from watchTowr's security report and JetBrains' official bulletin.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796448187650-2",
       "title": "Cybercriminals Use YouTube Videos to Spread Roblox-Themed Malware",
