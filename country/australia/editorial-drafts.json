@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS95b3UtZG8tbm90LWhhdmUtYS1jaG9pY2UtbmljZXMtZGFycmVuLXJ1c2h3b3J0aC1vbi10aGUtYWdlbnQtd2F2ZS1hYm91dC10by1oaXQtYXVzdHJhbGlhbi1idXNpbmVzc2Vz",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.855Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.855Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "US Nvidia Security Scandal Highlights Global Tech Policy Tensions",
@@ -72,9 +74,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvZm9yZWlnbi1hZmZhaXJzL3J1YmlvLW1lbW8tdHJpZ2dlcmVkLXVzLXNlY3VyaXR5LXNjYW5kYWwtb3Zlci1udmlkaWEtY2VvLXdoaXRlLWhvdXNlLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.853Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.853Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "Global AI Leaders Sign Dumfries House Agreement Following Buckingham Palace Meeting",
@@ -110,9 +114,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9haS1naWFudHMtY29tbWl0LXRvLWh1bWFuLWNlbnRyZWQtcHJpbmNpcGxlcy1mb2xsb3dpbmctbWVldGluZy13aXRoLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.851Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.851Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "Woolworths Cyber Attack Exposes Personal Details of 14 Million Australians",
@@ -148,9 +154,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC93b29sd29ydGhzLWRhdGEtYnJlYWNoLXB1dHMtbWlsbGlvbnMtYXQtcmlzay1vZi1zY2Ftcy8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.849Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.849Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "Google to Require Verified Developer Identities for All Android Apps in Australia by 2027",
@@ -186,9 +194,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2ludGVybmV0LW5ld3MvYW5kcm9pZC13aWxsLXNvb24tb25seS1pbnN0YWxsLWFwcHMtZnJvbS12ZXJpZmllZC1kZXZlbG9wZXJzLWhlcmVzLXdoYXQtY2hhbmdlcy8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.849Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.849Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "Essential AI Red Teaming Tools for Australian Organisations Securing LLMs",
@@ -224,9 +234,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzLzYtYWktcmVkLXRlYW1pbmctdG9vbHMtd29ydGgta25vd2luZy1pbi0yMDI3Lw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.849Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.849Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "How Australian Travellers Can Set Up a UK eSIM Before Flying",
@@ -262,9 +274,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2ludGVybmV0LW5ld3MvaGVhZGluZy10by10aGUtdWstaG93LXRvLXNldC11cC1hbi1lc2ltLW9uLWlwaG9uZS1hbmQtYW5kcm9pZC1iZWZvcmUteW91LWZseS8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.849Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.849Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "Implementing the ASD's Essential Eight in Small Australian Offices",
@@ -300,9 +314,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzL3RoZS1lc3NlbnRpYWwtZWlnaHQtZm9yLXNtYWxsLW9mZmljZXMtd2hlcmUtdG8tc3RhcnQv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.848Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.848Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "When Melbourne Businesses Should Look Beyond Template Websites",
@@ -338,9 +354,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzL3doZW4taXMtaXQtdGltZS1mb3ItYnVzaW5lc3Nlcy10by1tb3ZlLWJleW9uZC10ZW1wbGF0ZS1iYXNlZC13ZWJzaXRlcy8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.844Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.844Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "How Age Verification Technology Works Across Australian Social Media Platforms",
@@ -376,9 +394,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzL2hvdy1hZ2UtY2hlY2tzLWFjdHVhbGx5LXdvcmstYWZ0ZXItYXVzdHJhbGlhcy11bmRlci0xNi1zb2NpYWwtbWVkaWEtYmFuLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-05T18:07:49.843Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-05T18:07:49.843Z",
+      "approvedAt": "2026-12-05T18:12:32.232615+00:00",
+      "publishAt": "2026-12-05T18:12:32.232615+00:00"
     },
     {
       "title": "Crypto Markets Stumble Following US Security Warning Over Encryption Vulnerabilities",
