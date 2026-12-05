@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T11:23:35.300Z",
+  "updated": "2026-12-05T11:33:30.707Z",
   "items": [
+    {
+      "id": "n8n-1796470410707-0",
+      "title": "Rapid Evolution in Cybersecurity Amidst AI Integration",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T11:33:29.432Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Rapid Evolution in Cybersecurity Amidst AI Integration",
+        "summary": "The cybersecurity industry is undergoing significant transformation as organizations integrate artificial intelligence (AI) into their digital environments. This shift introduces new challenges and requires innovative solutions to ensure trust, visibility, and control.",
+        "articleBody": "Cybersecurity is facing a period of rapid change due to the increasing integration of AI systems within cloud environments, interconnected applications, and critical software. As attackers employ more sophisticated methods to exploit identities, vulnerabilities, and gaps in security, companies are seeking advanced technologies that can enhance their defenses while maintaining operational efficiency.\n\nCertiK, for instance, uses formal verification techniques to build trust infrastructure across blockchain, digital assets, and other critical software areas. Meanwhile, Strike48 offers an agentic orchestration platform designed to connect security operations with existing technology stacks through pre-built AI agents capable of automating various tasks like alert triage and threat hunting.\n\nRed Access provides agentless security solutions focusing on user session activities, ensuring data protection without the need for additional agents. Agen.co ensures accountability by linking every action taken by AI agents directly to a human identity, preventing unauthorized activity in real-time. Salt Security helps organizations secure their full agentic AI environment from models and services down to connected business systems, providing visibility into how these agents interact with sensitive information.\n\nGeordie AI's Beam platform monitors AI behavior across environments, offering contextual guidance and enforcement while connecting this activity to operational performance metrics. BARR Advisory assists businesses in establishing comprehensive cybersecurity programs that align with regulatory requirements, emphasizing practical risk-based approaches to enhance overall security posture.",
+        "verificationNotes": "The article is based on insights provided by the report 'The State of Cybersecurity in Age of AI' published at https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796469815300-0",
       "title": "G.SKILL Website Compromised to Distribute Malware in Software Downloads",
