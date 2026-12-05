@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T12:13:06.626Z",
+  "updated": "2026-12-05T18:23:32.998Z",
   "items": [
+    {
+      "id": "n8n-1796495012998-0",
+      "title": "FBI Warns Hackers Are Using Autonomous AI for Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T18:23:31.354Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "FBI Warns Hackers Are Using Autonomous AI for Cyberattacks",
+        "summary": "The U.S. Federal Bureau of Investigation (FBI) has issued an advisory warning about the use of autonomous artificial intelligence frameworks in cyber attacks targeting government agencies, law enforcement, and critical infrastructure organizations.",
+        "articleBody": "In recent months, hackers have been employing advanced AI tools to automate their intrusion methods against various targets around the world, according to a new FBI alert. These automated systems can perform tasks from reconnaissance through data theft with minimal human intervention. The bureau specifically highlights ARTEX as one such tool that was adopted by attackers shortly after its release on July 13th.\n\nARTEX is part of what the FBI calls Super Intelligence-driven assaults, where machines take over many steps while humans set goals and monitor operations. Other examples include Cairn, PentAGI, HexStrike, and Cyber Strike AI. CISA has reported responding to incidents involving these frameworks at federal agencies, state/local governments, and critical infrastructure organizations across multiple sectors in the United States since November 2026.\n\nThe FBI's advisory provides detailed guidance for defenders, including reducing attack surfaces, hardening identities, patching vulnerabilities, monitoring logs, and automating containment measures. The alert also offers indicators that could signal an ongoing threat from such autonomous tools.",
+        "verificationNotes": "Information is derived directly from official statements by U.S. Federal Bureau of Investigation (FBI) and CISA regarding the use of AI-driven cyberattacks.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796472786625-1",
       "title": "King Charles III Puts Forward 'Dumfries House Principles' on Responsible AI Development",
