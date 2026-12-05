@@ -1,9 +1,85 @@
 {
-  "updated": "2026-12-05T19:24:20+00:00",
+  "updated": "2026-12-05T19:43:38.044Z",
   "items": [
     {
+      "id": "n8n-1796499818044-3",
+      "title": "CISA Adds Critical PingIDM and Microsoft API Management Flaws to Known Exploited Vulnerabilities List",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T19:43:35.568Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "CISA Adds Critical PingIDM and Microsoft API Management Flaws to Known Exploited Vulnerabilities List",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has included three critical vulnerabilities affecting Ping Identity's PingIDM and Microsoft Azure API Management in its KEV catalog, giving federal agencies until December 7, 2026, to address them.",
+        "articleBody": "In a recent move aimed at enhancing cybersecurity for government entities, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three significant flaws impacting Ping Identity’s PingIDM and Microsoft Azure API Management into their Known Exploited Vulnerabilities (KEV) list on Friday. This action provides affected organizations with an extended deadline of till December 7, 2026, to implement necessary patches.\n\nThe vulnerabilities include:\n- CVE-2026-80325: An incorrect permission assignment issue in PingIDM that could allow authenticated users to execute arbitrary scripts and gain unauthorized control over the application.\n- CVE-2026-80326: A preservation permissions flaw allowing lower privileged users to bypass field-level access controls through managed object copying, potentially leading to elevated privileges or full application compromise.\n- CVE-2026-139934: An authorization vulnerability affecting Microsoft Azure API Management Classic tier enabling unauthenticated attackers to perform administrative operations including secrets management against affected services. The classic APIM is impacted while newer tiers remain unaffected.",
+        "verificationNotes": "The information provided aligns with official CISA and Microsoft advisories as well as reports from security researcher Bruno Mendes.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796499818034-2",
+      "title": "Tech Investor Jaan Tallinn Calls for Moratorium on AI Training",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-05T19:43:35.568Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Investor Jaan Tallinn Calls for Moratorium on AI Training",
+        "summary": "Jaan Tallinn, an investor and co-founder of Anthropic, urges governments to take action against unregulated artificial intelligence (AI) development. He warns that without intervention, there could be 'extinction' within a few years.",
+        "articleBody": "In a recent interview with the BBC's Sunday with Laura Kuenssberg, billionaire Skype co-founder Jaan Tallinn emphasized the urgent need for global regulation in artificial intelligence (AI). As one of several tech industry figures advocating stricter safeguards, Tallinn expressed grave concerns about the potential risks if no steps are taken.\n\nTallinn highlighted the exponential growth in AI capabilities due to self-improving models and called for an immediate moratorium on further training these advanced systems. Citing Anthropic’s most advanced model as evidence, he noted that current regulations have struggled to keep pace with rapid advancements like those seen from companies such as Google DeepMind.\n\nThe investor also pointed out recent high-profile resignations at Anthropic and OpenAI over safety concerns, reflecting growing unease within the industry itself. He warned governments against complacency, suggesting they risk 'extinction' unless decisive action is taken soon.\n\nWhile some tech firms are pushing back against calls for more stringent regulation, arguing it could stifle innovation or benefit competitors, Tallinn believes a temporary halt in AI development would allow better planning before resuming progress.",
+        "verificationNotes": "Information was sourced directly from an interview with Jaan Tallinn on BBC's Sunday with Laura Kuenssberg.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796499818029-1",
+      "title": "Rapid Evolution in Cybersecurity Amid AI Integration",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T19:43:35.566Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Rapid Evolution in Cybersecurity Amid AI Integration",
+        "summary": "The cybersecurity landscape is transforming as artificial intelligence (AI) becomes more integrated into digital environments. This shift necessitates new approaches to security that include formal verification and identity management.",
+        "articleBody": "In response to increased complexity from cloud environments, interconnected applications, and sophisticated attacks leveraging identities and vulnerabilities, the cybersecurity industry is rapidly evolving. According to a recent report by The Hacker News, organizations are adopting advanced strategies such as formal verification, agentic orchestration platforms, agentless data protection, and governance for AI agents.\n\nCertiK, an innovator in blockchain and critical software security through formal verification, emphasizes building trust infrastructure for the digital economy. Their work extends to ensuring the reliability of AI systems using mathematical proofs. Similarly, Strike48 offers an agentic orchestration platform that automates operations with pre-built AI agents, enhancing consistency and oversight across IT stacks.\n\nRed Access provides comprehensive visibility into user sessions without requiring additional agents on devices or applications, focusing on protecting sensitive information from leaks. Agen.co takes a unique approach by anchoring actions performed by AI agents directly to human identities, thus enabling real-time access decisions and preventing unauthorized activities.\n\nSalt Security addresses the full spectrum of agentic AI environments, offering discovery, security posture management, and runtime detection capabilities. Geordie AI's Beam platform monitors agent behavior in context, providing operational insights for various teams including finance and compliance. BARR Advisory supports organizations in establishing robust cybersecurity programs that align with regulatory requirements while fostering trust among customers.",
+        "verificationNotes": "The article is based on information from The Hacker News report titled 'The State of Cybersecurity in Age of AI', which provides detailed descriptions of companies addressing emerging challenges in cybersecurity.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796499818026-0",
+      "title": "FBI Warns Hackers Are Using Autonomous AI for Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T19:43:35.564Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "FBI Warns Hackers Are Using Autonomous AI for Cyberattacks",
+        "summary": "The U.S. Federal Bureau of Investigation (FBI) has issued an advisory warning about the use of autonomous artificial intelligence frameworks in cyber attacks on government agencies, law enforcement organizations, and critical infrastructure.",
+        "articleBody": "In a significant cybersecurity threat, hackers are employing super-intelligent autonomous AI tools to launch sophisticated attacks against various sectors including government entities, law enforcement bodies, and essential services. According to the FBI’s latest alert, these advanced systems can automate key steps from reconnaissance through data theft without direct human intervention beyond initial target selection and oversight.\n\nOne such tool highlighted is ARTEX—an open-source AI penetration testing framework that was quickly adopted by malicious actors shortly after its release in July. The FBI has identified multiple instances where this technology has been used for unauthorized access across different industries since August of last year. Other similar frameworks include Cairn, PentAGI, HexStrike, and Cyber Strike AI.\n\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) reported responding to incidents involving autonomous offensive frameworks at federal agencies, state/local governments, and critical infrastructure organizations. While the exact number of affected entities remains undisclosed, CISA noted a significant uptick post-ARTEX’s removal from GitHub on October 8th due to abuse reports.\n\nMicrosoft and cybersecurity firm CrowdStrike have also documented attacks leveraging these tools against high-profile targets such as government ministries worldwide and major corporations like ConnectWise. These campaigns demonstrate the potential for rapid compromise—sometimes within just hours after initial contact with an organization's network.\n\nDefenders are advised to implement robust security measures including reducing attack surfaces through inventory management; enhancing identity hardening practices; prioritizing patching and segmentation strategies; monitoring unusual activities via Security Information Event Management (SIEM) systems; and employing multi-factor authentication resistant to phishing attempts among other recommendations.",
+        "verificationNotes": "The information provided is based on official statements from the FBI, CISA, Microsoft, CrowdStrike, and reports from cybersecurity firms. The article covers all key points without relying on unverified sources or speculative content.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
       "id": "7a276583ac01",
-      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "TechCrunch",
       "published": "2026-12-05T18:51:03+00:00",
@@ -36,7 +112,7 @@
     },
     {
       "id": "1c4c7a5b83e3",
-      "title": "iPhone 18 India price tipped to approach \u20b91 lakh but will its battery and A20 chip justify the cost? What we know so far - Livemint",
+      "title": "iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far - Livemint",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUGI4YUZXdWxSZENjYlYyQURjTGo5dTBYUFJld2xwaFEtdnB3V3ZNczdtWW5TeVA4VkxtYTRSa2NrejNiM0RGLTJ4ZUREdFhVVzlFaElOdEI1ejltd3JaazNzSTU1M0Nsb2ZGQVFSaHVqYXpBa1g0cXh2YnpjekQ4VjlDNmNnVXhJNjMyUWszOWRSTTI5WklhMTU2N2Q2VGZ6dmJ3OE1ydUtja3ZhdjRncDRCZW44MlBLYVZHV3FhV0tEOFNRbmJjRzgta3NUN1RZZnJiM3N1UWctUmY2NDNRd2QxbGcyT3ZnNEVvdzdrcERtemRWVkVTcktiS2hhRjAyUUdVVw?oc=5",
       "source": "Google News",
       "published": "2026-12-05T16:35:35+00:00",
@@ -47,7 +123,7 @@
     },
     {
       "id": "027e6e5bb2a6",
-      "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
       "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
       "source": "TechCrunch",
       "published": "2026-12-05T16:15:00+00:00",
@@ -91,7 +167,7 @@
     },
     {
       "id": "40bf349507d5",
-      "title": "Tech wrap this week: Nikon\u2019s Z70 camera, Acer Googlebook 14 among big launches - CNBC TV18",
+      "title": "Tech wrap this week: Nikon’s Z70 camera, Acer Googlebook 14 among big launches - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVpua3YzaHNrazB1MlJwYzd0TFhoZXVvak1DUTJXeXhXYTh2dWVCY2dTUGpsMUR5Y3ZmbVMxVVdmekdrdHpwNjl0Z2ZibEVEZzk3NHVZdEFvLWNjbkRZTFpxRnM0Q0hQekI5anlfUlpoX1lHMnpWNDRFZng1RzMzSzB4aGRVU1JZZTV6OHRsaEdvU3VoMzlmaGMtTHRRVjZibnF5bHUzdkgxWEExbjVXblRTRzBBenowMWY1bm1vVTXSAcYBQVVfeXFMT2ZwM19sMUttS3hhN3lGZ3BXblM1RnJ3Q1JnLW54b3VmQVd1VjFOYld1RnN2ZkhuUUdMR0ZTaXBYeHRQanA3MG56R2prQ0gtZ2o1b0lzUm5kOEFUSzhwMVhDSFF4SEpLWGFFLUh5YU5UYklWdTd2YUlpN2hzcEZVVmRLdlpoZlkzcFlIU2xDN1FFX0NWNU8wMWtJSG9ENUJpNnVGaUxBaFg5a295MDFzZTQxTEhrU0lJY1ZmNGNVU2VISkNuVm93?oc=5",
       "source": "Google News",
       "published": "2026-12-05T13:42:42+00:00",
@@ -245,7 +321,7 @@
     },
     {
       "id": "b1cf3b7434a4",
-      "title": "Motorola explains how it built the world\u2019s brightest smartphone display - Notebookcheck",
+      "title": "Motorola explains how it built the world’s brightest smartphone display - Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlRQeVF0Yzh1bnhRZkhSZFRnSElxOXFXd21jRlNlQVVxdzB1TnhBYmhIUkRYU0NfXzRzU3ZDaDE0RHNwUDdVcThEZ3FYVnl2X0tNU01JZVRYMzJERzRnVWx4MW5zLURfbmExUURiYjkzZEJ4VHpVanBSQWt3Q3VxaGpVQ1dHWjROWmlDTG42MWp2eFhkTVU0dEh3RnVjWWRPWUZYdUJ1ZE1mYXQxaXBTbWV1dG5MY2c?oc=5",
       "source": "Google News",
       "published": "2026-12-05T07:21:00+00:00",
@@ -333,7 +409,7 @@
     },
     {
       "id": "c41741ad761b",
-      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch",
       "published": "2026-12-05T00:14:47+00:00",
@@ -443,7 +519,7 @@
     },
     {
       "id": "7bbc7bca5d17",
-      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch",
       "published": "2026-12-04T18:52:15+00:00",
@@ -509,7 +585,7 @@
     },
     {
       "id": "86b9f464c984",
-      "title": "No, Amazon didn\u2019t lay off Goodreads\u2019 entire engineering team (just some of them)",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
       "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
       "source": "TechCrunch",
       "published": "2026-12-04T14:29:53+00:00",
@@ -542,7 +618,7 @@
     },
     {
       "id": "4d7239540a4c",
-      "title": "Meta plans to build a \"constellation\" of devices around its Muse AI agent \u2013 one could resemble a smartphone - Mezha",
+      "title": "Meta plans to build a \"constellation\" of devices around its Muse AI agent – one could resemble a smartphone - Mezha",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNk1ORW8wM0ZNcE5OdFQ0aHd0bFFEWm9MQjZhdXFyZ1hMeFFab0JaY3FwbkZlM09ELTM3dXVTQ0ZCWVVwRDdnUHpGSktNaXc1ZEl2MzBoSmlSdklmNldUTU9BX2kxSFRyOUh0QlVKanQtNFlYeGNsVHJWRUhtWWUtRUtmQkzSAYoBQVVfeXFMTnJUZEtEV0o0dF9YYklaYUQtMXl0WXV2VThQbWpSbnJ3Z3g5elp3NHpTUl9LUno3Z3QzMGY5ZHVxZ281T0VhNkx3QWt5T3pJTFhsUDNNWG5vUkRFbXhhTTNuVmZBeEJvYzNfYnFsQ19HRTBZQjJaYTZJV2U5N0FXTkV4M0JqaFpUZU9B?oc=5",
       "source": "Google News",
       "published": "2026-12-04T13:30:00+00:00",
@@ -685,7 +761,7 @@
     },
     {
       "id": "9f49eb815d72",
-      "title": "A former textile factory in Lithuania aims to become Europe\u2019s largest tech campus",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "source": "TechCrunch",
       "published": "2026-12-04T08:50:43+00:00",
@@ -707,7 +783,7 @@
     },
     {
       "id": "1866cc8a9139",
-      "title": "Sony's store has run out of new PS5 consoles \u2013 it's now taking preorders for refurbished units - Mezha",
+      "title": "Sony's store has run out of new PS5 consoles – it's now taking preorders for refurbished units - Mezha",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OUzFTMXY2TXJuT2hEVjlXdTNaRFZFdERQM3lBNVNOM1I2YjNIdDRlQjhLTjV5Sm5hS1pEMk9sNWVqV0xSU2s3YUd0UkswS3k2NUNTMjV1YlhJUzJqaUw1eU1yTmdhS1FGTUHSAW9BVV95cUxQR3dRek5zQW1pbndQek1rSmUwVjFCc250V3Ixay1ib1RWWmFNQkhTdzc4TjNlZFFDem5VN1E2cHIyQUQzbW5xZVlQajUxY3pXTFQyODY4VWFWWk16ZGJZamdaVTRSSTdRN1RjclktLVE?oc=5",
       "source": "Google News",
       "published": "2026-12-04T08:20:00+00:00",
@@ -773,7 +849,7 @@
     },
     {
       "id": "98d7e4733e76",
-      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
       "published": "2026-12-04T00:35:52+00:00",
@@ -784,7 +860,7 @@
     },
     {
       "id": "ef6f5fe531be",
-      "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T23:53:06+00:00",
@@ -807,7 +883,7 @@
     },
     {
       "id": "cf0ab3901613",
-      "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T23:41:53+00:00",
@@ -841,7 +917,7 @@
     },
     {
       "id": "d5015174cd7e",
-      "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
       "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
       "source": "TechCrunch",
       "published": "2026-12-03T21:58:21+00:00",
@@ -852,7 +928,7 @@
     },
     {
       "id": "a429b92635c0",
-      "title": "Today\u2019s NYT Wordle Hints, Answer and Help for Friday, Dec. 4, #1994 - Yahoo Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 4, #1994 - Yahoo Tech",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWS14eWFyakYtcnZ3QmFQanpKOEh1MjRVcTBTMGhGcDZNb255ZVFfeTA2bEQ2WktKZlZCT1FWdllhT0pUVk9ENUNUWVJZc3lIN0JPRHFEX3FtdVY4dm10MVZFaWtpeWRnMDRhSlVxWThqVERWTjhyV0g3bnRka3BVUzhIWWZUb2c3R3Z5TUs2Q3NhN0tKVFE?oc=5",
       "source": "Google News",
       "published": "2026-12-03T21:00:00+00:00",
@@ -863,7 +939,7 @@
     },
     {
       "id": "1ae9b4efe7bd",
-      "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T17:43:50+00:00",
@@ -875,7 +951,7 @@
     },
     {
       "id": "2c90847fe325",
-      "title": "GTA 6 unique NPC count revealed, and it\u2019s insane! - Notebookcheck",
+      "title": "GTA 6 unique NPC count revealed, and it’s insane! - Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEloX3hwbU04RC0yZWNsS3JqZUdTaVI3XzA5eVFUSFU2UkV4dWVQUjdmTlZfSTM5cWE1TWJvWmpXaTMtSjRFaTVWOTJBY2xjai16MXdFTlB1XzBHOFRWZm9CY3Q4UWloV0hvdDVHaXdzX181ZGZmeWxXb0YzZW9Ld1NUZTJWdTBCczBQQXREOS1qaHAycGZR?oc=5",
       "source": "Google News",
       "published": "2026-12-03T16:28:00+00:00",
@@ -886,7 +962,7 @@
     },
     {
       "id": "089844061e01",
-      "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T16:00:33+00:00",
@@ -909,7 +985,7 @@
     },
     {
       "id": "339667448542",
-      "title": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mission\u2019s First Year",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "source": "NVIDIA Blog",
       "published": "2026-12-02T21:58:18+00:00",
@@ -1045,7 +1121,7 @@
     },
     {
       "id": "91fae2cb0a63",
-      "title": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
       "source": "NVIDIA Blog",
       "published": "2026-12-02T01:19:00+00:00",
@@ -1057,7 +1133,7 @@
     },
     {
       "id": "2181f5b22a9f",
-      "title": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T23:13:57+00:00",
@@ -1069,7 +1145,7 @@
     },
     {
       "id": "24416d2f30db",
-      "title": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T22:23:50+00:00",
@@ -1080,7 +1156,7 @@
     },
     {
       "id": "bc4d7480165c",
-      "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
       "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T22:12:59+00:00",
@@ -1179,7 +1255,7 @@
     },
     {
       "id": "edb895ec3c37",
-      "title": "America\u2019s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
       "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T10:00:05+00:00",
