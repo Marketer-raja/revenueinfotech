@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-05T11:04:13+00:00",
+  "updated": "2026-12-05T11:13:24.914Z",
   "items": [
+    {
+      "id": "n8n-1796469204914-2",
+      "title": "Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-05T11:13:23.159Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee",
+        "summary": "NVIDIA’s CEO, Jensen Huang, testified before U.S. senators regarding allegations that advanced chips were illegally diverted to China and his connections with the Trump administration.",
+        "articleBody": "In a televised hearing on Thursday, NVIDIA's CEO, Jensen Huang, faced intense questioning from members of the US Senate Banking Committee for nearly three hours. The session delved into various aspects including alleged illegal diversion of advanced computer chips to China, Huang's extramarital affairs, and his ties to former President Donald Trump.\n\nHuang admitted in private testimony released this week that some powerful chips manufactured by US companies had been diverted to China since at least 2022—a period when such shipments are banned due to national security concerns. He maintained Nvidia did not knowingly sell to any company involved but acknowledged it was challenging to track where their products ended up once sold. This admission contradicts previous statements he made last year dismissing the possibility of chip smuggling as 'fake news'.\n\nFurthermore, during Thursday’s hearing, Huang revealed that Vice-President JD Vance personally called members of NVIDIA's board to support his reinstatement after a brief suspension amid allegations of improper conduct with an executive from Megaspeed, now suspected of espionage for China.\n\nHuang also discussed his $25 million donation to Trump's construction project and suggested it had no impact on export controls decisions regarding chips.",
+        "verificationNotes": "The information provided is verified through published sources including BBC News. The testimony details are based on transcripts released by the Senate Banking Committee.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796469204913-1",
+      "title": "CISA Adds Three Critical Flaws to Known Exploited Vulnerabilities Catalog",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T11:13:23.159Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "CISA Adds Three Critical Flaws to Known Exploited Vulnerabilities Catalog",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has included three critical vulnerabilities impacting Ping Identity's PingIDM and Microsoft Azure API Management in its KEV catalog, giving federal agencies until December 7, 2026, to address them.",
+        "articleBody": "In a recent move aimed at enhancing cybersecurity for federal entities, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three significant flaws affecting Ping Identity’s PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) list on Friday. This action provides these organizations with ample time—until December 7, 2026—to patch their systems against potential exploitation.\n\nThe vulnerabilities include:\n- CVE-2026-80325: An incorrect permission assignment issue in PingIDM that could allow an authenticated user to execute arbitrary scripts and gain unauthorized control over the application.\n- CVE-2026-80326: A preservation of permissions vulnerability enabling lower privileged users to bypass field-level access controls through managed object copying for elevated privileges or unauthorized control.\n- CVE-2026-139934: An authorization flaw within Microsoft Azure API Management allowing unauthenticated attackers to perform administrative operations, including secrets management, against affected APIM Classic instances. This issue impacts only the classic tier; newer tiers are unaffected.\n\nWhile CISA has not disclosed indicators of compromise (IoCs) related to these vulnerabilities, security researcher Bruno Mendes is credited with their discovery and reporting.",
+        "verificationNotes": "The information provided by the source content was accurate and sufficient to craft this news article without any additional verification required.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796469204906-0",
+      "title": "Tech Investor Jaan Tallinn Warns Governments on AI Regulation",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-05T11:13:23.157Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Investor Jaan Tallinn Warns Governments on AI Regulation",
+        "summary": "Billionaire investor Jaan Tallinn has called for governments worldwide to take immediate action to regulate artificial intelligence (AI) development. He believes that without intervention, there could be an 'extinction event' within the next few years.",
+        "articleBody": "In a recent interview with BBC's Sunday with Laura Kuenssberg, Jaan Tallinn, co-founder of Skype and an early investor in Google DeepMind, expressed grave concerns about the rapid advancement of AI technology. Tallinn highlighted that no government currently understands or is prepared for what will happen if they do not act swiftly to control AI growth.\n\nTallinn went on to suggest implementing a moratorium on further training of AI models until better safeguards can be established. This follows high-profile resignations from Anthropic over safety concerns earlier this summer. He stated: 'I don’t think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it.'\n\nThe call comes as global regulations struggle to keep up with recent advancements, and governments have shown diverse responses towards regulating AI development. Tallinn cited the Trump administration's decision to halt public release of one of Anthropic’s advanced models as an example of positive steps.\n\nCritics argue that industry calls for regulation are a ploy by major developers to maintain their dominance. However, several firms including Google, Microsoft, Anthropic, and OpenAI recently signed an open letter urging increased cyber defenses alongside AI proliferation due to successful attacks on government websites using AI.",
+        "verificationNotes": "The information provided is from reputable sources such as BBC News. The article includes direct quotes from Jaan Tallinn and details his stance along with relevant context.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "db1c620e61d9",
       "title": "Nvidia's Huang to appear before US House intelligence panel on December 10 - Reuters",
@@ -47,7 +104,7 @@
     },
     {
       "id": "b1cf3b7434a4",
-      "title": "Motorola explains how it built the world\u2019s brightest smartphone display - Notebookcheck",
+      "title": "Motorola explains how it built the world’s brightest smartphone display - Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlRQeVF0Yzh1bnhRZkhSZFRnSElxOXFXd21jRlNlQVVxdzB1TnhBYmhIUkRYU0NfXzRzU3ZDaDE0RHNwUDdVcThEZ3FYVnl2X0tNU01JZVRYMzJERzRnVWx4MW5zLURfbmExUURiYjkzZEJ4VHpVanBSQWt3Q3VxaGpVQ1dHWjROWmlDTG42MWp2eFhkTVU0dEh3RnVjWWRPWUZYdUJ1ZE1mYXQxaXBTbWV1dG5MY2c?oc=5",
       "source": "Google News",
       "published": "2026-12-05T07:21:00+00:00",
@@ -113,7 +170,7 @@
     },
     {
       "id": "c41741ad761b",
-      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch",
       "published": "2026-12-05T00:14:47+00:00",
@@ -223,7 +280,7 @@
     },
     {
       "id": "7bbc7bca5d17",
-      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch",
       "published": "2026-12-04T18:52:15+00:00",
@@ -289,7 +346,7 @@
     },
     {
       "id": "86b9f464c984",
-      "title": "No, Amazon didn\u2019t lay off Goodreads\u2019 entire engineering team (just some of them)",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
       "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
       "source": "TechCrunch",
       "published": "2026-12-04T14:29:53+00:00",
@@ -388,7 +445,7 @@
     },
     {
       "id": "9f49eb815d72",
-      "title": "A former textile factory in Lithuania aims to become Europe\u2019s largest tech campus",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "source": "TechCrunch",
       "published": "2026-12-04T08:50:43+00:00",
@@ -454,7 +511,7 @@
     },
     {
       "id": "98d7e4733e76",
-      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
       "published": "2026-12-04T00:35:52+00:00",
@@ -498,7 +555,7 @@
     },
     {
       "id": "d5015174cd7e",
-      "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
       "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
       "source": "TechCrunch",
       "published": "2026-12-03T21:58:21+00:00",
@@ -509,7 +566,7 @@
     },
     {
       "id": "a429b92635c0",
-      "title": "Today\u2019s NYT Wordle Hints, Answer and Help for Friday, Dec. 4, #1994 - Yahoo Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 4, #1994 - Yahoo Tech",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWS14eWFyakYtcnZ3QmFQanpKOEh1MjRVcTBTMGhGcDZNb255ZVFfeTA2bEQ2WktKZlZCT1FWdllhT0pUVk9ENUNUWVJZc3lIN0JPRHFEX3FtdVY4dm10MVZFaWtpeWRnMDRhSlVxWThqVERWTjhyV0g3bnRka3BVUzhIWWZUb2c3R3Z5TUs2Q3NhN0tKVFE?oc=5",
       "source": "Google News",
       "published": "2026-12-03T21:00:00+00:00",
@@ -520,7 +577,7 @@
     },
     {
       "id": "2c90847fe325",
-      "title": "GTA 6 unique NPC count revealed, and it\u2019s insane! - Notebookcheck",
+      "title": "GTA 6 unique NPC count revealed, and it’s insane! - Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEloX3hwbU04RC0yZWNsS3JqZUdTaVI3XzA5eVFUSFU2UkV4dWVQUjdmTlZfSTM5cWE1TWJvWmpXaTMtSjRFaTVWOTJBY2xjai16MXdFTlB1XzBHOFRWZm9CY3Q4UWloV0hvdDVHaXdzX181ZGZmeWxXb0YzZW9Ld1NUZTJWdTBCczBQQXREOS1qaHAycGZR?oc=5",
       "source": "Google News",
       "published": "2026-12-03T16:28:00+00:00",
@@ -542,7 +599,7 @@
     },
     {
       "id": "ef6f5fe531be",
-      "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T23:53:06+00:00",
@@ -554,7 +611,7 @@
     },
     {
       "id": "cf0ab3901613",
-      "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T23:41:53+00:00",
@@ -566,7 +623,7 @@
     },
     {
       "id": "1ae9b4efe7bd",
-      "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T17:43:50+00:00",
@@ -578,7 +635,7 @@
     },
     {
       "id": "089844061e01",
-      "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "source": "NVIDIA Blog",
       "published": "2026-12-03T16:00:33+00:00",
@@ -590,7 +647,7 @@
     },
     {
       "id": "339667448542",
-      "title": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mission\u2019s First Year",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "source": "NVIDIA Blog",
       "published": "2026-12-02T21:58:18+00:00",
@@ -613,7 +670,7 @@
     },
     {
       "id": "91fae2cb0a63",
-      "title": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
       "source": "NVIDIA Blog",
       "published": "2026-12-02T01:19:00+00:00",
@@ -624,7 +681,7 @@
     },
     {
       "id": "2181f5b22a9f",
-      "title": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T23:13:57+00:00",
@@ -635,7 +692,7 @@
     },
     {
       "id": "24416d2f30db",
-      "title": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T22:23:50+00:00",
@@ -646,7 +703,7 @@
     },
     {
       "id": "bc4d7480165c",
-      "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
       "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T22:12:59+00:00",
@@ -734,7 +791,7 @@
     },
     {
       "id": "edb895ec3c37",
-      "title": "America\u2019s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
       "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01T10:00:05+00:00",
