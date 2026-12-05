@@ -1801,7 +1801,7 @@
       ],
       "research": "Die Fortschritte künstlicher Intelligenz in der Kryptoanalyse beschäftigen auch WireGuard-Entwickler Jason A. Donenfeld. Er untersucht bereits, wie sich das weitverbreitete VPN-Protokoll in einer zweiten Version auf Post-Quanten-Kryptografie umstellen lässt. Warum WireGuard eine neue Version braucht Erst am Donnerstag berichteten wir über die Warnung des US-Geheimdienstes NSA, wonach führende KI-Unternehmen Erkenntnisse gewonnen haben, die die Sicherheit einiger heute eingesetzter kryptografischer Verfahren infrage stellen. Die Behörde empfiehlt daher, den Umstieg auf Post-Quanten-Kryptografie (PQC) zu beschleunigen. Welche Verfahren konkret betroffen sind, ließ die NSA allerdings offen. Auf der Mailingliste des WireGuard-Projekts beschreibt Donenfeld die Herausforderung, mit den heute verfügbaren Post-Quanten-Verfahren die Vorzüge von WireGuard zu erhalten. Die bislang eingesetzte Elliptische-Kurven-Kryptografie (ECC) eigne sich ausgesprochen gut für den Aufbau des Protokolls, von ihr werde man sich jedoch verabschieden müssen. Bei WireGuard sind die kryptografischen Verfahren fest an die jeweilige Protokollversion gebunden. Andere Protokolle handeln hingegen beim Verbindungsaufbau aus, welche Verfahren zum Einsatz kommen. Der Austausch grundlegender kryptografischer Verfahren ist daher mit einem Versionswechsel verbunden. Donenfeld möchte die neue Version möglichst noch vor einem erfolgreichen Angriff auf die bisherigen Verfahren bereitstellen. Einen Zeitplan für WireGuard v2 gibt es bislang nicht. Das seit Linux 5.6 im Kernel beheimatete VPN-Protokoll hat längst auch abseits von Linux Verbreitung gefunden. Seit der Veröffentlichung von Fritz!OS 7.50 vor vier Jahren steht WireGuard beispielsweise auch Nutzern einer Fritz!Box zur Verfügung. Ein zusätzlicher Schlüssel schützt bereits heute WireGuard nutzt in seiner aktuellen Form Curve25519 für den Schlüsselaustausch und ChaCha20 für die eigentliche Verschlüsselung der übertragenen Daten. Das Protokoll sieht allerdings schon heute die optionale Verwendung eines zusätzlichen, 256 Bit langen Schlüssels vor, des sogenannten Pre-Shared Keys (PSK). Dieser zufällig erzeugte Schlüssel wird auf beiden Seiten der VPN-Verbindung hinterlegt und fließt zusätzlich in die Berechnung der Sitzungsschlüssel ein. Ein Angreifer, der künftig die asymmetrische Kryptografie von WireGuard brechen kann, könnte ohne Kenntnis dieses zusätzlichen Schlüssels die übertragenen Nutzdaten weiterhin nicht entschlüsseln. Voraussetzung dafür ist, dass der zusätzliche Schlüssel auf sicherem Wege ausgetauscht wurde und geheim bleibt. Donenfeld empfiehlt besorgten Nutzern daher, von der Option Gebrauch zu machen. In der WireGuard-Konfigurationsdatei lässt sich der zusätzliche Schlüssel über den Parameter „PresharedKey“ im Abschnitt „[Peer]“ hinterlegen. Wer bereits einen solchen Eintrag vorfindet, nutzt den zusätzlichen Schutz. VPN-Anbieter setzen PQC bereits mit WireGuard ein Bei kommerziellen VPN-Diensten lässt sich der zusätzliche Schlüsselaustausch auch automatisieren. Donenfeld verweist für solche Fälle auf die Möglichkeit, innerhalb eines bereits aufgebauten WireGuard-Tunnels einen weiteren, quantenresistenten Schlüsselaustausch vorzunehmen und dessen Ergebnis anschließend als Pre-Shared Key zu verwenden. Der schwedische VPN-Anbieter Mullvad experimentierte bereits im Sommer 2022 mit einem solchen Ansatz. Seit Januar 2025 ist der quantenresistente Schlüsselaustausch in den Desktop-Anwendungen für Windows, Linux und macOS standardmäßig aktiviert. Zu diesem Zeitpunkt kamen mit Classic McEliece und dem vom US-amerikanischen NIST standardisierten ML-KEM zwei unterschiedliche Post-Quanten-Verfahren zum Einsatz. Änderungen am WireGuard-Protokoll selbst waren dafür nicht erforderlich.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 305,
       "contentLength": 2038,
       "extractionValidated": true,
@@ -1810,11 +1810,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T12:03:31.151Z"
+      "createdAt": "2026-12-05T12:03:31.151Z",
+      "approvedAt": "2026-12-05T12:04:53.837300+00:00",
+      "publishAt": "2026-12-05T12:04:53.837300+00:00"
     }
   ],
   "updated": "2026-12-05T12:03:31.151Z",
