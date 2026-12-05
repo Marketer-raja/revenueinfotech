@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-05T05:56:26.086Z",
+  "updated": "2026-12-05T06:23:09.822Z",
   "items": [
+    {
+      "id": "n8n-1796451789822-1",
+      "title": "CISA Adds Three Critical Flaws to Known Exploited Vulnerabilities Catalog",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T06:23:07.730Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "CISA Adds Three Critical Flaws to Known Exploited Vulnerabilities Catalog",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has included three significant vulnerabilities affecting Ping Identity's PingIDM and Microsoft Azure API Management in its KEV catalog, giving federal agencies until December 7, 2026, for remediation.",
+        "articleBody": "In a recent update, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added critical flaws impacting Ping Identity’s PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) list. This move aims to provide federal agencies with sufficient time—until December 7, 2026—to address these security risks.\n\nThe three identified vulnerabilities are as follows:\n- CVE-2026-80325: An incorrect permission assignment issue in PingIDM that could allow an authenticated user to execute arbitrary scripts on the IDM server or gain unauthorized control over the application (CVSS score of 9.3).\n- CVE-2026-80326: A preservation permissions flaw enabling a lower privileged user to bypass field-level access controls and obtain elevated privileges through managed object copying (also CVSS score of 9.3).\n- CVE-2026-139934: An authorization vulnerability impacting Microsoft Azure API Management, allowing unauthenticated attackers to send crafted requests for administrative operations such as secrets management.\nThe security researcher Bruno Mendes is credited with discovering these flaws. While CISA has not disclosed indicators of compromise or specific threat actor details, the inclusion in KEV highlights their severity.",
+        "verificationNotes": "The information provided aligns directly with the source content from The Hacker News article and includes all necessary details without additional assumptions.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796451789820-0",
+      "title": "Tech Investor Warns Against Unregulated AI Development",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-05T06:23:07.729Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Investor Warns Against Unregulated AI Development",
+        "summary": "Jaan Tallinn, an investor in Anthropic, calls for global regulation on artificial intelligence (AI) as he believes governments are not yet aware of the risks. He advocates for a moratorium on further training of AI models.",
+        "articleBody": "In a recent interview with BBC's Sunday with Laura Kuenssberg, Jaan Tallinn, co-founder of Skype and an early investor in Google DeepMind, warned that if no action is taken to regulate AI development, 'extinction' could occur within the next few years due to uncontrolled advancements.\n\nTallinn, who also co-founded the University of Cambridge’s Centre for the Study of Existential Risk, emphasized the need for immediate governmental intervention. He suggested implementing a temporary halt on the training phase of AI models, arguing that this process needs to be paused as current capabilities are accelerating exponentially without proper oversight.\n\nThe Estonian billionaire highlighted concerns over global regulations struggling to keep up with rapid technological progress. While some steps have been made—such as the Trump administration's decision to withhold release of one Anthropic model—the overall response from governments has not yet met Tallinn's expectations. His call echoes similar warnings issued by other industry insiders and leaders concerned about potential risks associated with unchecked AI growth.",
+        "verificationNotes": "Verification is based on a direct quote from Jaan Tallinn in an interview published by BBC News, which provides clear evidence for his statements.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796450186086-0",
       "title": "Critical JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
