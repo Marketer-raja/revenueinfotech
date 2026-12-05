@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T11:52:52.397Z",
+  "updated": "2026-12-05T12:03:05.115Z",
   "items": [
+    {
+      "id": "n8n-1796472185114-0",
+      "title": "Critical Veeam and OpenEMR Flaws Exploited in Wild",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T12:03:03.837Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical Veeam and OpenEMR Flaws Exploited in Wild",
+        "summary": "The Canadian Centre for Cyber Security has warned of two critical vulnerabilities impacting Veeam’s Service Provider Console, which have been actively exploited. Additionally, eight OpenEMR flaws were disclosed over a month ago and are now being aggressively targeted by threat actors.",
+        "articleBody": "In recent developments, the Canadian Centre for Cyber Security issued an urgent warning regarding security issues affecting both Veeam's Service Provider Console and open-source medical record software, OpenEMR.\n\nFor Veeam, two previously patched but still exploitable flaws (CVE-2026-58072 and CVE-2026-58073) in version 9.3.0.35057 of its product have been actively exploited according to reports from the wild. These vulnerabilities allow arbitrary file write on a management server leading to remote code execution, while another allows unauthenticated attackers to impersonate managed agents obtaining their credentials. Both were added to the EU’s Known Exploited Vulnerabilities list as of November 23rd, 2026.\n\nSimultaneously, over one hundred security issues with OpenEMR emerged last month, resulting in significant exploitation activities against these systems. Eight specific flaws (CVEs ranging from CVE-2026-124488) are now being aggressively targeted by threat actors who have stolen database credentials and deployed web shells within minutes after compromising servers. These attacks showcase sophisticated multi-stage attack chains involving persistence mechanisms like SSH backdoors.\n\nTo mitigate risks associated with both sets of vulnerabilities, users are advised to update their software immediately or restrict internet access for affected instances until patches can be applied.",
+        "verificationNotes": "The information provided is directly sourced from the Canadian Centre for Cyber Security's warning along with additional details from VulnCheck reports.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796471572397-0",
       "title": "Tech Sector Plummets as AI Worries Persist",
