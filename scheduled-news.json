@@ -1,4 +1,21 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "5c77d82f12d5ea516aadd129",
+      "title": "OpenAI and Anthropic Confirm Cryptography Weaknesses Found in Unreleased AI Models",
+      "summary": "Researchers at OpenAI and Anthropic have discovered weaknesses in cryptography that could affect some cryptographic systems used on the internet. The U.S. government has warned organizations to migrate to post-quantum cryptography standards.",
+      "articleBody": "In recent months, researchers from OpenAI and Anthropic uncovered vulnerabilities within certain cryptography methods relied upon by the internet. These flaws are rooted in underlying mathematics and were identified during tests of unreleased AI models. However, these discoveries do not impact NIST's post-quantum standards, which remain safe for now.\n\nThe findings prompted both companies to accelerate their plans to adopt post-quantum cryptography, with critical systems transitioning first ahead of schedule—by 2027 instead of later as originally planned. To prevent misuse, they have withheld specific details about their discoveries and added safeguards against potential attacks on widely used cryptographic systems.\n\nOn Wednesday, the U.S. National Security Agency (NSA) issued a warning urging owners, operators, and vendors of National Security Systems to expedite migration efforts towards quantum-resistant encryption methods recommended by NIST. This directive comes in response to recent advancements that do not present an immediate threat but require organizations to prepare for future vulnerabilities.\n\nBrowsers like Google Chrome are already adjusting policies; it will stop trusting certificate authority keys using ECDSA P-256 starting March 15, 2027, necessitating replacements from affected sites.",
+      "author": "RevenueInfoTech Editorial Desk",
+      "source": "thehackernews.com",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "category": "Technology",
+      "sources": [],
+      "section": "latest",
+      "status": "scheduled",
+      "editorApproved": true,
+      "publishAt": "2026-12-05T19:15:24.116863+00:00"
+    }
+  ],
   "lastReleasedAt": "2026-12-05T19:13:24.615733+00:00"
 }
