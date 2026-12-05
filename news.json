@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T19:03:31.883Z",
+  "updated": "2026-12-05T19:13:31.292Z",
   "items": [
+    {
+      "id": "n8n-1796498011292-0",
+      "title": "OpenAI and Anthropic Confirm Cryptography Weaknesses Found in Unreleased AI Models",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T19:13:30.113Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "OpenAI and Anthropic Confirm Cryptography Weaknesses Found in Unreleased AI Models",
+        "summary": "Researchers at OpenAI and Anthropic have discovered weaknesses in cryptography that could affect some cryptographic systems used on the internet. The U.S. government has warned organizations to migrate to post-quantum cryptography standards.",
+        "articleBody": "In recent months, researchers from OpenAI and Anthropic uncovered vulnerabilities within certain cryptography methods relied upon by the internet. These flaws are rooted in underlying mathematics and were identified during tests of unreleased AI models. However, these discoveries do not impact NIST's post-quantum standards, which remain safe for now.\n\nThe findings prompted both companies to accelerate their plans to adopt post-quantum cryptography, with critical systems transitioning first ahead of schedule—by 2027 instead of later as originally planned. To prevent misuse, they have withheld specific details about their discoveries and added safeguards against potential attacks on widely used cryptographic systems.\n\nOn Wednesday, the U.S. National Security Agency (NSA) issued a warning urging owners, operators, and vendors of National Security Systems to expedite migration efforts towards quantum-resistant encryption methods recommended by NIST. This directive comes in response to recent advancements that do not present an immediate threat but require organizations to prepare for future vulnerabilities.\n\nBrowsers like Google Chrome are already adjusting policies; it will stop trusting certificate authority keys using ECDSA P-256 starting March 15, 2027, necessitating replacements from affected sites.",
+        "verificationNotes": "The information provided is directly sourced from the OpenAI and Anthropic statements as well as reports from The Hacker News.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796497411883-0",
       "title": "FBI Warns Hackers Are Using Autonomous AI for Cyberattacks",
