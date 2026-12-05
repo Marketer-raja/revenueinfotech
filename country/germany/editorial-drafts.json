@@ -2077,7 +2077,7 @@
       ],
       "research": "Frauen-Bundesliga: MagentaSport behält alle Spiele, RTL holt sich das Free-TV-Paket Die Medienrechte der Frauen-Bundesliga ab der Saison 2027/28 sind vergeben. Die Deutsche Telekom hat sich erneut durchgesetzt und sichert sich im Pay-Bereich die Exklusivrechte an allen Partien. Vertragspartner ist erstmals der Frauen-Bundesliga FBL e.V., der die Liga ab Sommer 2027 in Eigenregie organisiert und vermarktet. Die Zusammenarbeit läuft drei Jahre lang, also bis zum Ende der Spielzeit 2029/30. MagentaSport zeigt alle 182 Ligaspiele und den Supercup. Jeder Spieltag läuft vollständig, Parallelspiele gibt es zusätzlich in der Konferenz. Hinzu kommen Highlight-Rechte für alle Plattformen, Clips vor und während der Spiele sowie alle Partien in voller Länge auf Abruf. Neu sind außerdem umfangreiche exklusive Zugänge für die Berichterstattung abseits der Live-Spiele. Parallel legt RTL Deutschland nach und holt sich für dieselben drei Saisons die Free-TV-Rechte an sieben Top-Spielen pro Saison. Jenes Paket umfasst jeweils den Supercup, die Saisoneröffnung, vier Leuchtturmspiele im Rahmen der neuen Leuchtturmspieltage sowie ein Spiel am 1. Mai. Der neue Spielplan soll mit weniger Anstoßzeiten für mehr Orientierung sorgen. An 21 der 26 Spieltage gibt es freitags um 19 Uhr und samstags um 13 Uhr jeweils ein Einzelspiel. Sonntags um 14 Uhr folgen fünf Partien parallel. Dazu kommen vier Leuchtturmspieltage mit Anstoßzeiten um 15:30 und 18:00 Uhr, an denen sechs Parallelspiele und ein Einzelspiel stattfinden. Am 1. Mai gibt es einen eigenen Spieltag mit sieben Begegnungen. Übrigens: Auch die FIFA Frauen-Weltmeisterschaft 2027 in Brasilien läuft bei der Telekom. MagentaTV zeigt vom 24. Juni bis 25. Juli 2027 alle 64 Spiele live. Den Auftakt macht schon die Gruppenauslosung am 11. Dezember. MagentaSport und MagentaTV übertragen sie ab 17:00 Uhr live aus Rio de Janeiro. - Wi-Fi 7 für extrem hohe Leistung, bis zu 7,1 GBit/s - für maximale Kapazität, minimale Latenz und... - Perfekt für Homeoffice, Streaming & Gaming – starke DSL-Performance für reibungsloses Arbeiten... - WLAN Mesh - Mehrere WLAN-Zugangspunkte werden zu einem WLAN-Netz mit optimaler Leistung zusammengefasst... - Ultraschnelles Triband Wi-Fi 7 - Highspeed-WLAN am DSL- oder Glasfaseranschluss mit bis zu 18,4 GBit/s... - Direkt anschließen, sofort startklar - kompatibel mit GPON, AON und allen DSL-Anschlüssen, einfache... - WLAN Mesh - Mehrere WLAN-Zugangspunkte werden zu einem WLAN-Netz zusammengefasst, erweiterbar mit... - Leistungsstarker DSL-Router mit Wi-Fi 6 bis zu 2.400 MBit/s und DSL-Geschwindigkeiten bis 300 MBit/s... - WLAN Mesh - Mehrere WLAN-Zugangspunkte werden zu einem WLAN-Netz zusammengefasst, erweiterbar mit... - Höchste Sicherheitsstandards - modernes WLAN mit WPA3-Verschlüsselung und regelmäßigen... Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 221,
       "contentLength": 1453,
       "extractionValidated": true,
@@ -2086,11 +2086,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T17:44:27.118Z"
+      "createdAt": "2026-12-05T17:44:27.118Z",
+      "approvedAt": "2026-12-05T18:14:55.826264+00:00",
+      "publishAt": "2026-12-05T18:14:55.826264+00:00"
     },
     {
       "title": "Microsoft Speeds Up Windows 11 File Explorer, 80% of Lag Issues Fixed",
@@ -2119,7 +2121,7 @@
       ],
       "research": "Windows 11: Darum ist der Datei-Explorer nun deutlich schneller Ein träger Datei-Explorer und verzögerte Rechtsklick-Menüs nerven viele Nutzer von Windows 11 schon seit Jahren. Nun hat Microsoft offengelegt, welche technischen Altlasten das Programm ausbremsten und wie ein Großteil der Hänger beseitigt sein soll. - Microsoft erläuterte Ursachen für Hänger im Datei-Explorer von Windows 11 - Im UI-Thread liefen unter anderem Laufwerksprüfungen und Netzwerkabfragen - Laut Ian LeGrow sollen etwa 80 Prozent der Auslöser beseitigt worden sein - Aufgaben mit Zugriff auf Daten wurden in Hintergrund-Threads ausgelagert - Konkrete Messwerte oder genaue Versionsnummern nannte LeGrow allerdings nicht - Auf PCs mit acht Gigabyte RAM sollen mehrere Systemelemente schneller starten Überladener UI-Thread als Bremse Microsoft hat auf der Ignite 2026 vor Kurzem erklärt, warum der Datei-Explorer in Windows 11 häufig einfror und verzögert auf Eingaben reagierte. Wie Ian LeGrow, Corporate Vice President für Core OS bei Microsoft, während einer Fragerunde im Rahmen der Fachkonferenz erläuterte, hatten sich im sogenannten UI-Thread über die Zeit Aufgaben angesammelt, die dort nicht hingehörten. Für Nutzer machte sich das durch ruckelnde Fenster und verzögerte Menüs bemerkbar, von denen laut LeGrow nun rund 80 Prozent der Auslöser beseitigt sein sollen. Der UI-Thread ist dafür zuständig, die sichtbare Programmoberfläche darzustellen und auf Mausklicks zu reagieren. Muss dieser Prozess auf eine langsame Antwort warten, friert das gesamte Fenster unabhängig von der Leistung des PCs ein. Genau das passierte laut LeGrow im Datei-Explorer, weil dort unter anderem Laufwerksprüfungen sowie Netzwerkabfragen liefen, die etwa kontrollierten, ob eine Datei in OneDrive verfügbar ist. LeGrow räumte ein, solche Hänger im Alltag am eigenen PC selbst zu bemerken. Besonders deutlich zeigte sich das Problem im Kontextmenü beim Rechtsklick. Wie Windows Latest berichtet, standen einzelne Einträge in älteren Versionen zunächst auf \"Laden\", während das System auf Daten aus dem Netzwerk wartete. Da diese Menüpunkte erst nachträglich eingeblendet wurden, wuchs und verschob sich das bereits geöffnete Menü direkt unter dem Mauszeiger, was zu Fehlklicks führte. Hintergrundprozesse entlasten Oberfläche Bei einer Bereinigung des Codes haben die Entwickler Aufgaben, die auf das Netzwerk oder auf Datenträger zugreifen, in separate Hintergrund-Threads ausgelagert. Dadurch blockieren langsame Antworten nicht mehr die sichtbare Oberfläche, sodass der Datei-Explorer laut LeGrow nun wesentlich schneller als noch vor einigen Monaten angezeigt werden soll und das Rechtsklick-Menü deutlich flotter reagiert. Zudem sollen auf PCs mit acht Gigabyte Arbeitsspeicher das Startmenü, der Datei-Explorer, der Task-Manager, die Schnelleinstellungen sowie die Einstellungen jeweils rund 20 Prozent schneller starten. Konkrete Messwerte, Benchmarks oder die genauen Versionsnummern, ab denen die Änderungen am Threading greifen, nannte LeGrow allerdings nicht. Da nach seinen Angaben etwa 80 Prozent der Bremsklötze entfernt wurden, bedeutet das, dass die Arbeit noch nicht zu Ende ist, denn rund ein Fünftel der Auslöser für Hänger bleibt vorerst bestehen. Unabhängig davon hatte Microsoft bereits im Jahresverlauf mehrere Updates verteilt, darunter im Juni die Vorschau KB5095093 für schnellere Starts des Datei-Explorers sowie Ende Oktober das optionale Vorschau-Update KB5127936, das ein kürzeres, aufgeräumtes Kontextmenü einführte. Neben dem Datei-Explorer thematisierte Microsoft auf der Konferenz auch den hohen Speicherbedarf eigener Begleit-Apps, die für viele Probleme gesorgt hätten. In Multitasking-Tests ließ sich laut Unternehmensangaben von Anfang November der Zuwachs beim zugesicherten Arbeitsspeicher um bis zu 900 Megabyte senken, während Word, Excel, PowerPoint und Outlook zusammen 360 Megabyte einsparten. Habt ihr auf euren Systemen schon bemerkt, dass der Datei-Explorer und das Rechtsklick-Menü flüssiger reagieren, oder hakt es bei euch weiterhin? Schreibt eure Erfahrungen in die Kommentare! Siehe auch: Neue Windows 11-Downloads Beliebte Windows 11-Downloads Beiträge aus dem Forum - neuer Temp Ordner TheBigHello - 29.11. 19:30 Uhr - Schalter lässt sich nicht aktivieren Airboss - 16.11. 22:52 Uhr - Muss ein OLED Monitor ständig am Stromnetz bleiben? pcfan - 15.11. 06:14 Uhr - Probleme mit DirSync 3.01 derfrankfurter - 03.11. 09:49 Uhr - MP4 Codecs Mannitwo - 15.10. 17:05 Uhr Interessante Links Beliebte Windows 11 FAQ Einträge Beliebt im Preisvergleich - Windows & Sonstige: ❤ WinFuture unterstützen",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 247,
       "contentLength": 1661,
       "extractionValidated": true,
@@ -2128,11 +2130,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T17:44:27.118Z"
+      "createdAt": "2026-12-05T17:44:27.118Z",
+      "approvedAt": "2026-12-05T18:14:55.826264+00:00",
+      "publishAt": "2026-12-05T18:14:55.826264+00:00"
     }
   ],
   "updated": "2026-12-05T17:44:27.118Z",
