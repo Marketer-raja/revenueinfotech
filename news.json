@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T11:13:24.914Z",
+  "updated": "2026-12-05T11:23:35.300Z",
   "items": [
+    {
+      "id": "n8n-1796469815300-0",
+      "title": "G.SKILL Website Compromised to Distribute Malware in Software Downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-05T11:23:33.255Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "G.SKILL Website Compromised to Distribute Malware in Software Downloads",
+        "summary": "The official website of G.SKILL has been hacked, with download links modified to distribute malware that acts as a backdoor on Windows devices.",
+        "articleBody": "A security breach at computer accessory manufacturer G.SKILL's official website (gskill.com) has led to the distribution of malicious software through compromised download links. According to reports from BleepingComputer and other users, these altered links point to an external domain, gskill[.]cfd, which is hosting malware designed to act as a backdoor on Windows systems.\n\nUpon investigation, it was found that the suspicious download links were discovered by a reader who alerted BleepingComputer after uBlock Origin blocked access to the external domain. The domain in question was registered on December 1, 2026, via NiceNIC and hosted in Hungary at the IP address 91.219.238[.]66. An archived copy of G.SKILL's software download page from November 23, 2026, shows that files were previously hosted directly on their official site before being redirected to this malicious server.\n\nThe malware is distributed through ZIP archives containing unsigned MSI installers which, upon installation, create folders named 'TechMaxliteTechSoft' and configure themselves to launch automatically when users log into Windows. This setup allows attackers to execute commands remotely every three minutes, potentially downloading additional malware or executing arbitrary JavaScript code.",
+        "verificationNotes": "Verification notes include evidence from BleepingComputer confirming the compromised links, analysis of the malware by VirusTotal, details about the domain registration and hosting information provided in the source content.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796469204914-2",
       "title": "Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee",
