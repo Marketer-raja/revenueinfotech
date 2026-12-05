@@ -3,5 +3,15 @@
   "notifiedIds": [],
   "approvedIds": [],
   "rejectedIds": [],
-  "activeBatch": null
+  "activeBatch": {
+    "id": "5ef442ac8333ec2c31dfbf4f",
+    "ids": [
+      "dd6c7c0b81fa6a2682af7f89"
+    ],
+    "fingerprints": {
+      "dd6c7c0b81fa6a2682af7f89": "fafd348b37ff446656d59df6db6155c978337fbbfc5a9ceda19deaac61bd999d"
+    },
+    "sent": 0,
+    "ready": false
+  }
 }
