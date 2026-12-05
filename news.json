@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T19:43:38.044Z",
+  "updated": "2026-12-05T20:13:21.259Z",
   "items": [
+    {
+      "id": "n8n-1796501601259-0",
+      "title": "OpenAI and Anthropic Confirm Cryptography Weaknesses Found in Unreleased AI Models",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T20:13:19.022Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "OpenAI and Anthropic Confirm Cryptography Weaknesses Found in Unreleased AI Models",
+        "summary": "Researchers at OpenAI and Anthropic have discovered weaknesses in underlying cryptography that could impact post-quantum standards used by National Security Systems (NSS). The companies are moving their systems to post-quantum cryptography earlier than planned.",
+        "articleBody": "In recent months, researchers from OpenAI and Anthropic identified critical cryptographic flaws during tests of unreleased AI models. These vulnerabilities lie within the foundational mathematics relied upon by internet security protocols but do not affect NIST's current post-quantum standards or pose an immediate threat to public safety. To mitigate potential risks, both organizations announced plans to transition key systems to more secure methods ahead of schedule—by 2027 instead of previously scheduled dates in 2029 for some services.\n\nThe U.S. National Security Agency (NSA) issued a warning this week urging owners, operators, and vendors of NSS to accelerate their move towards quantum-resistant cryptography. This advisory came after Frontier SI companies engaged with government agencies on responsible disclosure practices regarding these discoveries. While the exact nature of the vulnerabilities remains undisclosed due to ongoing research efforts by Anthropic, OpenAI stated that its findings were unrelated to recent lattice cryptography studies which theorize potential attacks against new NIST standards.",
+        "verificationNotes": "Information is derived from official statements provided in the source content without any additional unverified claims or external sources.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796499818044-3",
       "title": "CISA Adds Critical PingIDM and Microsoft API Management Flaws to Known Exploited Vulnerabilities List",
