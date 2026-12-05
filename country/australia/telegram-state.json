@@ -27,5 +27,25 @@
     "b37fe343b270a5a9e385f95a"
   ],
   "rejectedIds": [],
-  "activeBatch": null
+  "activeBatch": {
+    "id": "f85bf53410656d0c19e70592",
+    "ids": [
+      "748619699307cb19ec997b6f",
+      "c36b4d69bd2244263cf62e19",
+      "853962bbbf6c2d320bc55ee0",
+      "0d274403af0b6e5463dfb1ec",
+      "86f6cd6824b35052542daf16",
+      "331a8760128caa85dbbea8fe"
+    ],
+    "fingerprints": {
+      "748619699307cb19ec997b6f": "cf91c71d34bc026b7b64d171b4d5bd601537eb5dbff9e74a9bb26299c6b03b43",
+      "c36b4d69bd2244263cf62e19": "8dde58d31cd98e39f67da79010f2b358900977769369c70327c32d6325096ebb",
+      "853962bbbf6c2d320bc55ee0": "92132d873cc14dcfe74a15667354d43f329cccc57bb8899bc595449f01fcbc10",
+      "0d274403af0b6e5463dfb1ec": "cbf97dde29c2dc79c0339d44d41ff3aa47093c0b2828ecf124531d9663e644e0",
+      "86f6cd6824b35052542daf16": "63abb82eb267655343525d9e51ac33f42da24c9bc61c71b0bb188258428bf57f",
+      "331a8760128caa85dbbea8fe": "ea03739e8bfa37b0518a63e24f0944bb7f9198fb7756d56e08a8c17dc67ee654"
+    },
+    "sent": 0,
+    "ready": false
+  }
 }
