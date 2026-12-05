@@ -1663,7 +1663,7 @@
       ],
       "research": "Wegen KI-Verdacht: Fast neun von zehn Arbeitgeber haben deshalb schon Bewerbungen abgelehnt Der Bewerbungsprozess verlangt heute beiden Seiten viel Geduld ab. Arbeitssuchende konkurrieren zunehmend mit Fake-Kandidat:innen und Unternehmen sehen sich mit einer immer größer werdenden Flut an Bewerbungsunterlagen konfrontiert. Laut Daniel Chait, CEO und Mitbegründer des Bewerbungs-Software-Unternehmens Greenhouse, wird es sogar noch schlimmer: „Das ist eines der ersten Male, an das ich mich erinnern kann, bei dem beide Seiten das Gefühl haben, dass es so nicht funktioniert“, sagte er gegenüber Fast Company. Die Zahl der gefälschten KI-Bewerbungen steigt Wer heute eine neue Stelle sucht, muss viel Frust aushalten. Vor allem junge Akademiker:innen haben es auf dem Arbeitsmarkt schwer. Eine Langzeitanalyse der Karriereplattform Stepstone ergab, dass der Anteil ausgeschriebener Einstiegsjobs im ersten Quartal 2025 um 45 Prozent unter dem Fünfjahresdurchschnitt lag – und damit sogar unter dem der ersten Corona-Monate. Laut einer Folgeanalyse verlangsamt sich der Rückgang, eine Lücke bleibt aber bestehen: Im ersten Halbjahr 2026 lag der Anteil der Einstiegsstellen auf der Plattform rund 14 Prozent über dem Vorjahreszeitraum, aber immer noch rund 18 Prozent unter dem langjährigen Durchschnitt. Um zu einem Vorstellungsgespräch eingeladen zu werden, müssen Hochschulabsolvent:innen heute im Schnitt 40 Bewerbungen schreiben. Das Problem: Sie konkurrieren dabei immer öfter mit KI-Betrüger:innen. Diese setzen in fast allen Phasen ihrer Bewerbung KI ein, um ihre wahre Identität zu verschleiern. So erstellen sie täuschend echte Lebensläufe, professionelle Bewerbungsfotos und LinkedIn-Profile – und gaukeln Unternehmen so vor, der oder die perfekte Kandidat:in zu sein. Ehrliche Bewerber:innen haben dadurch schlechtere Chancen auf einen fairen Auswahlprozess. Gleichzeitig sind Unternehmen erheblichen Sicherheitsbedrohungen ausgesetzt. Werden Fake-Bewerber:innen eingestellt, können diese potenziell sensible Daten stehlen oder Schadsoftware einschleusen. Und das Problem wächst weiter: Laut einer Gartner-Prognose könnte bis zum Jahr 2028 jede vierte Bewerbung gefälscht sein. Das Misstrauen ist auf beiden Seiten gestiegen Das hat auch Folgen für den Auswahlprozess. Laut einer Greenhouse-Umfrage glauben 89 Prozent der Arbeitgeber:innen in Großbritannien und Irland, sie hätten schon einmal echte Kandidat:innen abgelehnt, weil deren Bewerbungen gefälscht oder KI-generiert wirkten. Diese Skepsis ist nicht unbegründet, denn 87 Prozent von ihnen geben an, tatsächlich schon beobachtet zu haben, dass Bewerber:innen neue Taktiken ausprobieren, um ihre Chancen zu steigern. So soll ein Viertel der Bewerber:innen Schlüsselbegriffe in den Unterlagen versteckt haben, um KI-Tools zu ihren Gunsten zu manipulieren. Auch ehrliche Kandidat:innen passen sich dieser Entwicklung an. Ein weiterer Greenhouse-Bericht vom Oktober 2026 befragte mehr als 2.800 Arbeitssuchende in den USA, Großbritannien, Irland, Deutschland und Australien. 60 Prozent haben ihren Schreibstil geändert oder dies zumindest erwogen, um nicht wie ein Chatbot zu klingen. 39 Prozent der Befragten sagten, dass sie eine Bewerbung sogar schon einmal bewusst umgeschrieben haben, damit sie nicht mit KI-generierten Bewerbungsunterlagen verwechselt wird. Wie lässt sich der Teufelskreis durchbrechen? KI-Tools können praktisch sein – und zwar für beide Seiten. Aktuell hat der Einsatz allerdings dazu geführt, dass Personalverantwortliche und Bewerber:innen einander nicht mehr vertrauen und stattdessen versuchen, sich gegenseitig zu überlisten. Für Daniel Chait von Greenhouse ist diese Situation neu – und sie bringe den Rekrutierungsprozess in eine „außergewöhnlich schwierige“ Lage. „Wenn man sich heute auf eine Stelle bewirbt, hat man oft das Gefühl, seinen Lebenslauf einfach auf einen Stapel zu werfen – und dann hört man nichts mehr davon“, so der CEO. Solange beide Seiten kein klareres und transparenteres Verständnis davon haben, wie KI eingesetzt wird, setze sich dieser Teufelskreis fort.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 307,
       "contentLength": 2017,
       "extractionValidated": true,
@@ -1672,11 +1672,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T11:14:09.254Z"
+      "createdAt": "2026-12-05T11:14:09.254Z",
+      "approvedAt": "2026-12-05T11:14:55.793990+00:00",
+      "publishAt": "2026-12-05T11:14:55.793990+00:00"
     },
     {
       "title": "Google Releases Android 18 Beta 1 for Pixel Smartphones",
@@ -1705,7 +1707,7 @@
       ],
       "research": "Google macht Android 18 offiziell: erste Beta für Pixel-Smartphones Google hat überraschend eine erste Beta-Version von Android 18 für die Besitzer von Pixel-Smartphones bereitgestellt. Nachdem zunächst keinerlei Ankündigung erfolgte, hat der Konzern hinter dem mobilen Betriebssystem Android 18 jetzt auch offiziell angekündigt. - Google stellte die Android-18-Beta 1 überraschend für Pixel-Geräte bereit - Der Konzern kündigte das neue Betriebssystem kurz darauf ganz offiziell an - Laut den Release-Notes von Google richtet sich die Vorabversion an Entwickler - Bis zum Februar soll es laut Zeitplan wohl noch bis zu fünf Betas geben - Im zweiten Quartal 2027 spricht Google von einem Major-SDK-Release Erst die Überraschung, dann die offizielle Ankündigung Android 18 ist da - zumindest in Form einer ersten Betaversion. Google hatte gestern ohne jedwede offizielle Ankündigung Images der Android 18 Beta 1 bereitgestellt, die für die Nutzer von Smartphones der Pixel-Serie zu Testzwecken verwendet werden können. Dies sorgte zunächst für einige Verwirrung, doch mittlerweile hat man das neue Betriebssystem auch ganz regulär erstmals offiziell gemacht. Die Arbeit an dem neuen Release steckt noch in einem recht frühen Stadium. Üblicherweise schafft Google mit der ersten Beta einer neuen Android-Version zunächst die Grundlagen für die im weiteren Verlauf des Entwicklungszyklus geplanten Änderungen und Verbesserungen. Die von Google veröffentlichten Release-Notes machen ebenso deutlich, dass sich die Vorabversion primär an Entwickler richtet. Android 18: Googles Zeitplan Da Google die erste öffentliche Vorabversion von Android 18 nur für das Pixel 7 und Pixel 7 Pro bis hin zur aktuellen Pixel-11-Serie bereitstellt, scheint mit der neuen Ausgabe das Ende der Unterstützung für das Google Pixel 6a einzutreten. Das Gerät dürfte somit mit Android 17 sein letztes Major-Update erhalten haben. Google veröffentlichte auch einen Zeitplan für die Testphase und die anschließende Einführung von Android 18. Demnach soll es bis zum Februar wohl noch bis zu fünf Betaversionen geben, bevor dann im April, Mai oder auch Juni mit der Veröffentlichung der stabilen Version zu rechnen ist. Ganz so eindeutig formuliert Google es nicht, spricht aber von einem Major-SDK-Release im zweiten Quartal 2027, bevor dann quartalsweise drei weitere Minor-Releases des Android-SDKs erscheinen sollen. Mit dem Release-Plan orientiert sich Google weitestgehend an dem, was man bereits bei Android 16 und 17 umgesetzt hat. So erschien Android 17 beispielsweise im Februar 2026 erstmals als Beta, bevor dann schon im zweiten Quartal die Stable-Ausgabe fertig war. Siehe auch: Das Google Pixel 8 im Preisvergleich Beliebt im Preisvergleich - Handys ohne Vertrag: Neue Android-Downloads Beiträge aus dem Forum Weiterführende Links ❤ WinFuture unterstützen",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 192,
       "contentLength": 1178,
       "extractionValidated": true,
@@ -1714,11 +1716,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T11:14:09.254Z"
+      "createdAt": "2026-12-05T11:14:09.254Z",
+      "approvedAt": "2026-12-05T11:14:55.793990+00:00",
+      "publishAt": "2026-12-05T11:14:55.793990+00:00"
     }
   ],
   "updated": "2026-12-05T11:14:09.254Z",
