@@ -1617,7 +1617,7 @@
       ],
       "research": "Das Unternehmen hinter Thunderbird benennt sich um Aus Raider wird Twix, sonst ändert sich nix. Die MZLA Technologies Corporation ist der bisherige Name der Firma hinter dem Mailclient Thunderbird. Sie ist eine Tochter der Mozilla Foundation und betreut das Thunderbird-Projekt seit Januar 2020. Jüngst gab die Firma aber ihre Umbenennung in Thunderbird Technologies Corporation bekannt. Am Produkt ändert sich damit aber nichts, heißt es ganz klar weiter. Der Hintergrund hierzu ist, grob umschrieben, die Tatsache, dass aus einem früher mal einzelnen Desktop-Programm mittlerweile eine ganze Produktfamilie (mobile Apps, Webdienste sowie Tools für Dateifreigabe und Terminplanung) geworden ist, der Name MZLA schlicht nicht mehr wirklich passen würde. In Zukunft soll \"Thunderbird\" über allen Produkten stehen, auch über der Firma selbst. CEO Ryan Sipes betont, dass dieser Schritt die einheitliche Identität aller künftigen Dienste stärken soll. - Wi-Fi 7 für extrem hohe Leistung, bis zu 7,1 GBit/s - für maximale Kapazität, minimale Latenz und... - Perfekt für Homeoffice, Streaming & Gaming – starke DSL-Performance für reibungsloses Arbeiten... - WLAN Mesh - Mehrere WLAN-Zugangspunkte werden zu einem WLAN-Netz mit optimaler Leistung zusammengefasst... - Ultraschnelles Triband Wi-Fi 7 - Highspeed-WLAN am DSL- oder Glasfaseranschluss mit bis zu 18,4 GBit/s... - Direkt anschließen, sofort startklar - kompatibel mit GPON, AON und allen DSL-Anschlüssen, einfache... - WLAN Mesh - Mehrere WLAN-Zugangspunkte werden zu einem WLAN-Netz zusammengefasst, erweiterbar mit... - Leistungsstarker DSL-Router mit Wi-Fi 6 bis zu 2.400 MBit/s und DSL-Geschwindigkeiten bis 300 MBit/s... - WLAN Mesh - Mehrere WLAN-Zugangspunkte werden zu einem WLAN-Netz zusammengefasst, erweiterbar mit... - Höchste Sicherheitsstandards - modernes WLAN mit WPA3-Verschlüsselung und regelmäßigen... Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 161,
       "contentLength": 1129,
       "extractionValidated": true,
@@ -1626,11 +1626,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T11:04:07.922Z"
+      "createdAt": "2026-12-05T11:04:07.922Z",
+      "approvedAt": "2026-12-05T11:04:59.324696+00:00",
+      "publishAt": "2026-12-05T11:04:59.324696+00:00"
     }
   ],
   "updated": "2026-12-05T11:04:07.922Z",
