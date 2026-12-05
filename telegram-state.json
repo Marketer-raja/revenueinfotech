@@ -34,5 +34,10 @@
     "93de09149c83afc0eefb4988351dd1103fedb4a7f412fc098a20ae480441aff7",
     "6c00ecc80bb4165adf843540f3cc3aed80ea9b6080b5002e5f0f882a07a9f9a1"
   ],
-  "active": null
+  "active": {
+    "id": "fcbc90ddf3e2041d634ebc4d",
+    "keys": [
+      "e664d97bee519307395eff9156687611663f10f8e280b671a249cc3fc52d4a96"
+    ]
+  }
 }
