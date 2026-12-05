@@ -1,0 +1,37 @@
+
+name: Australia Telegram News Review
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: australia-telegram-review
+  cancel-in-progress: false
+
+jobs:
+  australia-review:
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout Australia branch
+        uses: actions/checkout@v4
+        with:
+          ref: international-news-v2
+          fetch-depth: 0
+
+      - name: Configure Git
+        run: |
+          git config user.name revenueinfotech-bot
+          git config user.email revenueinfotech-bot@users.noreply.github.com
+
+      - name: Review Australia articles
+        env:
+          TELEGRAM_AUSTRALIA_BOT_TOKEN: ${{ secrets.TELEGRAM_AUSTRALIA_BOT_TOKEN }}
+          TELEGRAM_AUSTRALIA_CHAT_ID: ${{ secrets.TELEGRAM_AUSTRALIA_CHAT_ID }}
+        run: |
+          python3 scripts/telegram_australia.py
