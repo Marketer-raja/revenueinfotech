@@ -32,11 +32,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9jcnlwdG9jdXJyZW5jeS1tYXJrZXQtZHJvcHMtYWZ0ZXItdXMtYWdlbmN5LXdhcm5zLW9uLWVuY3J5cHRpb24v",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-05T11:59:30.922Z",
       "approvedAt": "2026-12-05T14:24:45.494392+00:00",
-      "publishAt": "2026-12-05T14:24:45.494392+00:00"
+      "publishAt": "2026-12-05T14:24:45.494392+00:00",
+      "published": "2026-12-05T17:47:22.463473+00:00",
+      "slug": "crypto-markets-stumble-following-us-security-warning-over-encryption-v-dd6c7c0b81fa",
+      "image": "https://revenueinfotech.com/country/australia/images/dd6c7c0b81fa6a2682af7f89.svg"
     }
   ],
   "updated": "2026-12-05T11:59:30.922Z",
