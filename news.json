@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-05T12:03:05.115Z",
+  "updated": "2026-12-05T12:13:06.626Z",
   "items": [
+    {
+      "id": "n8n-1796472786625-1",
+      "title": "King Charles III Puts Forward 'Dumfries House Principles' on Responsible AI Development",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-05T12:13:05.414Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "King Charles III Puts Forward 'Dumfries House Principles' on Responsible AI Development",
+        "summary": "Leading tech companies including Nvidia, Google, and Microsoft have agreed to a set of principles aimed at ensuring responsible development and use of artificial intelligence. The guidelines were developed during meetings with King Charles III and include commitments related to environmental protection, human dignity, and accountability.",
+        "articleBody": "In an unprecedented move, leading technology firms such as Nvidia, Google, and Microsoft have committed themselves to the 'Dumfries House Principles,' a framework designed to guide ethical and sustainable development in artificial intelligence (AI). These principles emerged from discussions between these big tech giants and government officials, alongside academic experts, following a summit hosted by King Charles III at Dumfries House in September.\n\nThe King emphasized that there is little time for humanity to address potential risks associated with AI. He highlighted robust debates among participants but noted their willingness to listen and collaborate towards common goals. The principles cover areas like prudence, fairness, human dignity, environmental protection, safety, transparency, accountability, shared benefits, education opportunities, and expanding fulfilling work through technological advancements.\n\nGoogle DeepMind's chief executive Sir Demis Hassabis echoed the importance of maintaining control over technology while using it as an essential tool for scientific progress. Meanwhile, Stuart Russell from the International Association for Safe and Ethical AI praised these steps, noting recent cyber-attacks and privacy concerns necessitate a more cautious approach by tech companies themselves.",
+        "verificationNotes": "The information provided is based on published reports from reputable sources such as BBC News.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796472786625-0",
+      "title": "Critical JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-05T12:13:05.413Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+        "summary": "Hackers are exploiting a recently disclosed vulnerability in JetBrains TeamCity On-Premises (CVE-2026-136858) within just one day of its public disclosure by security firm watchTowr.",
+        "articleBody": "Security researchers at offensive technology company, watchTowr, have reported that hackers are targeting the self-hosted edition of JetBrains’ platform for software build and release automation. The attack leverages a critical Authentication Bypass vulnerability affecting TeamCity On-Premises versions prior to 2026.1.7, 2026.2.3, and 2026.3, which were released on December 2nd with fixes available.\n\nThe flaw allows attackers to impersonate trusted workers (build agents) assigned jobs by the server. This could expose sensitive credentials or enable malicious actions such as reporting false results or modifying output files used in subsequent builds. According to watchTowr's intel, this exploitation has already been observed within one day of initial disclosure.\n\nJetBrains recommends that all users update their systems immediately. For cloud customers using TeamCity Cloud, no action is required since they have received the fix automatically. However, for On-Premises versions before mentioned updates, administrators should check teamcity-server.log entries and look out for suspicious activity signals provided by JetBrains.",
+        "verificationNotes": "The information was verified from a reliable source highlighting critical vulnerability details, affected software version, timeline of events, mitigation strategies, and recommendations.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796472185114-0",
       "title": "Critical Veeam and OpenEMR Flaws Exploited in Wild",
