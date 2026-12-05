@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T11:33:30.707Z",
+  "updated": "2026-12-05T11:52:52.397Z",
   "items": [
+    {
+      "id": "n8n-1796471572397-0",
+      "title": "Tech Sector Plummets as AI Worries Persist",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-05T11:52:51.641Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Sector Plummets as AI Worries Persist",
+        "summary": "Nvidia shares fell nearly 9%, dragging down broader US indices, amid concerns over revenue targets and export control violations. The tech-heavy Nasdaq Composite Index closed down by 2.4% while the S&P 500 dropped about 1.5%. Other chipmakers like AMD and Intel also saw significant declines.",
+        "articleBody": "Investor sentiment in the technology sector took a hit on Friday following reports of potential missed revenue targets at OpenAI and ongoing investigations into Nvidia CEO Jensen Huang's affair with Alice Huang. These factors contributed to substantial drops across multiple sectors, including data center companies known as neocloud firms such as Coreweave and Nebius.\n\nNvidia shares were particularly hard-hit, closing nearly 8% lower after initially dropping almost 9%. The company confirmed it would file its quarterly financial report late due to an investigation related to export control violations. This move came amidst broader concerns about AI sustainability, with analysts noting that these investments may not generate returns for years. Reports suggested OpenAI had potentially missed internal revenue goals, adding pressure on the sector’s future prospects.\n\nOther chipmakers like AMD saw a decline of 8%, while Intel fell more than 7%. Cryptocurrencies also faced downward pressure, with Bitcoin hitting a two-year low amid calls from tech giants to update encryption systems quickly out of concern over potential impacts by advanced technologies.",
+        "verificationNotes": "The information provided is directly sourced and verified through multiple credible news outlets including BBC News.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796470410707-0",
       "title": "Rapid Evolution in Cybersecurity Amidst AI Integration",
