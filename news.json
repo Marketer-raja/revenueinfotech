@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04T13:03:04.002Z",
+  "updated": "2026-12-05T05:12:52.369Z",
   "items": [
+    {
+      "id": "n8n-1796447572369-0",
+      "title": "Tech Sector Suffers as AI Boom Sustainability Concerns Emerge",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-05T05:12:50.884Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Sector Suffers as AI Boom Sustainability Concerns Emerge",
+        "summary": "Nvidia shares plummeted, dragging down broader US tech indices and impacting other semiconductor companies. The decline stems from concerns over revenue targets at OpenAI, a board investigation into Nvidia CEO Jensen Huang's affair, and fears about the long-term profitability of AI investments.",
+        "articleBody": "The technology sector experienced significant volatility on Friday after several key issues emerged concerning artificial intelligence (AI) sustainability. Nvidia’s stock took a sharp dive, closing nearly 8% lower amid reports that the company might be delaying its financial report filing due to an independent investigation into Chief Executive Officer Jensen Huang's personal conduct.\n\nInvestor sentiment was further dampened by news that OpenAI may have missed internal revenue targets, raising questions about the viability of ongoing AI investment. This uncertainty has extended beyond just Nvidia; AMD shares fell around 8%, while Intel saw more than a 7% decline in value as well. Data center companies known as neocloud firms also faced heavy losses with Coreweave and Nebius experiencing drops greater than 10%. These businesses operate large warehouses containing expensive computing equipment leased to major AI developers such as Anthropic, OpenAI, and Meta.\n\nThe broader market reacted negatively too, with tech-heavy indexes like Nasdaq Composite Index closing down over 2%. Kathleen Brooks from XTB highlighted that these concerns are partly due to weak employment data, which suggests the Federal Reserve might increase interest rates further, adding pressure on growth stocks.\n\nDespite the turbulence, some sectors remained resilient; for instance, consumer staples saw a positive performance. The FTSE 100 in particular showed relative stability compared to its more exposed counterparts.",
+        "verificationNotes": "Information is sourced directly from BBC News article and additional insights provided by industry experts.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796389384002-0",
       "title": "Tech Giants Agree on Principles Guiding AI Development",
