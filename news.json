@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T18:53:25.183Z",
+  "updated": "2026-12-05T19:03:31.883Z",
   "items": [
+    {
+      "id": "n8n-1796497411883-0",
+      "title": "FBI Warns Hackers Are Using Autonomous AI for Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-05T19:03:30.584Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "FBI Warns Hackers Are Using Autonomous AI for Cyberattacks",
+        "summary": "The U.S. Federal Bureau of Investigation (FBI) has issued an advisory warning about the use of autonomous artificial intelligence frameworks in cyberattacks targeting government agencies, law enforcement, and critical infrastructure organizations worldwide.",
+        "articleBody": "In what is being labeled as a significant shift towards Super Intelligence-driven attacks by the FBI, hackers are employing advanced AI tools to automate various stages of cyber intrusions against key sectors. The agency specifically highlighted ARTEX—an open-source AI penetration testing tool—as one example among several such frameworks that have been adopted maliciously since July this year.\n\nAccording to CISA, incidents involving these automated offensive framework (AOFs)—including ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI—have affected federal civilian agencies, state governments, local authorities, tribal entities, territorial governments, and critical infrastructure organizations in the United States. While specific incident counts were not provided, multiple sources reported widespread use by threat actors with varying levels of sophistication.\n\nThe FBI's advisory emphasizes the importance for defenders to shrink their attack surface, harden identities, patch vulnerabilities promptly, segment networks effectively, monitor logs closely, and prepare containment strategies that involve both automation and human oversight. These measures are crucial given the rapid pace at which these AOFs can operate compared to traditional methods.",
+        "verificationNotes": "Information is based on official statements from the U.S. Federal Bureau of Investigation (FBI) and CISA, as well as reports from Microsoft and CrowdStrike.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796496805183-2",
       "title": "Tech Investor Jaan Tallinn Calls for Global Moratorium on Training AI Models",
