@@ -72,9 +72,40 @@ jobs:
       - name: Build article pages
         run: |
           python3 scripts/build_articles.py
+    
       - name: Commit updates
         run: |
+          set -e
+
           git config user.name revenueinfotech-bot
           git config user.email revenueinfotech-bot@users.noreply.github.com
+
           git add news.json logo/news-graphics articles sitemap.xml
-          git diff --cached --quiet || (git commit -m 'Refresh news drafts and pages' && git push)
+
+          if git diff --cached --quiet; then
+            echo "No new changes to commit"
+            exit 0
+          fi
+
+          git commit -m "Refresh news drafts and pages"
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo "Merge conflict detected. Stopping safely."
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Global news updates pushed successfully"
+              exit 0
+            fi
+
+            sleep 10
+          done
+
+          echo "Unable to push after three attempts"
+          exit 1
+
