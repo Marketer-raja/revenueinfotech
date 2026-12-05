@@ -1893,7 +1893,7 @@
       ],
       "research": "Mail-Archiver: 31 Releases seit letztem Dezember bringen Mailcow-Anbindung und Account Offload Den Mail-Archiver habe ich euch im letzten Dezember vorgestellt, das Tool zur selbstgehosteten E-Mail-Archivierung. Seitdem ist einiges passiert: 31 Releases sind es inzwischen, mehr als in jedem vergleichbaren Zeitraum davor. Ein paar davon ändern, was das Ding für Selbsthoster kann. Mailcow-Instanzen lassen sich jetzt anbinden, und zwar mit eigenen App-Passwörtern. Wer M365 nutzt, kann ganze Tenants per Massenimport einlesen, auch private Microsoft-Konten werden unterstützt. Neu ist der Account Offload. Wechselt ihr den Mail-Provider, archiviert ihr das alte Postfach vollständig und kopiert nur die letzten X Monate ins neue Postfach. Der gesamte Altbestand bleibt dann ausschließlich im Archiv. - Intel Core i3-1315U Prozessor: Bewältigt anspruchsvolle Aufgaben mühelos parallel – von... - Ultraschnelle 10GbE- und 2,5GbE-Netzwerkanschlüsse: Der NASync DXP4800 Pro bietet... - Hohe Erweiterbarkeit: Der serienmäßige 8 GB DDR5 Arbeitsspeicher sorgt für flüssiges Multitasking... - Keine monatliche Gebühr: Ein Kauf, um all Ihre Familienerinnerungen zu speichern. Durch den Wegfall der... - Einfache Freigabe auf allen Geräten: Richten Sie Ihr NAS im Handumdrehen ein und teilen Sie Dateien auf... - Benutzerfreundliche App: Verbinden Sie sich mit nur einer Berührung über das integrierte NFC-Modul... - Ihr eigener 4K-Medienserver fürs Heimkino: Genießen Sie Ihre Lieblingsfilme, Serien und Musik jederzeit... - Zuverlässige NAS-Power rund um die Uhr: Der AMD Ryzen Embedded R2514 mit 4 Kernen, 8 Threads... - 10GbE für schnelle Datenübertragungen: Profitieren Sie von bis zu 10 Gbps Netzwerkbandbreite in einer... Auf Wunsch speichert der Mail-Archiver jede Mail so, wie sie ankam, liefert sie bytegenau wieder aus und prüft sie per SHA-256. Beim Speicherplatz helfen deduplizierte Anhänge: Das Logo in der Signatur liegt also nur einmal im Archiv, nicht tausendfach. XRechnung-XML wird als lesbare PDF-Vorschau gerendert, praktisch bei E-Rechnungen. Für Automatisierung gibt es eine schreibgeschützte REST-API, einen MCP-Server für KI-Agenten sowie Endpunkte für Health, Readiness und Prometheus-Metriken. Letzteres dürfte Docker-Betreiber mit Monitoring-Stack freuen. Die Oberfläche hat ebenfalls Neuerungen bekommen: - Ordnerbaum - Seitensprung - Auswahl aller Treffer - Löschen aller Treffer eines Filters - Dashboard mit wählbaren Zeiträumen Die Oberfläche gibt es in 14 Sprachen. Wer sich einlesen mag: Die Dokumentation findet ihr unter s1t5.github.io/mail-archiver, die Projektseite unter mail-archiver.org. Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 243,
       "contentLength": 1668,
       "extractionValidated": true,
@@ -1902,11 +1902,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T17:34:11.746Z"
+      "createdAt": "2026-12-05T17:34:11.746Z",
+      "approvedAt": "2026-12-05T18:11:03.629185+00:00",
+      "publishAt": "2026-12-05T18:11:03.629185+00:00"
     },
     {
       "title": "German Host Provider Webgo Reports Cyberattack, Advises Password Reset",
@@ -1935,7 +1937,7 @@
       ],
       "research": "Unbefugte haben sich bei einem Cyberangriff auf webgo womöglich Zugriff auf Kunden- und Vertragsverwaltung verschafft. Neben Kontaktdaten können auch Bankverbindungen, Rechnungsdaten und einzelne Domain-Transfercodes betroffen sein. Der Anbieter hat die Service-PINs zurückgesetzt und warnt vor gefälschten Zahlungsaufforderungen. Angriff schnell bemerkt Den Angriff vom 3. Dezember 2026 entdeckte webgo am Folgetag. Nach eigenen Angaben unterband der Anbieter einen weiteren Zugriff, schloss die ausgenutzte Schwachstelle und sicherte die betroffenen Systeme ab. In seiner Mitteilung vom 4. Dezember um 22:20 Uhr erklärte der Hosting-Anbieter, dass die eigene Untersuchung weitgehend abgeschlossen sei. In welchem Umfang die Angreifer Daten abziehen konnten, war zu diesem Zeitpunkt noch offen. Der in Hamburg ansässige Webhoster bietet seit 2004 Domains, Webspace und Server für Privatkunden sowie kleine und mittelständische Unternehmen an. Bereits 2019 hostete das Unternehmen nach eigenen Angaben mehr als 100.000 Websites. Heute beschäftigt webgo über 50 Mitarbeiter und gehört damit zwar nicht zu den Branchenriesen, gilt aber als etablierte Größe im oberen Leistungssegment. Von Kontaktdaten bis zu Domain-Transfercodes Welche Daten im Einzelfall betroffen sein können, hängt laut webgo vom Vertrag und den Angaben im Kundenkonto ab. Neben Namen, Anschriften, E-Mail-Adressen und Telefonnummern erfasste das Unternehmen teilweise Geburtsdaten, Firmenangaben und Umsatzsteuer-Identifikationsnummern. Hinzu kommen Bankverbindungen, Bestell-, Rechnungs- und Mahndaten sowie die bei Bestellungen verwendeten IP-Adressen. Möglicherweise hatten die Angreifer auch Zugriff auf Benutzernamen, Service-PINs, Domain-Informationen und einzelne Transfercodes für Domain-Umzüge, weswegen webgo als zusätzliche Sicherheitsmaßnahme die PINs zurückgesetzt und die betroffenen Codes deaktiviert hat. Trotzdem ist Vorsicht geboten: Wer in der nächsten Zeit einen Transfercode erhalten sollte, ohne einen Domain-Umzug beauftragt zu haben, soll sich direkt an den Support wenden. Gleiches gilt bei Änderungen am Kundenkonto, die Kunden selbst nicht veranlasst haben. webgo rät zum Passwortwechsel Nach eigenen Angaben hat webgo am 4. Dezember damit begonnen, alle Kunden per E-Mail und über das Kundenportal über die Vorkommnisse zu informieren. Hat der Anbieter das bisherige Passwort vorsorglich deaktiviert, enthält die E-Mail einen gesonderten Hinweis. Betroffene sollen manuell „login.webgo.de“ in die Adresszeile des Browsers eingeben und über „Passwort vergessen?“ ein neues Passwort festlegen. Keinesfalls sollten Links in verdächtigen E-Mails geöffnet oder Daten eingegeben werden. Auch den übrigen Kunden empfiehlt webgo einen vorsorglichen Passwortwechsel. Das Gleiche gilt für weitere Dienste, bei denen Kunden dasselbe Passwort verwenden. Der Anbieter rät zudem dazu, für jeden Dienst ein eigenes Passwort zu verwenden. Wer die Zwei-Faktor-Authentifizierung noch nicht nutzt, sollte sie laut webgo im Kundenportal aktivieren. Gefälschte Rechnungen können echte Bestelldaten enthalten Bei unerwarteten Rechnungen und Zahlungsaufforderungen ist laut webgo selbst dann Vorsicht geboten, wenn Name und Bestelldaten stimmen sollten. Im Portal können Kunden prüfen, ob eine Rechnung tatsächlich noch offen ist, webgo hinterlegt dort zudem auch eine Kopie jeder systemrelevanten E-Mail, sodass Kunden verdächtige Nachrichten mit der Mitteilung im Portal abgleichen können. Dazu empfiehlt webgo auch hier, die Portal-Adresse von Hand einzugeben. Weiter können Kunden auffällige Nachrichten über den Support unter support@webgo.de überprüfen lassen. Passwörter oder Zahlungsdaten fragt webgo nach eigenen Angaben niemals per E-Mail ab. Bei unbekannten Abbuchungen rät der Anbieter zudem, die eigene Bank zu kontaktieren. Die Erreichbarkeit der gehosteten Websites und E-Mail-Postfächer blieb nach bisherigem Kenntnisstand unbeeinträchtigt. webgo prüft die Systeme vorsorglich weiter, hat den Vorfall der Hamburgischen Datenschutzaufsicht gemeldet und Strafanzeige gegen Unbekannt erstattet. Der Anbieter arbeitet mit den Ermittlungsbehörden und dem Bundesamt für Sicherheit in der Informationstechnik (BSI) zusammen. Wir danken Community-Mitglied tusen_takk für den Hinweis zu dieser Meldung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 260,
       "contentLength": 1852,
       "extractionValidated": true,
@@ -1944,11 +1946,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T17:34:11.746Z"
+      "createdAt": "2026-12-05T17:34:11.746Z",
+      "approvedAt": "2026-12-05T18:11:03.629185+00:00",
+      "publishAt": "2026-12-05T18:11:03.629185+00:00"
     },
     {
       "title": "IKEA Continues Free Spare‑Part Delivery for German Customers",
@@ -1977,7 +1981,7 @@
       ],
       "research": "IKEA: Ersatzteilservice liefert Schrauben und Beschläge weiterhin kostenlos Jüngst noch mit jemandem gesprochen, der das nicht kannte. IKEA bietet in Deutschland weiterhin einen Ersatzteilservice an, bei dem ihr fehlende Schrauben, Beschläge oder andere Montageteile kostenlos nachbestellen könnt. Der Versand ist ebenfalls kostenfrei, die Lieferung soll innerhalb von 3 bis 5 Werktagen bei euch zu Hause eintreffen. Der Service ist kein neues Angebot, sondern läuft schon länger, wird aber kaum beworben. In den Aufbauanleitungen steht der Hinweis meist irgendwo versteckt. Praktisch ist das, wenn ihr ein Möbelstück aufbauen wollt und plötzlich ein Montageteil fehlt. Auch wer gerne gebrauchte IKEA-Möbel kauft, dürfte den Service zu schätzen wissen, denn dort fehlen häufig genau solche Kleinteile. Ebenso lassen sich Ersatzteile bestellen, um ein älteres Lieblingsstück aufzufrischen. Nischentipp: Wer die Teilenummer nicht kennt, weil sie etwa nicht in der Anleitung steht, kann auf fixea.me nach der englischen Bezeichnung suchen oder schneller die passende Anleitung finden. Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 193,
       "contentLength": 1220,
       "extractionValidated": true,
@@ -1986,11 +1990,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T17:34:11.746Z"
+      "createdAt": "2026-12-05T17:34:11.746Z",
+      "approvedAt": "2026-12-05T18:11:03.629185+00:00",
+      "publishAt": "2026-12-05T18:11:03.629185+00:00"
     },
     {
       "title": "Hidden Apple TV 4K Features Uncovered – Why the New Model Is Still Unavailable in Germany",
@@ -2019,7 +2025,7 @@
       ],
       "research": "Neulich habe ich beim Netflix-Schauen herumgealbert und in die Siri-Fernbedienung von meinem Apple TV 4K (zum Test) gesprochen. Eigentlich habe ich nur aus Spaß gefragt: \"Was hat die Person gerade gesagt?\" Was dann passiert ist, hat mich überrascht. Danach habe ich mir die Bedienungsanleitung der Fernbedienung angeschaut und weitere versteckte Funktionen gefunden. Nachdem ich gefragt habe, was die Person in der Serie gesagt hat, sprang der Apple TV automatisch 10 Sekunden nach hinten und blendete Untertitel ein. So konnte ich nochmal hören und mitlesen, was gerade gesagt wurde. Das Feature funktioniert bei der Apple-TV-App und Netflix. Bei anderen Anbietern wie Prime Video oder Disney+ müsst ihr es ausprobieren. Apple führt keine Liste mit Streaming-Apps für das Feature. Ein doppelter Tastendruck hätte mir viele Neustarts erspart Kurzerhand habe ich mir die Bedienungsanleitung des Apple TV angesehen und eine weitere Funktion entdeckt, die ich noch nicht kannte. Bislang habe ich mich geärgert, wenn eine App abstürzt, und wusste nicht, wie ich sie beenden und neu starten kann. Nun weiß ich es: Mit einem Doppelklick auf das TV-Symbol öffnet sich der App-Umschalter, über den ihr alle geöffneten Apps seht. Mit einem Wisch nach oben über das Clickpad könnt ihr Fenster schließen - ähnlich wie auf dem iPhone. Anschließend könnt ihr die App wie gewohnt neu öffnen. Auf diesen Geräten funktioniert es Die beiden Funktionen sind keine Neuheit. Es gab sie schon mit der ersten Siri Remote im Jahr 2015. Auch der neue Apple TV 4K mit Siri AI unterstützt die Features. Jedoch ist das neue Modell hierzulande nicht verfügbar. Vermutlich hält Apple das neue Modell aufgrund regulatorischer Anforderungen der EU an die KI-gestützte Sprachassistenz Siri hierzulande zurück. Ich muss öfter Bedienungsanleitungen lesen Zwar nutze ich meinen Apple TV schon seit Jahren, trotzdem kannte ich die Funktionen nicht. Umso mehr wundert es mich, dass ich sie erst jetzt entdeckt habe. Ein Zeichen dafür, dass ich öfter in Bedienungsanleitungen schauen und Tutorials nicht direkt überspringen sollte.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 259,
       "contentLength": 1620,
       "extractionValidated": true,
@@ -2028,11 +2034,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-05T17:34:11.747Z"
+      "createdAt": "2026-12-05T17:34:11.747Z",
+      "approvedAt": "2026-12-05T18:11:03.629185+00:00",
+      "publishAt": "2026-12-05T18:11:03.629185+00:00"
     },
     {
       "title": "Deutsche Telekom Secures Exclusive Pay‑TV Rights for Frauen‑Bundesliga",
