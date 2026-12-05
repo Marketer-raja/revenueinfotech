@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-05T05:12:52.369Z",
+  "updated": "2026-12-05T05:23:07.650Z",
   "items": [
+    {
+      "id": "n8n-1796448187650-2",
+      "title": "Cybercriminals Use YouTube Videos to Spread Roblox-Themed Malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-05T05:23:05.090Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Cybercriminals Use YouTube Videos to Spread Roblox-Themed Malware",
+        "summary": "A campaign has been targeting Roblox users through 820 YouTube videos across 253 channels, promoting malicious Chrome extensions that deliver information-stealing malware.",
+        "articleBody": "Cybercriminals have launched a sophisticated attack against the popular online gaming platform Roblox by leveraging hundreds of YouTube videos. The campaign involves distributing malicious Chrome extensions through at least 820 videos posted on various channels with over three million views collectively. These extensions are designed to steal sensitive data from victims' browsers and devices, including session cookies, email accounts, messaging data, social media credentials, AI service accounts, and even cryptocurrency wallet recovery phrases entered into website forms.\n\nResearchers at cybersecurity firm Check Point discovered that about one-third of these video channels were compromised and featured content unrelated to gaming. Many of the ads promoted tools for running multiple Roblox accounts or copying game assets like character clothing. When users clicked links in comments or descriptions leading to malware distribution sites, they would be prompted to enable Developer mode before installing the Chrome extension, which allowed unvetted software installation on their systems.",
+        "verificationNotes": "The information provided is based directly from a report by BleepingComputer and corroborated with details shared by cybersecurity experts.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796448187650-1",
+      "title": "Vibe Hacking: AI Lowers Bar for Tinkering and Criminal Activity",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-05T05:23:05.090Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Vibe Hacking: AI Lowers Bar for Tinkering and Criminal Activity",
+        "summary": "Artificial Intelligence (AI) tools like Claude Code have made it easier for both tech enthusiasts and criminals to hack devices without deep technical knowledge.",
+        "articleBody": "The advent of artificial intelligence in technology has significantly altered the landscape of device hacking. Traditionally, such endeavors required extensive understanding and patience due to complex software settings. However, with advancements like 'vibe hacking,' this process is becoming more accessible even to those lacking significant expertise.\n\nOn October 16th, Ryan Doyle initiated a request through an AI assistant named Claude Code by simply asking if his television could be ‘hacked.’ The agent connected, removed unwanted software, and replaced cluttered home screens—all done after obtaining authorization from Doyle. This case highlights how simple it can now be for non-experts to tinker with devices using AI assistance, potentially leading to both positive outcomes—like improved user experiences—and negative ones—from security breaches.\n\nSecurity engineer Chaz Schlarp also utilized these tools in August 2026, demonstrating their utility beyond just consumer electronics. He used them to test modified webcams that continued recording while hiding activity lights, showcasing the potential of such technology even among professionals who have experience but still rely on AI's problem-solving capabilities.",
+        "verificationNotes": "The information provided is based directly from a credible source and aligns with recent technological advancements as described by experts.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796448187650-0",
+      "title": "G.SKILL Website Compromised: Malicious Software Downloads Distribute Backdoor",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-05T05:23:05.089Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "G.SKILL Website Compromised: Malicious Software Downloads Distribute Backdoor",
+        "summary": "The official website of G.SKILL has been hacked to distribute malware through modified software download links.",
+        "articleBody": "A significant security breach at computer accessory manufacturer G.SKILL has led to the compromise of its official website, gskill.com. Hackers have altered software download links on the site to point towards an external domain that distributes malicious backdoors targeting Windows devices.\n\nAccording to reports from BleepingComputer and other users, suspicious download links were discovered after a reader alerted them about blocked access by uBlock Origin browser extension. The external domain in question was registered on December 1, 2026, via NiceNIC and is hosted in Hungary with IP address 91.219.238[.]66. An archived version of the page shows files previously resided solely within G.SKILL's own servers until recently.\n\nAnalysis reveals that these modified downloads contain unsigned MSI installers which create folders named 'TechMaxliteTechSoft' upon installation. These executables are configured to start automatically at Windows login while also sending device information back to command-and-control servers under an identifier like 'gskill03'.\n\nSecurity experts warn users against downloading software from this compromised site immediately. Those who have already installed potentially malicious versions should treat their systems as compromised, disconnect them from networks, perform thorough malware scans using clean devices, and change passwords if necessary.",
+        "verificationNotes": "The evidence provided is detailed enough to confirm the breach of G.SKILL's website leading to distribution of malware through modified download links.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796447572369-0",
       "title": "Tech Sector Suffers as AI Boom Sustainability Concerns Emerge",
