@@ -14,7 +14,6 @@ concurrency:
 jobs:
   australia-review:
     runs-on: ubuntu-latest
-
     timeout-minutes: 15
 
     steps:
@@ -29,9 +28,146 @@ jobs:
           git config user.name revenueinfotech-bot
           git config user.email revenueinfotech-bot@users.noreply.github.com
 
+      - name: Build Australia homepage design
+        run: |
+          python3 scripts/build_australia_design.py
+          cp country/australia/app.js /tmp/australia-check.mjs
+          node --check /tmp/australia-check.mjs
+
       - name: Review Australia articles
         env:
           TELEGRAM_AUSTRALIA_BOT_TOKEN: ${{ secrets.TELEGRAM_AUSTRALIA_BOT_TOKEN }}
           TELEGRAM_AUSTRALIA_CHAT_ID: ${{ secrets.TELEGRAM_AUSTRALIA_CHAT_ID }}
         run: |
           python3 scripts/telegram_australia.py
+
+      - name: Publish approved Australia articles
+        run: |
+          python3 scripts/publish_australia.py
+
+      - name: Save Australia publication
+        run: |
+          set -e
+
+          git add country/australia
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Australia news and design"
+
+            git fetch origin international-news-v2
+            git rebase origin/international-news-v2
+            git push origin HEAD:international-news-v2
+          fi
+
+      - name: Deploy Australia news to main
+        id: deploy
+        run: |
+          set -e
+
+          SOURCE_COMMIT=$(git rev-parse HEAD)
+
+          git fetch origin main
+          git checkout -B australia-deployment origin/main
+
+          if git cat-file -e HEAD:country/australia/home-news.json 2>/dev/null; then
+            git show HEAD:country/australia/home-news.json > /tmp/australia-before.json
+          else
+            echo '{"items":[]}' > /tmp/australia-before.json
+          fi
+
+          for path in \
+            country/australia/index.html \
+            country/australia/app.js \
+            country/australia/home-news.json \
+            country/australia/articles \
+            country/australia/images
+          do
+            if git cat-file -e "$SOURCE_COMMIT:$path" 2>/dev/null; then
+              git checkout "$SOURCE_COMMIT" -- "$path"
+            fi
+          done
+
+          python3 - <<'PY'
+          import json
+          import os
+
+          def ids(path):
+              with open(path, encoding="utf-8") as f:
+                  return {
+                      a["id"]
+                      for a in json.load(f).get("items", [])
+                      if a.get("id")
+                      and a.get("countryCode") == "AU"
+                      and a.get("status") == "published"
+                      and a.get("editorApproved") is True
+                  }
+
+          count = len(
+              ids("country/australia/home-news.json")
+              - ids("/tmp/australia-before.json")
+          )
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              print(f"new_count={count}", file=f)
+
+          print(f"New published Australia articles: {count}")
+          PY
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Deploy Australia technology news and design"
+
+            PUSHED=0
+
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+
+              if git push origin HEAD:main; then
+                PUSHED=1
+                break
+              fi
+
+              sleep 5
+            done
+
+            test "$PUSHED" = 1
+          fi
+
+      - name: Send Australia publication confirmation
+        if: steps.deploy.outputs.new_count != '0'
+        env:
+          TELEGRAM_AUSTRALIA_BOT_TOKEN: ${{ secrets.TELEGRAM_AUSTRALIA_BOT_TOKEN }}
+          TELEGRAM_AUSTRALIA_CHAT_ID: ${{ secrets.TELEGRAM_AUSTRALIA_CHAT_ID }}
+          NEW_COUNT: ${{ steps.deploy.outputs.new_count }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          token = os.environ["TELEGRAM_AUSTRALIA_BOT_TOKEN"]
+
+          text = (
+              "🇦🇺 Australia publication update\n\n"
+              + os.environ["NEW_COUNT"]
+              + " new approved articles committed to main.\n\n"
+              + "https://revenueinfotech.com/country/australia/\n\n"
+              + "Check the website after Cloudflare deployment completes."
+          )
+
+          payload = {
+              "chat_id": os.environ["TELEGRAM_AUSTRALIA_CHAT_ID"],
+              "text": text
+          }
+
+          req = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage",
+              data=json.dumps(payload).encode(),
+              headers={"Content-Type": "application/json"},
+              method="POST"
+          )
+
+          with urllib.request.urlopen(req, timeout=30) as response:
+              if not json.load(response).get("ok"):
+                  raise RuntimeError("Telegram confirmation failed")
+          PY
