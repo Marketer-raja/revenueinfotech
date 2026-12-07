@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvZGVmZW5jZS93YS1kZXBsb3lzLWFpLWNhbWVyYXMtaW4tc291dGhlcm4tZm9yZXN0cy1mb3ItZWFybHktYnVzaGZpcmUtZGV0ZWN0aW9uLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.287Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.287Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "UK Spy Chief's AI Security Warnings Highlight Imperative for Australian Engagement",
@@ -72,9 +74,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC91ay1zcHktY2hpZWYtd2FybnMtYWktcG9zZXMtY2F0YXN0cm9waGljLXJpc2stdG8tZ2xvYmFsLXNlY3VyaXR5Lw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.287Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.287Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "Technical debt in Australia and New Zealand enterprises is actually organisational debt, says Versent expert",
@@ -110,9 +114,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuaXRuZXdzLmNvbS5hdS9mZWF0dXJlL3doeS10aGUtdGVjaG5pY2FsLWRlYnQtaW4teW91ci1lc3RhdGUtaXMtcmVhbGx5LW9yZ2FuaXNhdGlvbmFsLWRlYnQtNjMwNTIw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.286Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.286Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "Meta Removes 1.5 Million Australian Teen Accounts Following Social Media Ban",
@@ -148,9 +154,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuaXRuZXdzLmNvbS5hdS9uZXdzL21ldGEtc2F5cy1hdXN0cmFsaWEtc29jaWFsLW1lZGlhLWJhbi1oaXQtMTUtbWlsbGlvbi10ZWVuLWFjY291bnRzLWluLWZpcnN0LXllYXItNjMwOTE2",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.286Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.286Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "Integration and SWaP Constraints Shape Australia's Evolving Defence Technology Landscape",
@@ -186,9 +194,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LW9waW5pb24vYXMtZGVmZW5jZS10ZWNobm9sb2d5LWFjY2VsZXJhdGVzLWludGVncmF0aW9uLWlzLWJlY29taW5nLXBhcnQtb2YtdGhlLXN3YXAtZXF1YXRpb24tZ2V0YWM",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.286Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.286Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "Productivity Pressures and the AI Dilemma for Australian Enterprise Technology",
@@ -224,9 +234,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LXJlc2VhcmNoL2lzLWktdC1tYWtpbmctdXMtcG9vci1hbmQtd2lsbC1haS1zYXZlLXRoZS1kYXk",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.285Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.285Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "Australian boards demand robust data foundations as AI initiatives scale to agentic systems",
@@ -262,9 +274,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LW9waW5pb24vdGhlLWFpLXBpdGNoLWJvYXJkcy1hcmUtd2FpdGluZy1mb3I",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.285Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.285Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "SailPoint Highlights Enterprise Identity Security Gaps Driven by Rapid AI Adoption in ANZ",
@@ -300,9 +314,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3Mvc2VjdXJpdHkvYWktYWdlbnRzLWV4cG9zZS1ncm93aW5nLWdhcHMtaW4tZW50ZXJwcmlzZS1pZGVudGl0eS1zZWN1cml0eS1zYXlzLXNhaWxwb2ludA",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.285Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.285Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "Nominations Open for the 2027 Women in ICT Awards Across Australia",
@@ -338,9 +354,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTcxMDUvbm9taW5hdGlvbnMtb3Blbi1mb3Itd29tZW4taW4taWN0LWF3YXJkcy0yMDI3Lmh0bWw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-07T04:44:11.284Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-07T04:44:11.284Z",
+      "approvedAt": "2026-12-07T04:45:03.586948+00:00",
+      "publishAt": "2026-12-07T04:45:03.586948+00:00"
     },
     {
       "title": "US Export Rule Changes Target Remote AI Compute Access for China",

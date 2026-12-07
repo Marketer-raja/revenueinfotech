@@ -1,5 +1,5 @@
 {
-  "offset": 74634348,
+  "offset": 74634349,
   "notifiedIds": [
     "dd6c7c0b81fa6a2682af7f89",
     "4cb410eec76a91d97d0f4e52",
@@ -45,34 +45,17 @@
     "853962bbbf6c2d320bc55ee0",
     "0d274403af0b6e5463dfb1ec",
     "86f6cd6824b35052542daf16",
-    "331a8760128caa85dbbea8fe"
+    "331a8760128caa85dbbea8fe",
+    "39d5421b4bd25ef63c0da819",
+    "6bed86cef0cb569281777877",
+    "c0e42483991ccf42a26ee24a",
+    "a815f3dd69c7c0d36cdc6e2a",
+    "db52f3aeb7f2bb7f34792d60",
+    "2dcab916a885928357ad885b",
+    "4ad63b018904a41caadc1d12",
+    "124ff4171fb9464ef5510dfe",
+    "57ff5f39c0c2ee772cd9a74a"
   ],
   "rejectedIds": [],
-  "activeBatch": {
-    "id": "9cdf45e9222372a5c13b47e5",
-    "ids": [
-      "39d5421b4bd25ef63c0da819",
-      "6bed86cef0cb569281777877",
-      "c0e42483991ccf42a26ee24a",
-      "a815f3dd69c7c0d36cdc6e2a",
-      "db52f3aeb7f2bb7f34792d60",
-      "2dcab916a885928357ad885b",
-      "4ad63b018904a41caadc1d12",
-      "124ff4171fb9464ef5510dfe",
-      "57ff5f39c0c2ee772cd9a74a"
-    ],
-    "fingerprints": {
-      "39d5421b4bd25ef63c0da819": "d552055694745f41f57d6a0e0bfad15b0a529c42615540f0b90702bee5b4a8f5",
-      "6bed86cef0cb569281777877": "93f2967b378bcb26557b8cc000176d7ba87cf71ed927507d72aa2efbfd0817dd",
-      "c0e42483991ccf42a26ee24a": "83bb095164ebf1fefe266ae2c3cb5d5e90b80192457b71a75d6db82303a530e4",
-      "a815f3dd69c7c0d36cdc6e2a": "f693f3a52b68ec996adf17e23f109eb434dc63916df671375254aca3d8ed1219",
-      "db52f3aeb7f2bb7f34792d60": "6d41a6381f969788a4e1a8d8bcc980b23b0603c2e7eafd20e0d4268369a3c104",
-      "2dcab916a885928357ad885b": "5bbd4824c73d4cce2710abaec202d664ee314e26f982821ae97162b9710fd41c",
-      "4ad63b018904a41caadc1d12": "3dcc22b2b10805d43b86a69b1eea05db7c98a45f8e352308fad185537160396c",
-      "124ff4171fb9464ef5510dfe": "5ee15974779414b78f3f0c6e7068e2691e4d45080e1fa4bb4bb5cd0f5cc93c6d",
-      "57ff5f39c0c2ee772cd9a74a": "03865daf36e76da267c3ce626c1c8d709f42b10566fea385d57b0995c6ff9ac8"
-    },
-    "sent": 9,
-    "ready": true
-  }
+  "activeBatch": null
 }
