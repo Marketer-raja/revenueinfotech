@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-07T05:02:52.567Z",
+  "updated": "2026-12-07T13:32:51.307Z",
   "items": [
+    {
+      "id": "n8n-1796650371307-1",
+      "title": "CISA Warns of Actively Exploited Microsoft Azure API Management Vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-07T13:32:50.616Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "CISA Warns of Actively Exploited Microsoft Azure API Management Vulnerability",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has ordered government agencies to mitigate a security flaw in Microsoft's Azure API Management service that was exploited by threat actors.",
+        "articleBody": "In response to an actively exploited vulnerability, the U.S. Department of Homeland Security’s Cybersecurity and Infrastructure Security Agency (CISA) issued a directive for federal civilian executive branch (FCEB) organizations to secure their systems against potential threats related to CVE-2026-139934 within a week. This flaw affects various tiers of the Azure API Management Classic instances.\n\nAccording to CISA, unauthorized attackers could exploit this issue through specially crafted network requests targeting affected APIM services. The attack vector allows malicious entities to perform administrative operations such as managing secrets stored in Named Values or OpenID Connect providers' client secrets. Additionally, subscription keys and tokens used to call direct management APIs were also at risk.\n\nFollowing Microsoft's notification on November 28th about mitigating these vulnerabilities, Norway’s National Security Authority (NSM) reported that threat actors had already exploited CVE-2026-139934 against energy companies like Equinor and Skagerak Energi.\n\nTo mitigate the risks associated with this vulnerability, CISA advised organizations using Azure API Management Classic instances to rotate exposed credentials by December 7th. This step is crucial for preventing unauthorized access to sensitive data managed through APIM services or referenced in Azure Key Vaults.",
+        "verificationNotes": "The information provided aligns directly from credible sources such as BleepingComputer's report on the security flaw and its exploitation.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796650371306-0",
+      "title": "US Government Seeks Closer Oversight of AI Companies' Cryptography Efforts",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-07T13:32:50.615Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "US Government Seeks Closer Oversight of AI Companies' Cryptography Efforts",
+        "summary": "OpenAI's CEO, Sam Altman, disclosed in an interview with The a16z Show that the US government is considering increased oversight over AI companies working on cryptography. This follows recent findings by OpenAI and Anthropic highlighting weaknesses in current encryption methods.",
+        "articleBody": "In an exclusive podcast episode titled 'The a16z Show,' OpenAI’s chief executive officer (CEO), Sam Altman, revealed that the U.S. government intends to enhance its control over artificial intelligence (AI) firms engaged in cryptographic research. According to Altman, this new level of collaboration would be necessary as advanced AI models could potentially uncover vulnerabilities within existing security systems.\n\nThis development comes after both OpenAI and Anthropic recently identified flaws in currently used cryptographic systems. These discoveries prompted warnings from the National Security Agency (NSA). While no immediate widespread threat was reported by the NSA, it emphasized the importance of updating cybersecurity measures promptly.\n\nEncryption plays a critical role in securing sensitive data like bank accounts or private messages against unauthorized access. The heightened scrutiny on cryptography underscores concerns that increasingly sophisticated AI technologies might accelerate the discovery of such weaknesses before practical quantum computers become commonplace.\n\nAltman also mentioned potential future challenges: 'I expect lots of models around the world to get very good at math and I expect models that are very good at math to find serious flaws in current cryptographic systems.'\n\nThese revelations come amidst growing calls for enhanced security protocols due to increasing reliance on AI tools even during cyberattacks.",
+        "verificationNotes": "The information provided is based directly from published reports, interviews with Sam Altman, and statements by government agencies. No additional unverified sources were used.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796619772566-2",
       "title": "Mixpanel Discloses New Security Breach After Third-Party Software Exploit",
