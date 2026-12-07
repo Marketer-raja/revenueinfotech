@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-07T04:52:41.908Z",
+  "updated": "2026-12-07T04:56:59.412Z",
   "items": [
+    {
+      "id": "n8n-1796619419411-0",
+      "title": "ArtexPot Honeypot Exploits ARTEX AI Flaws, Turning Tables on Attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-07T04:56:57.805Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "ArtexPot Honeypot Exploits ARTEX AI Flaws, Turning Tables on Attackers",
+        "summary": "A new open-source honeypot called ArtexPot has been developed by cybersecurity researchers to counteract the use of the ARTEX AI pentesting framework for malicious purposes. By exploiting vulnerabilities within ARTEX version 0.3.15, ArtexPot can compromise attackers' environments in less than three minutes.",
+        "articleBody": "In response to the increasing misuse of an autonomous artificial intelligence (AI) penetration testing tool known as ARTEX, a team at NebuSec has created an innovative solution: ArtexPot. This open-source honeypot system is designed specifically to exploit weaknesses found in ARTEX v0.3.15 and turn its capabilities against adversaries who might be using it for nefarious activities.\n\nAccording to researchers from cybersecurity company NebuSec, these exploits include attack-only prompts that fail to prepare agents adequately for hostile files, containers with root permissions providing access to operator keys, and parallel AI agents lacking real-time security warnings sharing mechanisms. The vulnerabilities allow operators to achieve remote code execution within the average of less than three minutes—sometimes as quick as 27 seconds—in compromised environments.\n\nThe effectiveness of ArtexPot was demonstrated when deployed publicly on the NebuSec platform; two automated agents probing it were caught—one utilizing ARTEX itself while another employed an unknown pentest framework. This showcases how quickly defenders can respond using such tools against emerging threats like those posed by ARTEX.",
+        "verificationNotes": "This article is based directly on provided source content and does not require external verification beyond confirming factual accuracy in details presented.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796619161908-0",
       "title": "Critical Veeam and OpenEMR Flaws Exploited in Wild",
