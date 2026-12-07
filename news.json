@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-05T20:23:24.267Z",
+  "updated": "2026-12-07T04:52:41.908Z",
   "items": [
+    {
+      "id": "n8n-1796619161908-0",
+      "title": "Critical Veeam and OpenEMR Flaws Exploited in Wild",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-07T04:52:41.000Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical Veeam and OpenEMR Flaws Exploited in Wild",
+        "summary": "The Canadian Centre for Cyber Security has warned of active exploitation of two critical vulnerabilities (CVE-2026-58072 and CVE-2026-58073) impacting the Service Provider Console by Veeam, while also reporting that threat actors have been exploiting eight newly disclosed flaws in OpenEMR. Both sets of vulnerabilities are listed with their CVSS scores.",
+        "articleBody": "In a recent warning issued by the Canadian Centre for Cyber Security, it was reported that two security flaws affecting the Service Provider Console from Veeam—specifically identified as CVE-2026-58072 and CVE-2026-58073—are now being actively exploited in real-world scenarios despite having been patched by August 2026. The first vulnerability (CVE-2026-58072) allows arbitrary file write on management servers leading to potential remote code execution, while the second flaw (CVE-2026-58073), if unauthenticated, can enable attackers to impersonate managed agents and obtain their credentials.\n\nAdditionally, threat actors have also begun exploiting eight newly disclosed vulnerabilities within OpenEMR since November 9, 2026. These include a range of critical issues such as command injection (CVE-2026-32238 with CVSS score: 9.1) and SQL injection (CVE-2026-124469 with CVSS score: 9.4). According to VulnCheck data, over one thousand specific attacks against these flaws were recorded from multiple IP addresses. Attackers employed sophisticated tactics including stealing database credentials, deploying web shells, establishing persistent access through SSH backdoors, and using private exploit tooling.\n\nTo mitigate the risks posed by both sets of vulnerabilities, users are advised to update their software immediately or restrict internet access for affected systems if immediate patching is not feasible.",
+        "verificationNotes": "The information provided in this article was sourced directly from reports issued by the Canadian Centre for Cyber Security and VulnCheck.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796502204267-0",
       "title": "Anthropi and OpenAI Confirm Flaws in Cryptography Securing the Internet",
