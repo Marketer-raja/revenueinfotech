@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-07T13:32:51.307Z",
+  "updated": "2026-12-07T13:42:52.788Z",
   "items": [
+    {
+      "id": "n8n-1796650972788-1",
+      "title": "Apache Warns of Critical Unpatched Flaw in Submarine",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-07T13:42:52.130Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Apache Warns of Critical Unpatched Flaw in Submarine",
+        "summary": "A critical unpatched vulnerability has been disclosed by the Apache Software Foundation affecting its end-to-end machine learning platform, Submarine.",
+        "articleBody": "The Apache Software Foundation has revealed a severe security flaw (CVE-2026-129817) with a CVSS score of 9.8 in its Submarine project, an end-to-end machine learning platform designed for data scientists to develop and deploy workloads on Kubernetes and Hadoop YARN. This issue allows authorization rules on APIs to be bypassed, enabling unauthorized operations.\n\nSecurity researcher Gjoko Krstic identified this improper authentication vulnerability that affects all versions of Submarine. Due to the retirement status of the project, no patches are planned despite the critical nature of the flaw. Users are advised to restrict publicly accessible instances to trusted users, audit API logs for suspicious activity, and consider migrating to alternatives like Kubeflow, MLflow, Ray, or KServe.\n\nThis development is part of a broader trend highlighted by Apache maintainers who have also released fixes for other critical vulnerabilities in their projects such as mod_http2 (CVE-2026-119618) and Axis (CVE-2026-90436). These issues underscore ongoing security challenges within open-source ecosystems.",
+        "verificationNotes": "The information provided aligns with the source content from The Hacker News article. It includes details about the vulnerability, its impact, affected versions, and recommendations.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796650972787-0",
+      "title": "Cyber Espionage Campaigns Target Organizations Across Asia",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-07T13:42:52.123Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Cyber Espionage Campaigns Target Organizations Across Asia",
+        "summary": "Researchers have disclosed multiple cyber espionage campaigns orchestrated by Patchwork (also known as Chinastrats), targeting government entities, telecommunications companies, and internet service providers across Pakistan, China, and Sri Lanka.",
+        "articleBody": "Cybersecurity researchers from Group-IB have uncovered a series of sophisticated spear-phishing attacks carried out by the threat actor dubbed 'Patchwork,' which has been active since December 2015. This India-nexus group is suspected to operate under various aliases including Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson. The primary targets are organizations in Pakistan, with some operations extending into China and Sri Lanka.\n\nThe campaigns use compromised mailboxes and stolen legitimate documents as decoys, taking advantage of trusted organizational assets to breach additional victims. One notable attack involved using an internal incident report related to fiber outages at Zong, a Pakistani mobile operator subsidiary of China Mobile. These attacks culminate in the deployment of BADNEWS, a backdoor capable of arbitrary command execution, screenshots, self-updating, downloading files, and directory listings. Other tools employed by Patchwork include Quasar RAT, Brute Ratel C4 (a C2 framework), xRAT, NDiskMonitor, EyeShell, PGoShell, Protego, and VajraSpy.\n\nThe infection chain often starts with phishing emails sent from compromised mailboxes that masquerade as routine business correspondence. Recipients are asked to confirm submissions for annual general meetings or proceed with specific action items without delay. The messages either directly attack password-protected RAR archives containing malicious LNK files or provide a link leading to such an archive.",
+        "verificationNotes": "Information is based on reports by Group-IB detailing the activities of Patchwork threat actors.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796650371307-1",
       "title": "CISA Warns of Actively Exploited Microsoft Azure API Management Vulnerability",
