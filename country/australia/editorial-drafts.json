@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL3BvZGNhc3QvZ2V0LWluLWVhcmx5LXdpdGgtZXBpc29kZS03NjItb2YtdGhlLXR3by1ibG9rZXMtdGFsa2luZy10ZWNoLXBvZGNhc3Qv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:58:33.883Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:58:33.883Z",
+      "approvedAt": "2026-12-09T08:03:49.737291+00:00",
+      "publishAt": "2026-12-09T08:03:49.737291+00:00"
     },
     {
       "title": "Wave of High-Profile Cyber Incidents Highlights Growing Security Pressures Across Australia",
