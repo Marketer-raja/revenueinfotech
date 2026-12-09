@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuc3RhcnR1cGRhaWx5Lm5ldC90b3BpYy9hcnRpZmljaWFsLWludGVsbGlnZW5jZS1tYWNoaW5lLWxlYXJuaW5nL2NhbnZhLXJlbGVhc2VzLWNvcmEtb25lLWFpLWFnZW50LXRvLXJ1bGUtdGhlbS1hbGwtb24tdGhlLWRlc2lnbi1wbGF0Zm9ybS8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.297Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.297Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Australian-Founded GapMaps Acquires Demographics.com to Launch Global Data Marketplace",
@@ -72,9 +74,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LWluZHVzdHJ5LW5ld3MvZGVhbHMvZ2FwbWFwcy1hY3F1aXJlcy1kZW1vZ3JhcGhpY3MtY29tLXRvLWJ1aWxkLWEtZ2xvYmFsLWRhdGEtbWFya2V0cGxhY2U",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.296Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.296Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Dematic Automation Boosts Productivity for Maersk and Puma Australia",
@@ -110,9 +114,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LWluZHVzdHJ5LW5ld3Mvc3VwcGx5LWNoYWluL21hZXJzay1hbmQtcHVtYS1hdXN0cmFsaWEtdHJpcGxlLXByb2R1Y3Rpdml0eS1hbmQtZW5hYmxlLXNhbWUtZGF5LWZ1bGZpbG1lbnQtd2l0aC1kZW1hdGljLWF1dG9tYXRpb24",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.295Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.295Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Horizon3 Appoints Dylan Morison to Lead APJ Channel Growth",
@@ -148,9 +154,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL3Blb3BsZS1tb3Zlcy9ob3Jpem9uMy1hcHBvaW50cy1keWxhbi1tb3Jpc29uLWFzLXNlbmlvci1kaXJlY3Rvci1jaGFubmVsLWZvci1hc2lhLXBhY2lmaWMtYW5kLWphcGFu",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.294Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.294Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Australian Study Reveals Infrastructure and Security Gaps Stalling Enterprise AI Scale",
@@ -186,9 +194,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS9haS1hbWJpdGlvbi1pcy1jb21tb24tc2VjdXJlLXNjYWxlLWlzLXJhcmU",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.293Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.293Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Australian Businesses Warned of Sales Reckoning Amid Cautious Customer Spending",
@@ -224,9 +234,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGJ1c2luZXNzbmV3cy5jb20uYXUvbmV3cy9idXNpbmVzc2VzLWZhY2UtYS0xMi1tb250aC1zYWxlcy1yZWNrb25pbmctYXMtZWNvbm9taWMtcHJlc3N1cmVzLW1vdW50Lw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.291Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.291Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Microsoft Executives Warn Frontier AI is Slipping Out of Control Amid Global Safety Concerns",
@@ -262,9 +274,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYWJjLm5ldC5hdS9uZXdzLzIwMjYtMTItMDkvbWljcm9zb2Z0LWFpLXdhcm5pbmctYnJhZC1zbWl0aC8xMDc0NzkwMDI",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.290Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.290Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Microsoft President Warns AI Safety Lags Behind Rapid Advancements",
@@ -300,9 +314,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9taWNyb3NvZnQtcHJlc2lkZW50LXdhcm5zLWFpLXNhZmV0eS1pcy1mYWxsaW5nLWRhbmdlcm91c2x5LWJlaGluZC8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.290Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.290Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "RMIT Researchers Unlock Scalable Manufacturing Method for Next-Generation Semiconductors",
@@ -338,9 +354,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VkdWNhdGlvbi9zY2llbnRpc3RzLWFsaWduLWNyeXN0YWxzLXRvLXVubG9jay1hLW5ldy1nZW5lcmF0aW9uLW9mLXNlbWljb25kdWN0b3Jz",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.290Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.290Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "A Guide to Selecting Job Management Software for Australian Trade Businesses",
@@ -376,9 +394,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzL2hvdy1hdXN0cmFsaWFuLXRyYWRlLWJ1c2luZXNzZXMtY2hvb3NlLWpvYi1tYW5hZ2VtZW50LXNvZnR3YXJlLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:12:51.289Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:12:51.289Z",
+      "approvedAt": "2026-12-09T07:29:51.313470+00:00",
+      "publishAt": "2026-12-09T07:29:51.313470+00:00"
     },
     {
       "title": "Western Australia Deploys AI Cameras in Southern Forests for Bushfire Trial",
