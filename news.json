@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-09T09:13:27.000Z",
+  "updated": "2026-12-09T11:23:19.853Z",
   "items": [
+    {
+      "id": "n8n-1796815399853-0",
+      "title": "New Ransomware Group Emperador Uses Custom SystemKiller Tool to Disable Security Products",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-09T11:23:18.732Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "New Ransomware Group Emperador Uses Custom SystemKiller Tool to Disable Security Products",
+        "summary": "A new ransomware group called Emperador is using a custom tool named SystemKiller that can disable security products from 30 vendors before encrypting files.",
+        "articleBody": "A newly discovered ransomware group, known as Emperador, has been utilizing an advanced technique involving the use of a Microsoft-signed, custom-built tool called SystemKiller. This tool enables the threat actors to terminate and prevent restarts of various security tools across multiple vendor platforms prior to file encryption processes.\n\nAccording to researchers at Symantec's Threat Hunter Team, SystemKiller operates by abusing kernel access through a legitimate Microsoft-signed driver (KSLDriver.sys) modified for this purpose. The tool targets over 1200 specific process names associated with security products from more than 30 vendors including major players like CrowdStrike, SentinelOne, Sophos, ESET, Kaspersky, McAfee, Trend Micro, and Bitdefender among others.\n\nIn their recent operations targeting financial services and high-tech manufacturing sectors within the same corporate group, Emperador deployed Rust-based encryptors post-breach. These attacks are notable not only due to their sophisticated nature but also because of indications that some scripts used in these incidents exhibit patterns consistent with AI-assisted development processes.",
+        "verificationNotes": "The information is directly sourced from Symantec's Threat Hunter Team report on BleepingComputer.com.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796807607000-0",
       "title": "Critical NemesIIS Flaw Exposes Microsoft IIS Servers to Zero-Click Attacks",
