@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-09T06:42:54.613Z",
+  "updated": "2026-12-09T06:53:07.905Z",
   "items": [
+    {
+      "id": "n8n-1796799187905-0",
+      "title": "Anthropic Tightens AI Controls Amid Cryptographic Threats",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-09T06:53:06.492Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Anthropic Tightens AI Controls Amid Cryptographic Threats",
+        "summary": "Anthropic has updated its usage policy for Claude artificial intelligence models, prohibiting the development of new methods that could break widely used cryptography.",
+        "articleBody": "On Tuesday, Anthropic announced significant updates to their Usage Policy aimed at safeguarding cryptographic systems against potential vulnerabilities discovered by AI. The company's latest move comes in response to recent advancements where leading AI models independently identified weaknesses in some internet security protocols.\n\nStarting with Opus 5.5 and Fable 5.2 versions, these safeguards prohibit using Claude to develop novel or improved techniques capable of breaking commonly utilized encryption algorithms. Specifically, the restrictions cover research focused on attacking today’s standard cryptographic algorithms as well as post-quantum replacements. However, users can still add encryption to applications without issues, find flaws in existing implementations, or fix outdated cipher suites.\n\nDespite these measures, there is a risk that Claude might occasionally block legitimate requests related to cryptography design due to potential false positives. Anthropic plans to refine its policies further to minimize such errors. The updates are expected to impact less than 0.006% of sessions on Opus and align with broader concerns raised by government agencies like the NSA regarding AI's role in cryptanalysis.",
+        "verificationNotes": "The information provided covers all key aspects including policy changes, affected versions, rationale behind restrictions, and implications for users without any contradictions or gaps.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796798574613-2",
       "title": "Anthropic Introduces New Safeguards to Prevent AI-Assisted Cryptographic Attacks",
