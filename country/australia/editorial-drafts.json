@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTgyNjIvd29vbHdvcnRocy1hdXN0cmFsaWEtcG9zdC1tZWdhcG9ydC1jeWJlci1pbmNpZGVudHMtdGhlLW5ldy1ub3JtYWwuaHRtbA",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:49:40.807Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:49:40.807Z",
+      "approvedAt": "2026-12-09T07:50:06.006498+00:00",
+      "publishAt": "2026-12-09T07:50:06.006498+00:00"
     },
     {
       "title": "ResetData Secures $200 Million Deal for Sovereign AI Infrastructure",
