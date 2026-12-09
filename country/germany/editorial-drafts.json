@@ -3319,7 +3319,7 @@
       ],
       "research": "Samsung kauft Kühlspezialisten Modexus für 14,5 Milliarden Dollar Samsung Electronics übernimmt den Kühlungsspezialisten Modexus Solutions. Die Firma aus Racine im US-Bundesstaat Wisconsin, früher als Modine bekannt, baut unter anderem Hochleistungskühlsysteme für Rechenzentren. Samsung zahlt 267,35 Dollar je Aktie in bar, insgesamt rund 14,5 Milliarden Dollar. Dazu kommen 867 Millionen Dollar Schulden. Für Samsung ist es die größte Übernahme der Firmengeschichte, fast doppelt so groß wie der Zukauf von Harman International für 8 Milliarden Dollar. Auch für ein südkoreanisches Unternehmen ist es der bislang größte Auslandskauf. Hintergrund ist der Bedarf an Kühlung in der KI-Infrastruktur. In Rechenzentren müssen tausende Server auf Temperatur gehalten werden, entsprechend gefragt sind Klimaanlagen und Kühlsysteme. Samsung will damit unabhängiger von Speicherchips werden, wie Analyst Masahiro Wakasugi von Bloomberg Intelligence anmerkt. Jeff Kim von KB Securities sieht darin vor allem einen Vorteil im Geschäft mit großen Cloud-Anbietern. Modexus bleibt als eigenständige Tochter bestehen, samt Hauptsitz und Standorten. Die Führung bleibt im Amt. Der Abschluss wird für Mitte nächsten Jahres erwartet. Samsung hat im November 2025 bereits den deutschen Heiz- und Kühlungsspezialisten FläktGroup für 1,5 Milliarden Euro gekauft. Die Aktie gab in Seoul um 2,2 Prozent nach. - 6,7 Zoll FHD+ Super AMOLED 90Hz Wide Display - 50 MP + 5 MP + 2 MP Dreifach-Rückkamera - 13 MP Frontkamera - FÜR EINE SORGENFREIE NUTZUNG: Kostenlose Garantieverlängerung von 2 auf 2,5 Jahre – gültig für... - STARKE KI-FUNKTIONEN: Die KI-Tools des Samsung Galaxy A37 5G Android-Smartphones können dein Leben... - BEEINDRUCKENDES KAMERASYSTEM: Mach mit dem neuen Dreifach-Kamerasystem mit 50-MP-Weitwinkelobjektiv mit... - FÜR EINE SORGENFREIE NUTZUNG: Kostenlose Garantieverlängerung von 2 auf 2,5 Jahre – gültig für... - SCHLANKES DESIGN UND LEBENDIGES DISPLAY: Das neue Galaxy A57 5G liegt mit nur 6,9 mm Dicke komfortabel... - STARKE KI-FUNKTIONEN: Die KI-Tools des Samsung Galaxy A57 5G Android-Smartphones können dein Leben... Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 181,
       "contentLength": 1273,
       "extractionValidated": true,
@@ -3328,11 +3328,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-09T07:44:02.592Z"
+      "createdAt": "2026-12-09T07:44:02.592Z",
+      "approvedAt": "2026-12-09T07:44:55.469188+00:00",
+      "publishAt": "2026-12-09T07:44:55.469188+00:00"
     }
   ],
   "updated": "2026-12-09T07:44:02.592Z",
