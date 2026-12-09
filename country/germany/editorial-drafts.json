@@ -2675,7 +2675,7 @@
       ],
       "research": "- Kontist hat seine Banking-App und das Online-Banking aufgrund eines IT-Vorfalls vorsorglich abgeschaltet. - Kartenzahlungen sind weiterhin bis 500 Euro am Tag möglich, eingehende Überweisungen und Lastschriften funktionieren wie gewohnt. - Kunden sollten auf verdächtige Nachrichten achten und ihre Kontoumsätze überprüfen, sobald dies wieder möglich ist. Mal eben den Kontostand überprüfen, eine Rechnung bezahlen oder nachsehen, ob ein Kunde seine Rechnung beglichen hat - für zahlreiche Selbstständige und Freiberufler, die ihr Geschäftskonto beim Berliner Finanzdienstleister Kontist führen, ist das derzeit nicht möglich. Aufgrund eines Vorfalls, der die IT-Systeme des Unternehmens betrifft, hat Kontist seine Banking-Plattform vorsorglich vom Netz genommen, sodass weder die App noch das Online-Banking zur Verfügung stehen. Wie Kontist in einem zuletzt am 7. Dezember um 12:56 Uhr aktualisierten Statement mitteilt, wurden die zuständigen Behörden informiert und das Unternehmen arbeitet gemeinsam mit Experten daran, das Ausmaß des Vorfalls zu ermitteln. Zwar gibt es nach Angaben des Finanzdienstleisters keine Hinweise auf betrügerische Geldüberweisungen, allerdings wird noch untersucht, welche Auswirkungen der Vorfall auf die personenbezogenen Daten hat. Ob etwa Unbefugte Zugriff auf sensible Kundendaten erlangt haben und wie viele Personen davon betroffen sein könnten, lässt Kontist offen, kündigt jedoch an, Kunden bei Bedarf direkt zu informieren. Viele Banken versprechen kostenlose Girokonten, doch oft nur unter besonderen Bedingungen. Wir haben 10 Banken verglichen und zeigen, wo das Konto wirklich gratis bleibt. Bezahlen trotz abgeschalteter Banking-App Obwohl Kunden derzeit nicht wie gewohnt auf ihr Geschäftskonto zugreifen können, bedeutet das nicht, dass sie überhaupt kein Geld mehr ausgeben können. So könnt ihr mit eurer Visa-Debitkarte weiterhin etwa im Supermarkt, an der Tankstelle oder im Restaurant bezahlen, allerdings hat Kontist das Zahlungsmittel auf insgesamt 500 Euro pro Tag begrenzt. Nicht möglich sind hingegen Zahlungen, die eine zusätzliche Sicherheitsbestätigung über das sogenannte 3D-Secure-Verfahren erfordern, wie sie euch beispielsweise bei Online-Einkäufen begegnet. Wer in den kommenden Tagen mit dem Zahlungseingang einer Kundenrechnung rechnet oder sich Sorgen um anstehende Steuerzahlungen macht, kann zumindest in dieser Hinsicht aufatmen. Eingehende Überweisungen werden laut Kontist weiterhin wie gewohnt verarbeitet, auch Lastschriften für Versicherungsbeiträge oder fällige Steuerzahlungen können nach Angaben des Unternehmens weiterhin vom Geschäftskonto abgebucht werden. Ob und auf welchem Weg ihr selbst Überweisungen in Auftrag geben könnt, geht aus der Mitteilung nicht hervor. Was Kunden anderer Banken daraus lernen können Der Vorfall bei Kontist verdeutlicht ein Risiko, das nicht nur Kunden digitaler Geschäftskonto-Anbieter, sondern auch Kunden klassischer Banken betrifft: Geld auf dem Konto zu haben und jederzeit darauf zugreifen zu können, sind zwei unterschiedliche Dinge. Sollte beispielsweise auch eure Hausbank aufgrund eines IT-Vorfalls ihre Banking-App oder andere Dienste vorübergehend abschalten müssen, könnten selbst alltägliche Bankgeschäfte wie das Überweisen der Miete oder das Bezahlen einer Rechnung erschwert werden. Wer sämtliche Ausgaben über ein einziges Konto abwickelt, kann deshalb von einem solchen Ausfall besonders hart getroffen werden, weshalb eine alternative Zahlungsmöglichkeit oder ein finanzieller Puffer auf einem zweiten Konto im Ernstfall hilfreich sein kann. Bei welchen Banken ihr ein zweites Konto eröffnen könnt, ohne dafür monatliche Gebühren zahlen zu müssen, erfahrt ihr in unserem Girokonten-Vergleich. Was Kontist-Kunden jetzt tun sollten Wann die Banking-Plattform wieder zur Verfügung steht, ist bislang unklar, weshalb Kontist seinen Kunden empfiehlt, ihre Kontoumsätze auf unberechtigte Abbuchungen zu überprüfen, sobald ihnen dies wieder möglich ist. Besondere Vorsicht ist zudem bei unerwarteten E-Mails, SMS und Anrufen geboten, denn Betrüger könnten die Verunsicherung der Kunden ausnutzen und sich unter dem Vorwand einer notwendigen Sicherheitsüberprüfung Zugang zu deren Bankdaten verschaffen. zu den Kontist-Kontaktmöglichkeiten❯ Solltet ihr verdächtige Nachrichten erhalten oder unberechtigte Abbuchungen vermuten, klickt keinesfalls auf darin enthaltene Links, sondern wendet euch direkt an support@kontist.com, wobei der Kundenservice bei Bedarf auch eure Karte oder euer Konto sperren kann. Wer neben der Sicherheit seiner Finanzen auch die private Altersvorsorge im Blick behalten möchte, kann sich ab 2027 schon mit kleinen Sparbeträgen staatliche Zuschüsse sichern.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 241,
       "contentLength": 1639,
       "extractionValidated": true,
@@ -2684,11 +2684,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-07T13:33:44.824Z"
+      "createdAt": "2026-12-07T13:33:44.824Z",
+      "approvedAt": "2026-12-09T06:30:55.960378+00:00",
+      "publishAt": "2026-12-09T06:30:55.960378+00:00"
     },
     {
       "title": "LG Energy Solution Cyberattack Halts Battery Production, Threatens German EV Supply Chain",
@@ -2717,7 +2719,7 @@
       ],
       "research": "Der südkoreanische Batteriehersteller LG Energy Solution hat die Produktion nach einem Cyberangriff vorübergehend eingestellt. Wie die Tagesschau berichtet, wurde der Angriff am Sonntagmorgen, dem 6. Dezember, entdeckt. Um weiteren Schäden vorzubeugen, hat LG seine Netzwerksysteme vorerst abgeschaltet. Die Auswirkungen könnten über die koreanischen Grenzen hinaus spürbar sein, da LG Energy Solution zu den größten Batterieherstellern zählt und unter anderem auch deutsche Autobauer beliefert. Neben den Produktionsstätten in Asien und Nordamerika befindet sich auch eine Batteriefabrik in der Nähe von Breslau. Zu den Kunden zählen laut Unternehmensangaben Audi, BMW, Fiat, Ford, Porsche und Volkswagen und somit viele Fahrzeuge, die auch in Deutschland im Einsatz sind. Sollte die Batterieproduktion über einen längeren Zeitraum hinweg ausfallen, könnte das somit auch Auswirkungen auf die Fahrzeugproduktion der jeweiligen Hersteller haben. Ob es infolge des Cyberangriffs tatsächlich zu Lieferengpässen oder steigenden Preisen bei Elektroautos kommt, ist bislang allerdings nicht bekannt. Wer hinter dem Cyberangriff steckt, ist bis dato unklar. Wie die größte Nachrichtenagentur Südkoreas Yonhap berichtet, besteht der Verdacht auf einen Ransomware-Angriff. Batteriefabriken sind ein lohnenswertes Ziel dafür, da sie hochautomatisiert sind und ein Stillstand das Unternehmen mehrere Millionen pro Tag kostet. LG nimmt die Produktion teilweise schon wieder auf Erste positive Nachrichten gibt es aber bereits wieder. Yonhap berichtet, dass die Produktion in sieben der weltweit 15 Standorte wieder aufgenommen werden konnte. Welche Standorte genau in Betrieb sind, hat das Unternehmen bislang nicht bekanntgegeben. Auch ein Zeitpunkt für die vollständige Wiederaufnahme der Produktion gibt es noch nicht. Wenn ihr aktuell auf die Auslieferung eures bestellten E-Autos wartet, müsst ihr also nicht zwangsläufig mit Verspätungen rechnen. Sollte der Ausfall der Produktion allerdings länger andauern und vorhandene Lagerbestände irgendwann aufgebraucht sein, könnten sich bereits vereinbarte Liefertermine dennoch verschieben. Auch neben dem Cyberangriff gibt es für E-Auto-Besitzer derzeit einige Neuerungen. So gelten mit der neuen Abgasnorm Euro 7 erstmals verbindliche Anforderungen an die Haltbarkeit von E-Auto-Batterien.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 307,
       "contentLength": 2063,
       "extractionValidated": true,
@@ -2726,11 +2728,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-07T13:33:44.825Z"
+      "createdAt": "2026-12-07T13:33:44.825Z",
+      "approvedAt": "2026-12-09T06:30:55.960378+00:00",
+      "publishAt": "2026-12-09T06:30:55.960378+00:00"
     },
     {
       "title": "Microsoft Exchange Zero‑Day Exploit Threatens German On‑Premises Servers",
