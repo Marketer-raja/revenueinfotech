@@ -1,4 +1,21 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "26a85b116311b546906e7ba7",
+      "title": "Critical Microsoft ASP.NET Flaw Enables Unauthenticated Code Execution",
+      "summary": "A critical vulnerability (CVE-2026-142748) in classic ASP.NET has been patched by Microsoft. The flaw allows unauthenticated attackers to execute code on servers running IIS with ASP.NET enabled.",
+      "articleBody": "Microsoft recently addressed a significant security issue affecting classic ASP.NET, the web framework that runs on .NET Framework versions from 3.5 through 4.8.1 across various Windows Server and client operating systems. This vulnerability, dubbed NemesIIS and assigned CVE-2026-142748, enables unauthenticated attackers to run arbitrary code via specially crafted HTTP requests without needing credentials or administrative access. Researchers at Searchlight Cyber, who worked closely with models from OpenAI, discovered this critical flaw last Wednesday before Microsoft released its patch yesterday as part of their monthly security updates.\n\nThe severity score for this bug is high (9.8 out of 10), indicating the potential risk it poses if exploited. The affected versions include .NET Framework 3.5 through 4.8.1 on Windows Server 2016 up to 2025 and a range of both Windows 10 and 11 releases. However, ASP.NET Core and newer frameworks like .NET 5 or later are not impacted by this vulnerability. Third-party applications built using classic ASP.NET may also be vulnerable depending on how they implement IIS configurations.",
+      "author": "RevenueInfoTech Editorial Desk",
+      "source": "thehackernews.com",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "category": "Security",
+      "sources": [],
+      "section": "latest",
+      "status": "scheduled",
+      "editorApproved": true,
+      "publishAt": "2026-12-09T07:45:23.843852+00:00"
+    }
+  ],
   "lastReleasedAt": "2026-12-09T07:35:27.334812+00:00"
 }
