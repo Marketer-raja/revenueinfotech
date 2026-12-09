@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-09T07:43:39.335Z",
+  "updated": "2026-12-09T08:43:29.728Z",
   "items": [
+    {
+      "id": "n8n-1796805809728-0",
+      "title": "SAP Releases Critical Security Patches for High-Profile Software",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-09T08:43:27.670Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "SAP Releases Critical Security Patches for High-Profile Software",
+        "summary": "SAP has released December security updates addressing 24 vulnerabilities in various products, including two maximum-severity issues affecting Commerce Cloud and Kyma API Gateway.",
+        "articleBody": "German software giant SAP recently issued critical patches to address a total of 24 vulnerabilities across its suite of applications. Among these are two high-severity flaws—CVE-2026-120171 impacting the Commerce Cloud platform and CVE-2026-120164 targeting the Kyma API Gateway—that could allow unauthenticated attackers unauthorized access or modification capabilities with significant implications for data confidentiality, integrity, and availability.\n\nThe Commerce Cloud flaw is linked to an internal configuration issue that grants threat actors access to sensitive application components, enabling them to perform modifications without proper authorization. The advisory from NIST's National Vulnerability Database (NVD) highlights potential risks such as content alterations leading to severe impacts on business operations. Similarly, a weakness in overlapping API rules within the Kyma API Gateway allows unauthorized requests to reach protected functionalities, potentially exposing backend data and records to manipulation by malicious parties.\n\nBoth issues are rated 10/10 on SAP’s Common Vulnerabilities Scoring System (CVSS), indicating they can be exploited through low-complexity attacks requiring minimal interaction with users. These updates come amidst ongoing efforts by SAP to strengthen its security posture following several high-profile vulnerabilities disclosed earlier this year.",
+        "verificationNotes": "The information provided is based directly from BleepingComputer's article which cites official sources such as NIST's National Vulnerability Database.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796802219335-0",
       "title": "Critical Microsoft ASP.NET Flaw Enables Unauthenticated Code Execution",
