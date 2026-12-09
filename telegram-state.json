@@ -51,5 +51,11 @@
     "b30226771a48e28f45a1c27e334d54ed8a95ed159abb7bbff083fd0a279ace8a",
     "d68d6fea017d43a909abf226c63fd117acaebd3e7f31ca00c37fcf0b9acce12e"
   ],
-  "active": null
+  "active": {
+    "id": "ec771d58dd17982d80db3901",
+    "keys": [
+      "76946df2a5d9fca9f77af93ea04bf2fe170deae5eb346eebf40c18ab0c6b5b43",
+      "316578abbcdfd3b37ea99599ee90b5972a1aa06733c3fe950e957c46ea805a5c"
+    ]
+  }
 }
