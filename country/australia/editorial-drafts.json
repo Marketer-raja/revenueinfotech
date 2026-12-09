@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL3BvZGNhc3QvZ2V0LWluLWVhcmx5LXdpdGgtZXBpc29kZS03NjItb2YtdGhlLXR3by1ibG9rZXMtdGFsa2luZy10ZWNoLXBvZGNhc3Qv",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:58:33.883Z",
       "approvedAt": "2026-12-09T08:03:49.737291+00:00",
-      "publishAt": "2026-12-09T08:03:49.737291+00:00"
+      "publishAt": "2026-12-09T08:03:49.737291+00:00",
+      "published": "2026-12-09T08:05:51.610153+00:00",
+      "slug": "two-blokes-talking-tech-episode-762-covers-recent-australian-cyber-inc-25ab5560e37d",
+      "image": "https://revenueinfotech.com/country/australia/images/25ab5560e37dc7a6f288c063.svg"
     },
     {
       "title": "Wave of High-Profile Cyber Incidents Highlights Growing Security Pressures Across Australia",
