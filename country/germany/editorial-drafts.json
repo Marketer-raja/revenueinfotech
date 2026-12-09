@@ -3595,7 +3595,7 @@
       ],
       "research": "Google: Das waren die Suchtrends 2026 in Deutschland Google hat seine Suchtrends 2026 für Deutschland veröffentlicht. Ganz oben stehen die großen Emotionen: Die Fußball-WM dominierte die Suche, gefolgt von der Rückkehr eines Buckelwals in die Ostsee und der Handball-Europameisterschaft. Bei den Schlagzeilen tauchen der Iran-Konflikt, die Sommerhitze und das Hantavirus auf. Bei den Personen haben es Christian Ulmen und Jürgen Klopp in die Auswertung geschafft. Dazu kommt viel Interesse an Sportlern wie Lindsey Vonn und Erling Haaland. Auch die Todesfälle bekannter Persönlichkeiten ließen natürlich die Suchanfragen steigen. Bei den TV-Serien war das Finale von „Stranger Things\" das große Thema. Die häufig gestellten Fragen spiegeln laut Google wirtschaftliche und geopolitische Sorgen wider. Sie reichen vom Dieselpreis bis zu den Auswirkungen einer Sonnenfinsternis. Weitere Zahlen nennt der Beitrag im Google-Blog in der Zusammenfassung. Ich gebe jedes Jahr zu bedenken: Das sind sicherlich die bereinigten Charts. Könnte mir gut vorstellen, dass auch Dinge in den oberen Rängen auftauchen, die es aus Gründen nicht in die Charts geschafft haben. Wer ganz tief eintauchen möchte, der kann dies hier. - GRÖSSTES DISPLAY. IN EINEM DÜNNEN, FALTBAREN DESIGN – Das größte iPhone Display aller Zeiten mit... - FALTBAR. WANDELBAR. AUFSTELLBAR – Vielseitige Positionen ermöglichen neu gedachte iOS Erlebnisse für... - WUNDERSCHÖN UND ROBUST – Das iPhone Duo hat einen Rahmen und eine Scharnierabdeckung aus Titan der... - Das iPhone Duo Folio mit Standfuß wurde von Apple speziell für das iPhone Duo entwickelt. Es besteht... - Mit integrierten Magneten, die sich perfekt am iPhone Duo ausrichten, hält das Case ganz einfach und... - Wie jedes von Apple entwickelte Case durchläuft es im Laufe des Design‑ und Fertigungsprozesses... Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 243,
       "contentLength": 1655,
       "extractionValidated": true,
@@ -3604,11 +3604,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-09T08:33:51.912Z"
+      "createdAt": "2026-12-09T08:33:51.912Z",
+      "approvedAt": "2026-12-09T08:34:55.196284+00:00",
+      "publishAt": "2026-12-09T08:34:55.196284+00:00"
     }
   ],
   "updated": "2026-12-09T08:33:51.912Z",
