@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VudGVycHJpc2Utc3RhZmYvMjAyNy10cmVuZHMtZnJvbS10ZW5hYmxl",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T08:49:39.274Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T08:49:39.274Z",
+      "approvedAt": "2026-12-09T08:50:04.049316+00:00",
+      "publishAt": "2026-12-09T08:50:04.049316+00:00"
     },
     {
       "title": "Two Blokes Talking Tech Episode 762 Covers Recent Australian Cyber Incidents and Tech Trends",
