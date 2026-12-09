@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuc3RhcnR1cGRhaWx5Lm5ldC90b3BpYy9hcnRpZmljaWFsLWludGVsbGlnZW5jZS1tYWNoaW5lLWxlYXJuaW5nL2NhbnZhLXJlbGVhc2VzLWNvcmEtb25lLWFpLWFnZW50LXRvLXJ1bGUtdGhlbS1hbGwtb24tdGhlLWRlc2lnbi1wbGF0Zm9ybS8",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.297Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "australian-tech-powerhouse-canva-launches-cora-ai-assistant-after-eigh-6f0361c5ae30",
+      "image": "https://revenueinfotech.com/country/australia/images/6f0361c5ae30d4b29810781e.svg"
     },
     {
       "title": "Australian-Founded GapMaps Acquires Demographics.com to Launch Global Data Marketplace",
@@ -74,11 +77,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LWluZHVzdHJ5LW5ld3MvZGVhbHMvZ2FwbWFwcy1hY3F1aXJlcy1kZW1vZ3JhcGhpY3MtY29tLXRvLWJ1aWxkLWEtZ2xvYmFsLWRhdGEtbWFya2V0cGxhY2U",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.296Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "australian-founded-gapmaps-acquires-demographics-com-to-launch-global-9f992b543950",
+      "image": "https://revenueinfotech.com/country/australia/images/9f992b543950c5752138e8af.svg"
     },
     {
       "title": "Dematic Automation Boosts Productivity for Maersk and Puma Australia",
@@ -114,11 +120,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LWluZHVzdHJ5LW5ld3Mvc3VwcGx5LWNoYWluL21hZXJzay1hbmQtcHVtYS1hdXN0cmFsaWEtdHJpcGxlLXByb2R1Y3Rpdml0eS1hbmQtZW5hYmxlLXNhbWUtZGF5LWZ1bGZpbG1lbnQtd2l0aC1kZW1hdGljLWF1dG9tYXRpb24",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.295Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "dematic-automation-boosts-productivity-for-maersk-and-puma-australia-9774719a7524",
+      "image": "https://revenueinfotech.com/country/australia/images/9774719a75243b7455133b37.svg"
     },
     {
       "title": "Horizon3 Appoints Dylan Morison to Lead APJ Channel Growth",
@@ -154,11 +163,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL3Blb3BsZS1tb3Zlcy9ob3Jpem9uMy1hcHBvaW50cy1keWxhbi1tb3Jpc29uLWFzLXNlbmlvci1kaXJlY3Rvci1jaGFubmVsLWZvci1hc2lhLXBhY2lmaWMtYW5kLWphcGFu",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.294Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "horizon3-appoints-dylan-morison-to-lead-apj-channel-growth-ac8512c8162b",
+      "image": "https://revenueinfotech.com/country/australia/images/ac8512c8162bf0064798e552.svg"
     },
     {
       "title": "Australian Study Reveals Infrastructure and Security Gaps Stalling Enterprise AI Scale",
@@ -194,11 +206,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS9haS1hbWJpdGlvbi1pcy1jb21tb24tc2VjdXJlLXNjYWxlLWlzLXJhcmU",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.293Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "australian-study-reveals-infrastructure-and-security-gaps-stalling-ent-222c5b4d6c0c",
+      "image": "https://revenueinfotech.com/country/australia/images/222c5b4d6c0cbc2135b5cb9e.svg"
     },
     {
       "title": "Australian Businesses Warned of Sales Reckoning Amid Cautious Customer Spending",
@@ -234,11 +249,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGJ1c2luZXNzbmV3cy5jb20uYXUvbmV3cy9idXNpbmVzc2VzLWZhY2UtYS0xMi1tb250aC1zYWxlcy1yZWNrb25pbmctYXMtZWNvbm9taWMtcHJlc3N1cmVzLW1vdW50Lw",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.291Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "australian-businesses-warned-of-sales-reckoning-amid-cautious-customer-42d00ad50812",
+      "image": "https://revenueinfotech.com/country/australia/images/42d00ad5081206d7cc1adc5a.svg"
     },
     {
       "title": "Microsoft Executives Warn Frontier AI is Slipping Out of Control Amid Global Safety Concerns",
@@ -274,11 +292,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYWJjLm5ldC5hdS9uZXdzLzIwMjYtMTItMDkvbWljcm9zb2Z0LWFpLXdhcm5pbmctYnJhZC1zbWl0aC8xMDc0NzkwMDI",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.290Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "microsoft-executives-warn-frontier-ai-is-slipping-out-of-control-amid-79a06a979cae",
+      "image": "https://revenueinfotech.com/country/australia/images/79a06a979cae925d1891496f.svg"
     },
     {
       "title": "Microsoft President Warns AI Safety Lags Behind Rapid Advancements",
@@ -314,11 +335,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9taWNyb3NvZnQtcHJlc2lkZW50LXdhcm5zLWFpLXNhZmV0eS1pcy1mYWxsaW5nLWRhbmdlcm91c2x5LWJlaGluZC8",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.290Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "microsoft-president-warns-ai-safety-lags-behind-rapid-advancements-4f884adab418",
+      "image": "https://revenueinfotech.com/country/australia/images/4f884adab418ddc507a0e138.svg"
     },
     {
       "title": "RMIT Researchers Unlock Scalable Manufacturing Method for Next-Generation Semiconductors",
@@ -354,11 +378,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VkdWNhdGlvbi9zY2llbnRpc3RzLWFsaWduLWNyeXN0YWxzLXRvLXVubG9jay1hLW5ldy1nZW5lcmF0aW9uLW9mLXNlbWljb25kdWN0b3Jz",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.290Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "rmit-researchers-unlock-scalable-manufacturing-method-for-next-generat-632d4cd1e93b",
+      "image": "https://revenueinfotech.com/country/australia/images/632d4cd1e93b3336a112d459.svg"
     },
     {
       "title": "A Guide to Selecting Job Management Software for Australian Trade Businesses",
@@ -394,11 +421,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzL2hvdy1hdXN0cmFsaWFuLXRyYWRlLWJ1c2luZXNzZXMtY2hvb3NlLWpvYi1tYW5hZ2VtZW50LXNvZnR3YXJlLw",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T07:12:51.289Z",
       "approvedAt": "2026-12-09T07:29:51.313470+00:00",
-      "publishAt": "2026-12-09T07:29:51.313470+00:00"
+      "publishAt": "2026-12-09T07:29:51.313470+00:00",
+      "published": "2026-12-09T07:29:54.183694+00:00",
+      "slug": "a-guide-to-selecting-job-management-software-for-australian-trade-busi-5c3bb1499aac",
+      "image": "https://revenueinfotech.com/country/australia/images/5c3bb1499aace9385311b367.svg"
     },
     {
       "title": "Western Australia Deploys AI Cameras in Southern Forests for Bushfire Trial",
