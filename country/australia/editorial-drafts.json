@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VudGVycHJpc2Utc3RhZmYvMjAyNy10cmVuZHMtZnJvbS10ZW5hYmxl",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T08:49:39.274Z",
       "approvedAt": "2026-12-09T08:50:04.049316+00:00",
-      "publishAt": "2026-12-09T08:50:04.049316+00:00"
+      "publishAt": "2026-12-09T08:50:04.049316+00:00",
+      "published": "2026-12-09T08:50:06.495587+00:00",
+      "slug": "tenable-outlines-key-cybersecurity-and-regulatory-trends-for-australia-ed9369458f42",
+      "image": "https://revenueinfotech.com/country/australia/images/ed9369458f42dbfe55807b28.svg"
     },
     {
       "title": "Two Blokes Talking Tech Episode 762 Covers Recent Australian Cyber Incidents and Tech Trends",
