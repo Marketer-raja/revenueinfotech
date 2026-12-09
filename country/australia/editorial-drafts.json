@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LXJlc2VhcmNoL2F0dGFja3MtZGlwLWFnYWluLWJ1dC1zdGF5LTE2LWFib3ZlLTIwMjUtYXMtYWktZHJpdmVuLWV4dG9ydGlvbi1ncm91cC1uMG4tY2xpbWJzLXRvLW5vLTE",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T09:30:02.221Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T09:30:02.221Z",
+      "approvedAt": "2026-12-09T09:31:51.675441+00:00",
+      "publishAt": "2026-12-09T09:31:51.675441+00:00"
     },
     {
       "title": "Customer Science Expands AI and CX Expertise with Dual Sydney Appointments",
