@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-09T08:43:29.728Z",
+  "updated": "2026-12-09T09:13:27.000Z",
   "items": [
+    {
+      "id": "n8n-1796807607000-0",
+      "title": "Critical NemesIIS Flaw Exposes Microsoft IIS Servers to Zero-Click Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-09T09:13:24.868Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical NemesIIS Flaw Exposes Microsoft IIS Servers to Zero-Click Attacks",
+        "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) has been discovered in Microsoft's Internet Information Services (IIS) web server and ASP.NET, allowing unauthenticated attackers a single HTTP request to breach corporate applications.",
+        "articleBody": "A significant security flaw known as NemesIIS (CVE-2026-142748), impacting the default configuration of Microsoft’s Internet Information Services (IIS) web servers and ASP.NET Framework, was recently disclosed. This zero-day vulnerability enables an attacker with just one unauthenticated HTTP request to exploit various corporate applications built on these platforms—including Exchange email services, Remote Desktop Web Access, Citrix remote access portals, and more.\n\nThe issue lies within the platform itself rather than any specific application hosted upon it. Adam Kues from Searchlight Cyber's offensive security team identified this logic-based flaw in collaboration with OpenAI’s Daybreak models. The researcher highlighted that user interaction is not required for exploitation; a basic proof-of-concept has been released along with technical details about its root cause through reverse engineering of Microsoft's fix.\n\nMicrosoft addressed NemesIIS as part of their December Patch Tuesday updates, categorizing it under 'critical' severity (score 9.8). According to Kues, all current Windows Server versions are affected, dating back even before Windows Server 2012. Demonstrations showed the vulnerability impacting multiple IIS-hosted application environments such as Exchange Outlook Web App and Citrix StoreFront portals among others.\n\nSecurity researchers advise immediate patching due to potential widespread impact on business services, manufacturing, retail, hospitality, and construction sectors where up to 800,000 companies reportedly rely on IIS.",
+        "verificationNotes": "The information provided is based directly from a reliable source (BleepingComputer) covering all aspects of the NemesIIS flaw including its discovery, nature, affected platforms, severity level, patches available, and recommended actions. The details align with industry standards for reporting such vulnerabilities.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796805809728-0",
       "title": "SAP Releases Critical Security Patches for High-Profile Software",
