@@ -87,5 +87,15 @@
     "444c04e6e5532dd31e8cdec0"
   ],
   "rejectedIds": [],
-  "activeBatch": null
+  "activeBatch": {
+    "id": "2a3b40a09edefab72c803443",
+    "ids": [
+      "60c7bf9dcf9484a3f83ca5e4"
+    ],
+    "fingerprints": {
+      "60c7bf9dcf9484a3f83ca5e4": "16e5a1d0959cee9c1dd24cb5005937c07ceedb54258d126d5645fe43feb0e46a"
+    },
+    "sent": 0,
+    "ready": false
+  }
 }
