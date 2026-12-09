@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL3Blb3BsZS1tb3Zlcy9jdXN0b21lci1zY2llbmNlLXN0cmVuZ3RoZW5zLWFpLWNhcGFiaWxpdHktd2l0aC10d28tbmV3LXN0cmF0ZWdpYy1hcHBvaW50bWVudHM",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T09:19:49.236Z",
       "approvedAt": "2026-12-09T09:21:52.248949+00:00",
-      "publishAt": "2026-12-09T09:21:52.248949+00:00"
+      "publishAt": "2026-12-09T09:21:52.248949+00:00",
+      "published": "2026-12-09T09:21:55.079302+00:00",
+      "slug": "customer-science-expands-ai-and-cx-expertise-with-dual-sydney-appointm-04ab81452c49",
+      "image": "https://revenueinfotech.com/country/australia/images/04ab81452c49bc530698333f.svg"
     },
     {
       "title": "Tenable Outlines Key Cybersecurity and Regulatory Trends for Australian Organisations in 2027",
