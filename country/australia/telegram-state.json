@@ -1,5 +1,5 @@
 {
-  "offset": 74634352,
+  "offset": 74634353,
   "notifiedIds": [
     "dd6c7c0b81fa6a2682af7f89",
     "4cb410eec76a91d97d0f4e52",
@@ -79,26 +79,13 @@
     "79a06a979cae925d1891496f",
     "4f884adab418ddc507a0e138",
     "632d4cd1e93b3336a112d459",
-    "5c3bb1499aace9385311b367"
+    "5c3bb1499aace9385311b367",
+    "a191fbe5c0d3b98e18fecd2a",
+    "99def18cb1ac5f367f8e96ec",
+    "109a6304eade30fc2318e3f5",
+    "e8a1c01071483426b0c9c8c6",
+    "444c04e6e5532dd31e8cdec0"
   ],
   "rejectedIds": [],
-  "activeBatch": {
-    "id": "8511a511b3b6002af209c5d5",
-    "ids": [
-      "a191fbe5c0d3b98e18fecd2a",
-      "99def18cb1ac5f367f8e96ec",
-      "109a6304eade30fc2318e3f5",
-      "e8a1c01071483426b0c9c8c6",
-      "444c04e6e5532dd31e8cdec0"
-    ],
-    "fingerprints": {
-      "a191fbe5c0d3b98e18fecd2a": "1a15618938cc4e7133f5791dfaf36fefa8519f9e65f7701cd45e8b9c82516fc2",
-      "99def18cb1ac5f367f8e96ec": "e1185d4315c51c021a3ca6fb02be95b8bece307de2131e0f60524739ff002926",
-      "109a6304eade30fc2318e3f5": "53cc7c9e9f3a2d53843e1d0e162f80afabb0f2eaa6b6df0609d68d4cc728ad65",
-      "e8a1c01071483426b0c9c8c6": "14465efdd1d2d70b16297d16a803554ae698c7b465645470ea8ed6d97f7f0927",
-      "444c04e6e5532dd31e8cdec0": "73cc0b95274001d27ed5b3d94d9b421e3703e708188517d4363b55cdde42ae75"
-    },
-    "sent": 5,
-    "ready": true
-  }
+  "activeBatch": null
 }

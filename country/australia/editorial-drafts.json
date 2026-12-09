@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTgyNTYvcmVzZXRkYXRhLXNlY3VyZXMtMjAwbS1jb250cmFjdC13aXRoLXNvdXRoLWtvcmVhbi1tdWx0aW5hdGlvbmFsLmh0bWw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:42:03.354Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:42:03.354Z",
+      "approvedAt": "2026-12-09T07:43:48.230059+00:00",
+      "publishAt": "2026-12-09T07:43:48.230059+00:00"
     },
     {
       "title": "Australian Retail Sector Emerges as Frontrunner in Generative AI Adoption",
@@ -72,9 +74,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LW9waW5pb24vcHV0dGluZy10aGUtYWktaW4tcmV0YWlsLXdoeS10aGUtc2VjdG9yLWxlYWRzLXRoZS13YXktb24tdXB0YWtl",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:42:03.354Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:42:03.354Z",
+      "approvedAt": "2026-12-09T07:43:48.230059+00:00",
+      "publishAt": "2026-12-09T07:43:48.230059+00:00"
     },
     {
       "title": "Major Australian Enterprises Hit as November Sets Record for Cyber Attacks",
@@ -110,9 +114,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9tYWpvci1hdXN0cmFsaWFuLWZpcm1zLWhpdC1ieS1jeWJlci1hdHRhY2tzLWFtaWQtcmVjb3JkLW5hdGlvbmFsLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:42:03.353Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:42:03.353Z",
+      "approvedAt": "2026-12-09T07:43:48.230059+00:00",
+      "publishAt": "2026-12-09T07:43:48.230059+00:00"
     },
     {
       "title": "Australian Executives Increase AI Investment Despite Hype Skepticism, Fujitsu Research Finds",
@@ -148,9 +154,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS90aGUtYWktaHlwZS1tYXktYmUtY29vbGluZy10aGUtcmV0dXJucy1hcmUtbm90",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:42:03.351Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:42:03.351Z",
+      "approvedAt": "2026-12-09T07:43:48.230059+00:00",
+      "publishAt": "2026-12-09T07:43:48.230059+00:00"
     },
     {
       "title": "Five Critical Shifts Shaping Australian Cybersecurity and Board Governance for 2027",
@@ -186,9 +194,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LW9waW5pb24vZml2ZS1wcmVkaWN0aW9ucy1mb3ItMjAyNy10aGUtcXVlc3Rpb25zLXlvdXItcGxhbi1oYXMtdG8tYW5zd2Vy",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-09T07:42:03.350Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-09T07:42:03.350Z",
+      "approvedAt": "2026-12-09T07:43:48.230059+00:00",
+      "publishAt": "2026-12-09T07:43:48.230059+00:00"
     },
     {
       "title": "Australian Tech Powerhouse Canva Launches Cora AI Assistant After Eight-Month Rebuild",
