@@ -3549,7 +3549,7 @@
       ],
       "research": "Anthropic sperrt Claude für Forschung an Verschlüsselungsstandards Anthropic hat die Nutzung von Claude vorerst dahingehend eingeschränkt, als dass die aktuellen Modelle nicht mehr dafür eingesetzt werden dürfen, Schwachstellen in weit verbreiteten Verschlüsselungsstandards zu suchen. Laut den Entwicklern gelten die neuen Sperren seit Dienstag sowohl in Mythos 5.2, Opus 5.5 und auch Fable 5.2. Auch das Cyber Verification Program gehört dazu, was schon echten Ausnahmecharakter hat. Betroffen ist Forschung, die neue Wege suchen soll, gängige Kryptografie zu knacken. Anthropic nennt „Angriffe auf heutige Standardalgorithmen, auf deren Post-Quanten-Nachfolger und auf das Design sicherer Kommunikationsprotokolle“. Andere Arbeiten rund um Verschlüsselung, die nicht auf das Knacken verbreiteter Algorithmen zielen, bleiben erlaubt. Man räumt allerdings ein, dass die Filter auch \"einige nicht regelwidrige Arbeit\" blockieren könnten, weil jene sich mit der Kryptografie beschäftigen könnte. Man wolle aber natürlich daran arbeiten, dass das seltener passiert. - Riesiger Party- und Sportspaß für die ganze Familie auf Nintendo Switch 2 - Kategorie: Party, Sport - 12 verschiedene Sportarten: Boxen, Tischtennis, Bogenschießen, Tennis, Volleyball, Bowling, Basketball... - Standard Verpackung ohne glänzende Folie. - Zeitloser Zelda-Klassiker – neu für Nintendo Switch 2 überarbeitet - Neu gestaltete Grafik, aufgefrischter Soundtrack und modernisiertes Gameplay - Die überarbeiteten Joy-Con2-Controller bieten dir neben einfach zu verwendender Bewegungssteuerung und... - Dieses Set enthält einen linken und rechten Joy-Con2-Controller sowie ein Paar... - Joy-Con-2-Handgelenksschlaufen sind enthalten Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 258,
       "contentLength": 1829,
       "extractionValidated": true,
@@ -3558,11 +3558,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-09T08:24:10.613Z"
+      "createdAt": "2026-12-09T08:24:10.613Z",
+      "approvedAt": "2026-12-09T08:24:55.110155+00:00",
+      "publishAt": "2026-12-09T08:24:55.110155+00:00"
     }
   ],
   "updated": "2026-12-09T08:24:10.613Z",

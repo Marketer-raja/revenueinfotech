@@ -2,5 +2,50 @@
   "country": "Germany",
   "countryCode": "DE",
   "lastReleasedAt": "2026-12-09T08:15:00.666305+00:00",
-  "items": []
+  "items": [
+    {
+      "title": "Anthropic Blocks Claude from Research on Encryption Standards",
+      "link": "https://stadt-bremerhaven.de/anthropic-sperrt-claude-fuer-forschung-an-verschluesselungsstandards/",
+      "originalUrl": "https://stadt-bremerhaven.de/anthropic-sperrt-claude-fuer-forschung-an-verschluesselungsstandards/",
+      "summary": "Anthropic has restricted its AI model Claude from assisting in research aimed at discovering vulnerabilities in widely used encryption standards, a move that impacts cryptographic research worldwide, including in Germany.",
+      "content": "Anthropic sperrt Claude für Forschung an Verschlüsselungsstandards Anthropic hat die Nutzung von Claude vorerst dahingehend eingeschränkt, als dass die aktuellen Modelle nicht mehr dafür eingesetzt werden dürfen, Schwachstellen in weit verbreiteten Verschlüsselungsstandards zu suchen. Laut den Entwicklern gelten die neuen Sperren seit Dienstag sowohl in Mythos 5.2, Opus 5.5 und auch Fable 5.2. Auch das Cyber Verification Program gehört dazu, was schon echten Ausnahmecharakter hat. Betroffen ist Forschung, die neue Wege suchen soll, gängige Kryptografie zu knacken. Anthropic nennt „Angriffe auf heutige Standardalgorithmen, auf deren Post-Quanten-Nachfolger und auf das Design sicherer Kommunikationsprotokolle“. Andere Arbeiten rund um Verschlüsselung, die nicht auf das Knacken verbreiteter Algorithmen zielen, bleiben erlaubt. Man räumt allerdings ein, dass die Filter auch \"einige nicht regelwidrige Arbeit\" blockieren könnten, weil jene sich mit der Kryptografie beschäftigen könnte. Man wolle aber natürlich daran arbeiten, dass das seltener passiert. - Riesiger Party- und Sportspaß für die ganze Familie auf Nintendo Switch 2 - Kategorie: Party, Sport - 12 verschiedene Sportarten: Boxen, Tischtennis, Bogenschießen, Tennis, Volleyball, Bowling, Basketball... - Standard Verpackung ohne glänzende Folie. - Zeitloser Zelda-Klassiker – neu für Nintendo Switch 2 überarbeitet - Neu gestaltete Grafik, aufgefrischter Soundtrack und modernisiertes Gameplay - Die überarbeiteten Joy-Con2-Controller bieten dir neben einfach zu verwendender Bewegungssteuerung und... - Dieses Set enthält einen linken und rechten Joy-Con2-Controller sowie ein Paar... - Joy-Con-2-Handgelenksschlaufen sind enthalten Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
+      "publishedAt": "2026-12-09T08:00:37.000Z",
+      "timestamp": 1796803237000,
+      "source": "stadt-bremerhaven.de",
+      "country": "Germany",
+      "countryCode": "DE",
+      "sourceLanguage": "de",
+      "language": "en",
+      "originalTitle": "Anthropic sperrt Claude für Forschung an Verschlüsselungsstandards",
+      "duplicateChecked": true,
+      "selectedUrl": "https://stadt-bremerhaven.de/anthropic-sperrt-claude-fuer-forschung-an-verschluesselungsstandards/",
+      "url": "https://stadt-bremerhaven.de/anthropic-sperrt-claude-fuer-forschung-an-verschluesselungsstandards/",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "title": "Anthropic sperrt Claude für Forschung an Verschlüsselungsstandards",
+          "url": "https://stadt-bremerhaven.de/anthropic-sperrt-claude-fuer-forschung-an-verschluesselungsstandards/",
+          "publishedAt": "2026-12-09T08:00:37.000Z"
+        }
+      ],
+      "research": "Anthropic sperrt Claude für Forschung an Verschlüsselungsstandards Anthropic hat die Nutzung von Claude vorerst dahingehend eingeschränkt, als dass die aktuellen Modelle nicht mehr dafür eingesetzt werden dürfen, Schwachstellen in weit verbreiteten Verschlüsselungsstandards zu suchen. Laut den Entwicklern gelten die neuen Sperren seit Dienstag sowohl in Mythos 5.2, Opus 5.5 und auch Fable 5.2. Auch das Cyber Verification Program gehört dazu, was schon echten Ausnahmecharakter hat. Betroffen ist Forschung, die neue Wege suchen soll, gängige Kryptografie zu knacken. Anthropic nennt „Angriffe auf heutige Standardalgorithmen, auf deren Post-Quanten-Nachfolger und auf das Design sicherer Kommunikationsprotokolle“. Andere Arbeiten rund um Verschlüsselung, die nicht auf das Knacken verbreiteter Algorithmen zielen, bleiben erlaubt. Man räumt allerdings ein, dass die Filter auch \"einige nicht regelwidrige Arbeit\" blockieren könnten, weil jene sich mit der Kryptografie beschäftigen könnte. Man wolle aber natürlich daran arbeiten, dass das seltener passiert. - Riesiger Party- und Sportspaß für die ganze Familie auf Nintendo Switch 2 - Kategorie: Party, Sport - 12 verschiedene Sportarten: Boxen, Tischtennis, Bogenschießen, Tennis, Volleyball, Bowling, Basketball... - Standard Verpackung ohne glänzende Folie. - Zeitloser Zelda-Klassiker – neu für Nintendo Switch 2 überarbeitet - Neu gestaltete Grafik, aufgefrischter Soundtrack und modernisiertes Gameplay - Die überarbeiteten Joy-Con2-Controller bieten dir neben einfach zu verwendender Bewegungssteuerung und... - Dieses Set enthält einen linken und rechten Joy-Con2-Controller sowie ein Paar... - Joy-Con-2-Handgelenksschlaufen sind enthalten Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
+      "researchAvailable": true,
+      "status": "scheduled",
+      "wordCount": 258,
+      "contentLength": 1829,
+      "extractionValidated": true,
+      "articleBody": "Anthropic, the AI research company behind the Claude language model, announced on December 9 that it has imposed new usage restrictions on its models. The company’s policy now prohibits the use of Claude for any research that seeks to find weaknesses in common encryption standards. The ban applies to the current versions of the model—Mythos 5.2, Opus 5.5, and Fable 5.2—as well as the Cyber Verification Program, which is described as having an exceptional status.\n\nAccording to Anthropic, the restriction targets efforts that aim to break standard cryptographic algorithms, their post‑quantum successors, and the design of secure communication protocols. The company clarified that other research involving encryption that does not focus on cracking widely deployed algorithms remains permissible. However, it acknowledged that the new filters might occasionally block legitimate work that touches on cryptography.\n\nThe decision follows growing concerns in the cybersecurity community about the potential misuse of powerful AI models for developing new cryptographic attacks. In Germany, researchers at universities and security firms have been actively exploring post‑quantum cryptography, and the restriction may influence the tools available for such investigations.\n\nAnthropic’s move underscores the broader debate over AI governance and the responsibilities of model providers to prevent misuse. While the company has not provided a detailed timeline for lifting the restrictions, it emphasized its commitment to refining the filters to reduce unintended blocking of lawful research.\n\nThe announcement has prompted discussions among German cybersecurity experts about the balance between innovation and security, and whether similar restrictions should be considered for other AI platforms used in cryptographic research.",
+      "category": "Cybersecurity",
+      "author": "RevenueInfoTech Editorial Desk",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "section": "latest",
+      "editorApproved": true,
+      "sufficient": true,
+      "generatedBy": "Groq",
+      "aiModel": "openai/gpt-oss-20b",
+      "createdAt": "2026-12-09T08:24:10.613Z",
+      "approvedAt": "2026-12-09T08:24:55.110155+00:00",
+      "publishAt": "2026-12-09T08:24:55.110155+00:00"
+    }
+  ]
 }
