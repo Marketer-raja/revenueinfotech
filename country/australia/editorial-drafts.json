@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LXJlc2VhcmNoL2F0dGFja3MtZGlwLWFnYWluLWJ1dC1zdGF5LTE2LWFib3ZlLTIwMjUtYXMtYWktZHJpdmVuLWV4dG9ydGlvbi1ncm91cC1uMG4tY2xpbWJzLXRvLW5vLTE",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-09T09:30:02.221Z",
       "approvedAt": "2026-12-09T09:31:51.675441+00:00",
-      "publishAt": "2026-12-09T09:31:51.675441+00:00"
+      "publishAt": "2026-12-09T09:31:51.675441+00:00",
+      "published": "2026-12-09T09:33:54.472339+00:00",
+      "slug": "australian-organisations-face-1-801-weekly-cyber-attacks-in-november-a-f6e01b2d27c5",
+      "image": "https://revenueinfotech.com/country/australia/images/f6e01b2d27c56baf31384627.svg"
     },
     {
       "title": "Customer Science Expands AI and CX Expertise with Dual Sydney Appointments",
