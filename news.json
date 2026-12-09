@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-09T06:53:07.905Z",
+  "updated": "2026-12-09T07:03:17.544Z",
   "items": [
+    {
+      "id": "n8n-1796799797544-1",
+      "title": "AGCO Discloses Cybersecurity Incident Affecting PTx Precision Agriculture Business",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-09T07:03:16.529Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "AGCO Discloses Cybersecurity Incident Affecting PTx Precision Agriculture Business",
+        "summary": "AGCO Corporation has disclosed a cybersecurity incident that disrupted manufacturing operations at its precision agriculture technology business, PTx.",
+        "articleBody": "In a recent disclosure to the U.S. Securities and Exchange Commission (SEC), AGCO Corporation announced a significant cybersecurity breach affecting its precision agriculture subsidiary, PTx. The company detected unauthorized third-party access on November 15th, leading to operational disruptions and delayed customer orders.\n\nPTx is known for offering GPS-based navigation systems, automated farming equipment, field monitoring tools, and cloud farm management services. As of now, while no evidence suggests compromised product quality or safety in the market, some facilities are temporarily unavailable due to service interruptions. This incident has been contained within PTx but could have broader financial implications, with AGCO estimating it will affect their Q4 2026 results significantly. However, recovery from lost revenue through restored operations and backlog clearance remains hopeful according to the company.\n\nAGCO notified law enforcement and its insurance carriers and continues investigating alongside external advisors' assistance. The attack did not impact employee, dealer, or customer data as far as reported at this time.",
+        "verificationNotes": "The information provided is directly sourced from a news article published by BleepingComputer on December 13th, detailing an incident disclosed by AGCO Corporation regarding unauthorized access affecting PTx's business systems.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1796799797544-0",
+      "title": "AI-Assisted Hackers Compromise Three Organizations Using Apereo CAS",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-09T07:03:16.529Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "AI-Assisted Hackers Compromise Three Organizations Using Apereo CAS",
+        "summary": "CrowdStrike reports that a threat actor used LLM-assisted techniques to compromise three organizations running Apereo Central Authentication Service (CAS). The attacks targeted a U.S. logistics company, a multinational insurance firm, and another U.S. insurer.",
+        "articleBody": "A sophisticated cyberattack campaign utilizing artificial intelligence has compromised three major companies using the open-source single sign-on solution, Apereo Central Authentication Service (CAS), according to cybersecurity experts at CrowdStrike. Between October 4th and 9th, hackers executed these attacks against a U.S.-based logistics corporation, an international insurance enterprise, and yet another American insurance entity.\n\nThe attackers employed machine-speed tactics adapted for each environment, including rapid command execution, quick failure recovery, systematic testing of various attack paths, and advanced reconnaissance techniques. They likely exploited an unauthenticated Spring Expression Language injection vulnerability in CAS that allows remote code execution without a CVE ID assigned prior to its use by threat actors. Despite this lack of formal identification, the vendor released version 7.3.8.3 on September 8th to address it.\n\nIn one instance, they stole authentication secrets from a global insurer, which could enable bypassing multi-factor authentication (MFA) protections and unauthorized access to federated applications. The hackers also reverse-engineered encryption components within just six minutes during their assault on another firm.",
+        "verificationNotes": "The information provided is detailed and supported with specific actions taken by attackers in each targeted organization as well as technical details about the vulnerability exploited.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796799187905-0",
       "title": "Anthropic Tightens AI Controls Amid Cryptographic Threats",
