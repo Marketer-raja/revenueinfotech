@@ -2855,7 +2855,7 @@
       ],
       "research": "Eine vollwertige YouTube-App war im Fahrzeugbereich bislang Autos mit Android Automotive vorbehalten, doch nun startet Google endlich den Rollout für das nächste eigene System: Android Auto. Vorerst beschränkt sich der Rollout zwar auf ausgewählte Marken und die App lässt sich nur im Stand vollumfänglich nutzen, dennoch sollten Android-Auto-Nutzer jetzt einmal prüfen, ob die App bei ihnen bereits verfügbar ist. Ob euer Fahrzeug Android Auto unterstützt, findet ihr heraus, indem ihr euer Smartphone per Kabel oder kabellos mit dem Auto verbindet. Erscheint erst jetzt die bekannte Google-Oberfläche samt Handy-Apps auf dem Display, habt ihr Android Auto. Im Gegensatz dazu läuft Android Automotive via Google built-in direkt auf der Auto-Hardware - auch ohne verbundenes Smartphone. Auf dieser Plattform ist die vollwertige YouTube-App bereits seit einiger Zeit verfügbar, unterliegt aber ebenfalls der Einschränkung, dass ihr sie nur während Standzeiten benutzen könnt. Nun erweitert Google die Kompatibilität auf Android Auto, allerdings funktioniert YouTube hier nicht direkt über die Auto-Hardware, sondern über das Handy. Das Auto-Display fungiert lediglich als zweites Display, auf das die YouTube-App gespiegelt wird. Erst jetzt öffnet sich Android Auto langsam für den Einsatz von Video-Apps bei stehendem Fahrzeug. Rollout zunächst für Fahrzeuge ausgewählter Marken Entdeckt wurde die YouTube-App für Android Auto vom Technikmagazin 9to5Google. Laut dem Bericht findet derzeit die erste Rollout-Welle statt, die Modelle von BMW, Ford, Genesis, Hyundai, Kia, Mahindra, Mercedes-Benz, Renault, Škoda, Tata und Volvo unterstützt. Unabhängig davon sollen Autos mit Google built-in die native Play-Store-App weiterhin unterstützen - etwa bei Polestar, Volvo und Renault. Den Rollout einer vollwertigen YouTube-App hatte Google bereits im Mai 2026 angekündigt - inklusive 1080p- und 60-FPS-Versprechen. Sie funktioniert im Stand bislang vollständig und ohne nennenswerte Einschränkung. Von einer angekündigten Funktion für weiterlaufenden Hintergrund-Ton während der Fahrt für YouTube-Premium-Nutzer fehlt den Berichten zufolge aber bislang jede Spur. Ursprünglich sollte das Feature etwa für Video-Podcasts zum Einsatz kommen. YouTube-App erfüllt die Vorgaben der StVO Dass die YouTube-App Videos ausschließlich im Stand abspielt, hat natürlich mit der Einhaltung der Straßenverkehrsordnung zu tun. Gemäß Paragraf 23 Abs. 1a StVO ist das Videoschauen während der Fahrt für Fahrer verboten und kann je nach Situation ein Bußgeld oder sogar Punkte in Flensburg nach sich ziehen. Die automatische Bildsperre der App entspricht dieser Vorgabe und ist vor allem für das Videoschauen während Ladestopps oder für Wartezeiten auf dem Rastplatz gedacht. Sollte der Rollout bei euch noch nicht angekommen sein, könnt ihr alternativ Musikstreamingdienste wie YouTube Music nutzen, um Podcasts oder Hörbücher während der Fahrt zu hören. Das Update von Google zeigt aber, dass Entertainment mehr und mehr auch in Fahrzeuge einzieht - allerdings weiterhin unter der Voraussetzung, dass das Auto steht.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 244,
       "contentLength": 1559,
       "extractionValidated": true,
@@ -2864,11 +2864,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-09T06:33:22.008Z"
+      "createdAt": "2026-12-09T06:33:22.008Z",
+      "approvedAt": "2026-12-09T06:36:54.781797+00:00",
+      "publishAt": "2026-12-09T06:36:54.781797+00:00"
     },
     {
       "title": "Vodafone Launches New Family Add‑On Cards with Full Data Allocation",
@@ -2897,7 +2899,7 @@
       ],
       "research": "Vodafone startet neue Zusatzkarten: Volles Datenvolumen für jede Karte im Haushalt Vodafone stellt sein Familienangebot um. Ab heute lösen neue Zusatzkarten die bisherigen FamilyCards ab. Der entscheidende Unterschied: Jede Zusatzkarte erhält das volle Inklusiv-Datenvolumen der Hauptkarte, das Volumen wird also nicht mehr unter den Karten aufgeteilt. Wie viel Datenvolumen jede Zusatzkarte bekommt, gibt somit die Hauptkarte vor. Die Vodafone Zusatzkarte für den ersten Erwachsenen kostet 19,95 Euro pro Monat, die Zusatzkarte Plus für jeden weiteren Erwachsenen 14,95 Euro und die Zusatzkarte Kids für Kinder von 6 bis 17 Jahren jeweils 9,95 Euro monatlich. Pro Hauptkarte sind bis zu zehn Zusatzkarten möglich. Mit jeder weiteren Karte sinkt entsprechend der durchschnittliche Monatspreis pro Person. Bestehende FamilyCards und Red+-Karten lassen sich mit dem neuen Angebot kombinieren. Als Hauptkarte stehen die Vodafone-Tarife Mobil XS bis XL zur Wahl. Regulär kosten jene zwischen 29,95 und 79,95 Euro pro Monat – aktuell gibt es je nach Tarif Aktionspreise zwischen 19,95 und 55,95 Euro. Für die Zusatzkarte und die Zusatzkarte Plus lässt sich optional eine Unlimited-Option für 10 Euro pro Monat bei 24 Monaten Laufzeit buchen. Bei Mobil XS und S gilt Unlimited nur für die Zusatzkarte, bei Mobil M und L auch für die Hauptkarte. Wer zusätzlich Festnetz-Internet von Vodafone nutzt, erhält den Kombi-Vorteil: Die Hauptkarte wird um 5 Euro im Monat günstiger. Mit dem Kombi Unlimited-Vorteil gibt es zudem unbegrenztes Datenvolumen für den gesamten Haushalt - Kids-Karten eingeschlossen. Voraussetzung sind eine Hauptkarte ab Mobil S und mindestens eine Zusatzkarte. Smartphones gibt es wie bisher im Ratenkauf zur Haupt- und zu den Zusatzkarten. Neukunden erhalten außerdem das 5-Jahres-Versprechen: Fünf Jahre lang gibt es eine verlängerte Herstellergarantie und bei Bedarf einen Akku-Tausch durch Vodafone. Kostenlos ist das ab der Tarifklasse Mobil M und für alle Zusatzkarten. Buchbar sind die neuen Zusatzkarten ab heute im Shop, per Hotline und auf der Webseite. Im Fachhandel geht es kommende Woche los. - RAPIDAIR-TECHNOLOGIE: Außen knusprig, innen zart, mit wenig Öl. Einzigartige StarPlate sorgt für einen... - 13-IN-1-KOCHEN: Frittieren, Backen, Grillen, Braten und mehr. Manuelle Einstellung von Zeit und... - TOUCHSCREEN-STEUERUNG MIT 9 VOREINSTELLUNGEN: Wählen Sie zwischen tiefgefrorenen Pommes frites, frischen... - KOMPLETTE FAMILIENMAHLZEITEN IN WENIGEN MINUTEN: Doppelkammer-Heißluftfritteuse mit zwei unabhängigen... - FAMILIENFREUNDLICHES FASSUNGSVERMÖGEN: Verwenden Sie die 5,2-Liter-XXL-Schublade, um große Zutaten wie... - ENTSPANNTES KOCHEN: 7 voreingestellte, automatische Programme (Pommes Frites, Hähnchen, Gemüse, Fisch... - EINFACHES TOUCHSCREEN MIT 9 VOREINSTELLUNGEN: Intuitive Bedienung und praktische Voreinstellungen für... - RAPIDAIR-TECHNOLOGIE FÜR GESUNDES KOCHEN: Köstliche Gerichte mit bis zu 90% weniger Fett – außen... - 6.2L-KAPAZITÄT & BELEUCHTETES SICHTFENSTER: Bereiten Sie Familienmahlzeiten zu und überwachen Sie den... Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 285,
       "contentLength": 1732,
       "extractionValidated": true,
@@ -2906,11 +2908,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-09T06:33:22.009Z"
+      "createdAt": "2026-12-09T06:33:22.009Z",
+      "approvedAt": "2026-12-09T06:36:54.781797+00:00",
+      "publishAt": "2026-12-09T06:36:54.781797+00:00"
     },
     {
       "title": "Google Unveils Photoshop‑Like Features in Nano Banana 3 AI Image Editor",
@@ -2939,7 +2943,7 @@
       ],
       "research": "Nano Banana 3 heißt die neue Version des KI-Bildmodellierers, die Google jetzt veröffentlicht hat. Dabei geht der Konzern weit über die schlichte Generierung von Bilder mit Künstlicher Intelligenz (KI) hinaus, denn es sind nun professionelle Bildbearbeitungsfunktionen integriert. So können neue und vorhandene Bilder in Ebenen unterteilt und das KI-Modell erkennt etwa Objekte innerhalb eines Bildes, um diese verschieben zu können. Dabei werden automatisch Lichtquellen und Schatten angepasst. Erst vor zwei Monaten hatte Google mit Nano Banana 2.1 sein Bildmodell verbessert und dabei die Bildpreise gesenkt. Jetzt folgt bereits die nächste Version. Wie der Vorgänger basiert auch Nano Banana 3 auf dem KI-Modell Gemini 3.6 Flash, aber einige Fähigkeiten werden laut Google von anderen Modellen ermöglicht, etwa Gemini 4 Hydrogen, Googles effizienter Alternative zu Argon und Carbon. Schon letztes Jahr entpuppte sich Nano Banana als die beste kostenlose KI-Bildbearbeitung von Google, jetzt wurden die Bildbearbeitungsfunktionen deutlich erweitert. Zuvor war es etwa möglich, per textlicher Anweisung Personen andere Frisuren und andere Kleidung zu verpassen. Mit Nano Banana 3 bietet das neue KI-Bildmodell Möglichkeiten zur Bildbearbeitung, die an professionelle Software wie Adobe Photoshop heranreichen. Objekte erkennen und realitätsnah verschieben So erkennt das KI-Modell verschiedene Objekte einer Darstellung und erlaubt Positionsveränderungen innerhalb des Bildes sowie Modifikationen des Oberflächenmaterials, wobei der Rest des Bildes unverändert bleibt. Eventuelle Schatten werden aber angepasst. Sollte es sich bei dem verschobenen Objekt um eine Lichtquelle handeln, werden Beleuchtung und Schatten anderer Objekte aber ebenfalls entsprechend geändert. Dazu greift das KI-Bildmodell auf das bisherige KI-Training Geminis mit echten Situationen der realen Welt sowie der Websuche zurück, schreibt Google. Dadurch soll Nano Banana 3 spezifische Objekte und echte Lebenslagen realistischer darstellen können. Zudem können die generierten Bilder je nach Einsatzzweck problemlos in verschiedenen Seitenverhältnissen produziert werden. Bearbeitung von Bildebenen ähnlich Photoshop Gerade die Zerlegung eines Bildes in verschiedene Ebenen ist für die Bildbearbeitung enorm nützlich. So lassen sich Objekte von Hintergrund und Texten trennen, um diese separat bearbeiten zu können. Auch die Texterkennung soll verbessert worden sein. Innerhalb eines Bildes lassen sich Worte markieren, in andere Sprachen übersetzen oder Schriftart und -farbe ändern. Für letzteres können sogar Hex-Codes genutzt werden. Alle mit Nano Banana 3 generierten und geänderten Bilder werden mit Wasserzeichen und C2PA-Inhaltsnachweisen versehen, um diese als KI zu kennzeichnen und den Urhebern zuzuordnen. Googles neues KI-Bildmodell steht ab sofort allen Nutzern der Gemini-App, der Google-Suche und Gemini Notebook (früher NotebookLM) kostenlos zur Verfügung. Abonnenten der kostenpflichtigen KI- und Cloud-Speicher-Abos von Google können den KI-Bildmodellierer zudem in den Google-Diensten Pics, Docs, Slides und Drive verwenden. (fds)",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 263,
       "contentLength": 1752,
       "extractionValidated": true,
@@ -2948,11 +2952,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-09T06:33:22.010Z"
+      "createdAt": "2026-12-09T06:33:22.010Z",
+      "approvedAt": "2026-12-09T06:36:54.781797+00:00",
+      "publishAt": "2026-12-09T06:36:54.781797+00:00"
     },
     {
       "title": "Google’s 2026 Search Trends Reveal German Public Interest in Global Events and Entertainment",
@@ -2981,7 +2987,7 @@
       ],
       "research": "Google hat seinen Rückblick für das Jahr 2026 veröffentlicht. Er zeigt nicht die meistgesuchten Begriffe, sondern erfasst \"Suchtrends\". Google ermittelt die Trends des Jahres durch die Auswertung von Milliarden Suchanfragen. Dabei werden sogenannte \"trending searches\" betrachtet. Das sind Suchbegriffe, die den höchsten prozentualen Anstieg im Suchinteresse in einem bestimmten Zeitraum im Vergleich zum selben Zeitraum im Jahr zuvor verzeichnet haben. Nachfolgend findet ihr die Suchtrends für 2026: Allgemeine Suchbegriffe Schlagzeilen - Irankrieg - Hantavirus - Hitze - Christian Ulmen - Landtagswahl in Sachsen-Anhalt - Altersrente - Epstein-Akten - Venezuela - Taylor Swifts Hochzeit - Jensen Huang Serien - Stranger Things (Netflix) - Off Campus (Prime Video) - Gute Zeiten, schlechte Zeiten (RTL) - Babylon Berlin (ARD) - Heated Rivalry (HBO Max) - Sterling Point (Prime Video) - Young Sherlock (Prime Video) - Every Year After (Prime Video) - East of Eden (Netflix) - His & Hers (Netflix) Persönlichkeiten - Christian Ulmen - Jürgen Klopp - Lindsey Vonn - Collien Fernandes - Gil Ofarim - Erling Haaland - Arda Saatçi - Michael Olise - Manuel Neuer - Esther Sedlaczek Athletinnen und Athleten - Lindsey Vonn - Erling Haaland - Arda Saatçi - Michael Olise - Manuel Neuer - Deniz Undav - Harry Kane - Jutta Leerdam - Nathaniel Brown - Lionel Messi Abschiede - Hayden Panettiere - Chuck Norris - Hubert Aiwanger - Bonnie Tyler - Gerd Osenberg - Dolly Parton - Eric Dane - Ralf Richter - Mario Adorf - Oliver Tree Warum-Fragen - Warum ist Diesel teurer als Benzin? - Warum greift der Iran Dubai an? - Warum entlässt Merz Schnieder? - Warum kommt heute kein Fernsehgarten? - Warum greifen die USA Venezuela an? - Warum darf man nicht in die Sonnenfinsternis gucken? - Warum spielt Haaland nicht? - Warum ist Italien nicht bei der WM? - Warum sind die Spritpreise so hoch? - Warum sind keine Zuschauer bei Serbien gegen Deutschland? Was-Fragen - Was macht der Wal? - Was hat Gil Ofarim gemacht? - Was ist Hantavirus? - Was bedeutet 67? - Was ist mit Collien Fernandes passiert? - Was ist Ehegattensplitting? - Was ist mit Kerstin Lee Langley passiert? - Was sind Hamburger Reiter? - Was ist ein Big Tusker? - Was bedeutet FFF in der Jugendsprache? Darf-Fragen - Darf man Salz streuen? - Darf man in eine Sonnenfinsternis gucken? - Darf man bei einer Sonnenfinsternis rausgehen? - Darf man beim Autofahren essen? - Darf man die Sonnenfinsternis mit dem Handy fotografieren? - Darf Russland bei Olympia mitmachen? - Darf Trump nochmal kandidieren? - Darf man am Aschermittwoch Fleisch essen? - Darf Russland an der WM teilnehmen? - Darf man 30-Grad-Wäsche bei 40 Grad aufhängen?",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 216,
       "contentLength": 1553,
       "extractionValidated": true,
@@ -2990,11 +2996,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-09T06:33:22.010Z"
+      "createdAt": "2026-12-09T06:33:22.010Z",
+      "approvedAt": "2026-12-09T06:36:54.781797+00:00",
+      "publishAt": "2026-12-09T06:36:54.781797+00:00"
     }
   ],
   "updated": "2026-12-09T06:33:22.010Z",
