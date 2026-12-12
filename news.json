@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-12T10:13:08.737Z",
+  "updated": "2026-12-12T10:23:19.067Z",
   "items": [
+    {
+      "id": "n8n-1797070999067-1",
+      "title": "Critical Flaw in Vite Exploited by Threat Actors",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-12T10:23:18.129Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical Flaw in Vite Exploited by Threat Actors",
+        "summary": "Threat actors have exploited a critical security flaw (CVE-2026-140097) in the frontend build tool Vite to deploy the Havoc command-and-control framework. The vulnerability allows arbitrary code execution via an HTTP request.",
+        "articleBody": "Security researchers at Palo Alto Networks Unit 42 have reported that threat actors are exploiting a critical vulnerability, CVE-2026-140097 with a CVSS score of 9.1, affecting Vite—a popular frontend development server and build tool. This flaw enables attackers to achieve remote code execution by sending crafted requests to exposed dev servers.\n\nThe exploit involves virtual-module injection techniques where a Rust-based shellcode loader is embedded within battery chemistry data tables. Once executed on compromised hosts, this loader decodes the next-stage Havoc Demon post-exploitation implant from an obfuscated TSV file, establishing communication through masqueraded Kubernetes API traffic channels.\n\nAccording to VulnCheck researcher Patrick Garrity, exploitation activity began just hours after CVE-2026-140097 was publicly disclosed, targeting credentials for AI access and cloud services such as AWS and GCP tokens. The vulnerability has been observed in attacks originating from over 700 IP addresses, predominantly located in clouds and VPS environments across various countries including Iran.",
+        "verificationNotes": "The information is based on reports by Palo Alto Networks Unit 42 and VulnCheck security researcher Patrick Garrity.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797070999066-0",
+      "title": "Nvidia CEO Jensen Huang Under Fire Over Security Clearance Allegations",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-12T10:23:18.125Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Nvidia CEO Jensen Huang Under Fire Over Security Clearance Allegations",
+        "summary": "NVIDIA’s CEO, Jensen Huang, has admitted and apologized for his 'poor judgement' regarding security during a congressional hearing. The revelation of an extramarital affair with someone suspected of being a spy raises concerns about potential national security breaches.",
+        "articleBody": "In a recent round of questioning before US lawmakers, NVIDIA's CEO, Jensen Huang, acknowledged and apologized for what he termed as ‘poor judgment’ in matters of corporate security. This admission comes after it was revealed that Huang had been involved in an extramarital relationship with a tech executive who is now suspected of working as a spy.\n\nThe situation has thrown NVIDIA into turmoil, raising questions not only over the company’s internal practices but also potentially exposing sensitive technology to China. According to reports, Huang left his cell phone and computer unsecured during meetings with his mistress, leading to fears about unauthorized access to critical information by Chinese entities.\n\nHuang claims he did not know when or if he received a security clearance from the US government and asserts that no one ever informed him that his partner might be a threat. However, experts are puzzled by these statements given the thorough process required for obtaining such clearances—a 136-page form completion followed by extensive background checks including financial reviews and interviews of third-degree contacts.\n\nNVIDIA's response has been sparse; their top lawyer only mentioned having 'basic' compliance training in place but failed to address specific lapses highlighted by lawmakers.",
+        "verificationNotes": "The information provided is based on reports published by reputable sources like BBC News. The article details key points from congressional testimonies without introducing unverified claims.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797070388737-1",
       "title": "GitHub Confirms Enterprise Customer Data Exposure in Supply Chain Attack",
