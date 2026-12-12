@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-12T10:53:35.519Z",
+  "updated": "2026-12-12T11:03:42.600Z",
   "items": [
+    {
+      "id": "n8n-1797073422600-0",
+      "title": "Threat Actors Probing for Newly Patched Microsoft HTTP.sys Vulnerability",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-12T11:03:41.017Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Threat Actors Probing for Newly Patched Microsoft HTTP.sys Vulnerability",
+        "summary": "Previdian has reported that threat actors are probing a newly patched vulnerability in the Windows HTTP.sys driver called IIS2Bleed. The flaw could allow attackers to leak sensitive server data and potentially execute remote code.",
+        "articleBody": "Threat intelligence firm Previdian recently detected activity targeting a high-severity out-of-bounds read vulnerability (CVE-2026-145705) within the Windows HTTP.sys driver, commonly used with Internet Information Services (IIS). This issue was patched by Microsoft during its December 2026 Patch Tuesday update but is now attracting attention from malicious entities.\n\nAccording to Ryan Dewhurst of Previdian: 'The requests are consistent with scanning for the vulnerability which can expose sensitive server memory to unauthenticated attackers.' The potential impact includes leaking cryptographic secrets stored in web.config files and potentially leading to remote code execution. While no successful exploitation has been confirmed yet, there have already been 61 attempts recorded across seven unique IP addresses from various countries including China, Germany, Finland, India, South Korea, Switzerland, and the U.S.\n\nOrganizations running IIS servers should prioritize applying Microsoft's December security updates to mitigate this risk. Additionally, two other related vulnerabilities (CVE-2026-142748 aka NemesIIS) are currently being actively exploited by threat actors with nearly 24,000 reported attacks so far.",
+        "verificationNotes": "The information provided is based on reports from Previdian and Huntress, both reputable sources in cybersecurity intelligence.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797072815519-0",
       "title": "Attackers Use ARTEX AI Framework in NemesIIS Exploits",
