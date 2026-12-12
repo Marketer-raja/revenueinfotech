@@ -54,13 +54,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-12T16:16:36.581731+00:00",
       "id": "ca-f3e20fafad4e9dcd",
       "createdAt": "2026-12-12T11:53:31.420Z",
       "approvedAt": "2026-12-12T16:16:33.645594+00:00",
-      "publishAt": "2026-12-12T16:16:33.645594+00:00"
+      "publishAt": "2026-12-12T16:16:33.645594+00:00",
+      "slug": "university-of-waterloo-students-and-indian-peers-collaborate-at-toront-d1e590f6aa19",
+      "image": "https://revenueinfotech.com/country/canada/images/d1e590f6aa1906a15f63abad.svg"
     },
     {
       "creator": "Jonathan Lamont",
@@ -115,13 +117,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-12T16:16:36.581731+00:00",
       "id": "ca-3dc13307c524ecfd",
       "createdAt": "2026-12-12T11:53:31.420Z",
       "approvedAt": "2026-12-12T16:16:33.645594+00:00",
-      "publishAt": "2026-12-12T16:16:33.645594+00:00"
+      "publishAt": "2026-12-12T16:16:33.645594+00:00",
+      "slug": "wind-mobile-founder-anthony-lacavera-plots-return-to-canadian-wireless-0fd04ba2182a",
+      "image": "https://revenueinfotech.com/country/canada/images/0fd04ba2182abce9aa81adb4.svg"
     },
     {
       "creator": "Trevor Nichols",
@@ -174,13 +178,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-12T16:16:36.581731+00:00",
       "id": "ca-f226ec530d89ab13",
       "createdAt": "2026-12-12T11:53:31.420Z",
       "approvedAt": "2026-12-12T16:16:33.645594+00:00",
-      "publishAt": "2026-12-12T16:16:33.645594+00:00"
+      "publishAt": "2026-12-12T16:16:33.645594+00:00",
+      "slug": "toronto-energy-management-platform-edgecom-secures-8-million-series-a-5917a00f9794",
+      "image": "https://revenueinfotech.com/country/canada/images/5917a00f9794b74913993091.svg"
     },
     {
       "creator": "itnerd",
@@ -232,13 +238,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-12T16:16:36.581731+00:00",
       "id": "ca-d16dbef2182f95b8",
       "createdAt": "2026-12-12T11:53:31.420Z",
       "approvedAt": "2026-12-12T16:16:33.645594+00:00",
-      "publishAt": "2026-12-12T16:16:33.645594+00:00"
+      "publishAt": "2026-12-12T16:16:33.645594+00:00",
+      "slug": "hisense-cements-laser-projection-leadership-ahead-of-ces-2027-96e2f43d012f",
+      "image": "https://revenueinfotech.com/country/canada/images/96e2f43d012f2ae5063eb1b9.svg"
     },
     {
       "creator": "Jack Landau",
@@ -291,13 +299,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-12T16:16:36.581731+00:00",
       "id": "ca-0f0ec2feb785b2fa",
       "createdAt": "2026-12-12T11:53:31.420Z",
       "approvedAt": "2026-12-12T16:16:33.645594+00:00",
-      "publishAt": "2026-12-12T16:16:33.645594+00:00"
+      "publishAt": "2026-12-12T16:16:33.645594+00:00",
+      "slug": "toronto-city-council-imposes-one-year-moratorium-on-large-scale-data-c-a2cd253e2d5d",
+      "image": "https://revenueinfotech.com/country/canada/images/a2cd253e2d5d45825335c327.svg"
     }
   ],
   "updated": "2026-12-12T11:53:31.420Z",
