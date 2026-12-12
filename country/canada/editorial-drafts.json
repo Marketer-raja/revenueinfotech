@@ -362,13 +362,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-12T17:03:08.185802+00:00",
       "id": "ca-e58ca6faadd03966",
       "createdAt": "2026-12-12T16:25:25.037Z",
       "approvedAt": "2026-12-12T17:03:04.168792+00:00",
-      "publishAt": "2026-12-12T17:03:04.168792+00:00"
+      "publishAt": "2026-12-12T17:03:04.168792+00:00",
+      "slug": "hacker-group-the-cabal-claims-responsibility-for-bell-data-breach-508946459635",
+      "image": "https://revenueinfotech.com/country/canada/images/5089464596350f4db9daa721.svg"
     }
   ],
   "updated": "2026-12-12T16:25:25.037Z",
