@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-12T10:23:19.067Z",
+  "updated": "2026-12-12T10:33:10.028Z",
   "items": [
+    {
+      "id": "n8n-1797071590028-1",
+      "title": "German Police Seize Chaos Ransomware Sites in International Operation",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-12T10:33:08.385Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "German Police Seize Chaos Ransomware Sites in International Operation",
+        "summary": "Law enforcement agencies from multiple countries have seized the dark web data leak and extortion sites of the Chaos ransomware operation following a series of takedowns that began with BlackSuit.",
+        "articleBody": "In an international law enforcement effort dubbed 'Operation Checkmate,' German police, along with counterparts from Ukraine, France, Poland, and the United States, successfully shut down the infrastructure used by the Chaos ransomware gang. This operation follows previous efforts against related operations like BlackSuit and Royal.\n\nThe seizure occurred on November 20th, as part of ongoing monitoring after the July 2025 takedown of the BlackSuit group. According to authorities, the Chaos ransomware emerged in February or March 2025 but continued its activities under a new brand following earlier disruptions. The Lower Saxony State Criminal Police Office initiated this latest round of action in April 2026, leading to the arrest of four suspected members based in Ukraine. These suspects are aged between 24 and 34 years old, with at least three additional individuals still at large.\n\nGerman officials confirmed that the Chaos operation was responsible for attacks on over 670 victims worldwide, including more than 40 cases within Germany itself. This resulted in an estimated $370 million worth of damages and ransom demands exceeding $500 million. Visitors to the former Chaos ransomware leak site now see a banner displaying logos from participating law enforcement agencies.\n\nThe seizure involved seizing multiple Tor onion domains used by the gang. The takedown is seen as part of a broader effort against cybercrime groups, linking recent arrests in Ukraine to this latest action targeting Chaos.",
+        "verificationNotes": "Information sourced directly from BleepingComputer's news article on December 8th regarding the seizure operation.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797071590028-0",
+      "title": "Unpatched Critical Vulnerabilities in Popular Python Library orjson Pose Security Risks",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-12T10:33:08.384Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Unpatched Critical Vulnerabilities in Popular Python Library orjson Pose Security Risks",
+        "summary": "orjson, a widely-used Python library for JSON data processing, remains unpatched despite multiple reported vulnerabilities by cybersecurity researchers.",
+        "articleBody": "Multiple critical security flaws have been identified in the popular open-source Python library orjson, which is commonly used in web applications, APIs, and data processing systems. These issues could allow attackers to escalate privileges, access sensitive information, and execute arbitrary code. The latest official release of orjson (3.13.0) does not address these published vulnerabilities, even though they were disclosed months ago after extensive efforts from Trail of Bits and OpenAI to coordinate with the maintainer.\n\nThe vulnerabilities include:\n- CVE-2026-111182: Improper validation during JSON deserialization can bypass authorization checks and elevate attacker's privileges.\n- CVE-2026-111186: Insufficient memory bounds checking in array serialization may result in application crashes or data exposure.\n- CVE-2026-111189: Failure to check if a memory buffer has been released before accessing it could cause application instability or expose sensitive information.\n- Two heap buffer overflow bugs (CVE-2026-120505, CVE-2026-120506) that might lead to denial of service or arbitrary code execution upon deserialization.",
+        "verificationNotes": "The news article is based on evidence from the source content provided. It accurately describes the vulnerabilities and their impact without inventing facts.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797070999067-1",
       "title": "Critical Flaw in Vite Exploited by Threat Actors",
