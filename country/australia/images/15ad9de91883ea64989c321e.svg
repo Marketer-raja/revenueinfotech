@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="675"
+     viewBox="0 0 1200 675">
+
+<rect width="1200" height="675"
+      fill="#111827"/>
+
+<circle cx="1040" cy="310" r="210"
+        fill="#0891b2" opacity="0.15"/>
+
+<circle cx="1040" cy="310" r="150"
+        fill="none" stroke="#0891b2"
+        stroke-width="3"/>
+
+<rect x="65" y="45" width="55" height="10"
+      fill="#012169"/>
+
+<rect x="120" y="45" width="55" height="10"
+      fill="#ffffff"/>
+
+<rect x="175" y="45" width="55" height="10"
+      fill="#e4002b"/>
+
+<g font-family="Arial, sans-serif">
+
+<text x="65" y="105" fill="white"
+      font-size="25" letter-spacing="3">
+REVENUEINFOTECH | AUSTRALIA
+</text>
+
+<text x="65" y="165" fill="#0891b2"
+      font-size="24" font-weight="bold">
+CYBERSECURITY
+</text>
+
+<text x="65" y="230" font-size="47" font-weight="bold" fill="white">ASD&#x27;s ACSC Issues Urgent Warnings</text><text x="65" y="295" font-size="47" font-weight="bold" fill="white">Over Multiple Microsoft IIS</text><text x="65" y="360" font-size="47" font-weight="bold" fill="white">Vulnerabilities</text>
+
+<line x1="65" y1="590"
+      x2="1135" y2="590"
+      stroke="#475569"/>
+
+<text x="65" y="630"
+      fill="#cbd5e1"
+      font-size="19">
+EDITORIAL ILLUSTRATION - NOT A NEWS PHOTOGRAPH
+</text>
+
+</g>
+</svg>
