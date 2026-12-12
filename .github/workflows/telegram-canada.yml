@@ -1,0 +1,104 @@
+name: Canada Telegram News Review
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: canada-telegram-review
+  cancel-in-progress: false
+jobs:
+  canada-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout Canada working branch
+        uses: actions/checkout@v4
+        with:
+          ref: international-news-v2
+          fetch-depth: 0
+      - name: Configure Git
+        run: |
+          git config user.name revenueinfotech-bot
+          git config user.email revenueinfotech-bot@users.noreply.github.com
+      - name: Review Canada articles
+        env:
+          TELEGRAM_CANADA_BOT_TOKEN: ${{ secrets.TELEGRAM_CANADA_BOT_TOKEN }}
+          TELEGRAM_CANADA_CHAT_ID: ${{ secrets.TELEGRAM_CANADA_CHAT_ID }}
+        run: python3 scripts/telegram_canada.py
+      - name: Build Canada homepage design
+        run: |
+          python3 scripts/build_canada_design.py
+          cp country/canada/app.js /tmp/canada-check.mjs
+          node --check /tmp/canada-check.mjs
+      - name: Publish approved Canada articles
+        run: python3 scripts/publish_canada.py
+      - name: Save Canada publication
+        run: |
+          set -e
+          git add country/canada
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Canada news and design"
+            git fetch origin international-news-v2
+            git rebase origin/international-news-v2
+            git push origin HEAD:international-news-v2
+          fi
+      - name: Deploy Canada public files to main
+        id: deploy
+        run: |
+          set -e
+          SOURCE_COMMIT=$(git rev-parse HEAD)
+          git fetch origin main
+          git checkout -B canada-deployment origin/main
+          if git cat-file -e HEAD:country/canada/home-news.json 2>/dev/null; then
+            git show HEAD:country/canada/home-news.json > /tmp/canada-before.json
+          else
+            echo '{"items":[]}' > /tmp/canada-before.json
+          fi
+          for path in country/canada/index.html country/canada/app.js country/canada/home-news.json country/canada/articles country/canada/images; do
+            if git cat-file -e "$SOURCE_COMMIT:$path" 2>/dev/null; then
+              git checkout "$SOURCE_COMMIT" -- "$path"
+            fi
+          done
+          python3 - <<'PY'
+          import json, os
+          def ids(path):
+              with open(path, encoding='utf-8') as f:
+                  return {a['id'] for a in json.load(f).get('items',[]) if a.get('id') and a.get('countryCode')=='CA' and a.get('status')=='published' and a.get('editorApproved') is True}
+          count=len(ids('country/canada/home-news.json')-ids('/tmp/canada-before.json'))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: print(f'new_count={count}',file=f)
+          PY
+          if ! git diff --cached --quiet; then
+            git commit -m "Deploy Canada technology news and design"
+            PUSHED=0
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                PUSHED=1
+                break
+              fi
+              sleep 5
+            done
+            test "$PUSHED" = 1
+          fi
+      - name: Send Canada publication confirmation
+        if: steps.deploy.outputs.new_count != '0'
+        env:
+          TELEGRAM_CANADA_BOT_TOKEN: ${{ secrets.TELEGRAM_CANADA_BOT_TOKEN }}
+          TELEGRAM_CANADA_CHAT_ID: ${{ secrets.TELEGRAM_CANADA_CHAT_ID }}
+          NEW_COUNT: ${{ steps.deploy.outputs.new_count }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          token=os.environ['TELEGRAM_CANADA_BOT_TOKEN']
+          text='🇨🇦 Canada publication update\n\n'+os.environ['NEW_COUNT']+' new approved articles committed to main.\n\nhttps://revenueinfotech.com/country/canada/\n\nCheck the website after Cloudflare deployment completes.'
+          payload={'chat_id':os.environ['TELEGRAM_CANADA_CHAT_ID'],'text':text}
+          req=urllib.request.Request(f'https://api.telegram.org/bot{token}/sendMessage',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'},method='POST')
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  if not json.load(response).get('ok'): raise RuntimeError('Telegram confirmation failed')
+          except urllib.error.HTTPError as exc:
+              raise RuntimeError(f'Telegram confirmation HTTP {exc.code}') from None
+          except urllib.error.URLError:
+              raise RuntimeError('Telegram confirmation connection failed') from None
+          PY
