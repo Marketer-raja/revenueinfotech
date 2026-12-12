@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9haS1mdWVsbGluZy1zdXJnZS1pbi1jeWJlci1hdHRhY2tzLWxlYWRlcnMtY2FsbC1mb3ItZGVmZW5zaXZlLWFpLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T19:08:41.535Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T19:08:41.535Z",
+      "approvedAt": "2026-12-12T19:23:48.447313+00:00",
+      "publishAt": "2026-12-12T19:23:48.447313+00:00"
     },
     {
       "title": "eSafety Research Reveals Hundreds of Thousands of Australian Children Using AI Companions",
