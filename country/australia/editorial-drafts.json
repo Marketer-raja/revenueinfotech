@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGJ1c2luZXNzbmV3cy5jb20uYXUvbmV3cy9haS1jb21wYW5pb25zLXJhaXNlLXNhZmV0eS1jb25jZXJucy1hbW9uZy10aG91c2FuZHMtb2YtYXVzdHJhbGlhbi1jaGlsZHJlbi8",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T16:08:59.493Z",
       "approvedAt": "2026-12-12T16:11:48.679310+00:00",
-      "publishAt": "2026-12-12T16:11:48.679310+00:00"
+      "publishAt": "2026-12-12T16:11:48.679310+00:00",
+      "published": "2026-12-12T16:11:51.125617+00:00",
+      "slug": "esafety-research-reveals-hundreds-of-thousands-of-australian-children-8b7c6bc23885",
+      "image": "https://revenueinfotech.com/country/australia/images/8b7c6bc23885fc425fbe4220.svg"
     },
     {
       "title": "Versent CTO Glenn Carmichael Emphasises \"Humans at the Helm\" in AI Delivery",
