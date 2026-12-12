@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-12T10:33:10.028Z",
+  "updated": "2026-12-12T10:53:35.519Z",
   "items": [
+    {
+      "id": "n8n-1797072815519-0",
+      "title": "Attackers Use ARTEX AI Framework in NemesIIS Exploits",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-12T10:53:33.843Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Attackers Use ARTEX AI Framework in NemesIIS Exploits",
+        "summary": "Microsoft Threat Intelligence analysts have observed hackers using the ARTEX artificial intelligence framework to search for machine keys, database credentials, and other secrets on servers compromised via the NemesIIS flaw. This ongoing threat highlights the risks associated with unpatched classic ASP.NET applications.",
+        "articleBody": "In a recent analysis, Microsoft reported that attackers are leveraging the ARTEX Artificial Intelligence (AI) framework during exploits targeting CVE-2026-142748, commonly known as NemesIIS. The vulnerability allows anyone who can access an IIS server running classic ASP.NET code to execute arbitrary commands through a single web request.\n\nMicrosoft Threat Intelligence analysts directly observed the use of ARTEX in many attacks exploiting this flaw alongside unidentified frameworks. On one affected server, the first command was executed just seconds after compiling the injected code by the attacker's AI agents. Over 21 minutes, these agents probed for machine keys and database credentials while also attempting privilege escalation tools like GodPotato and PrintSpoofer.\n\nThe analysis covered four servers with varying activities: searching configuration files on two machines; deploying a web shell named sh.aspx on another; and fetching and executing additional tools on yet another. Bitdefender’s research indicated that NemesIIS activity had been detected across 655 organizations globally since exploitation began earlier in the week. Despite efforts to mitigate this threat through timely patches from Microsoft, unpatched or reactivated systems remain vulnerable due to persistent attacks by attackers who bypass initial exploits.",
+        "verificationNotes": "Information is derived directly from official sources including Microsoft's security reports and analysis provided by cybersecurity firms like Bitdefender.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797071590028-1",
       "title": "German Police Seize Chaos Ransomware Sites in International Operation",
