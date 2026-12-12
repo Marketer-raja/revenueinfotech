@@ -362,13 +362,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-e58ca6faadd03966",
       "createdAt": "2026-12-12T16:25:25.037Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-12T17:03:04.168792+00:00",
+      "publishAt": "2026-12-12T17:03:04.168792+00:00"
     }
   ],
   "updated": "2026-12-12T16:25:25.037Z",
