@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-12T11:23:38.082Z",
+  "updated": "2026-12-12T16:22:59.570Z",
   "items": [
+    {
+      "id": "n8n-1797092579569-0",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-12T16:22:57.474Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+        "summary": "A recent report highlights a significant cyber attack where attackers downloaded over 1.8 million Android app packages from multiple stores for decompilation and scanning. This trend underscores growing threats against financial services apps as they face increasing attacks despite being highly scrutinized.",
+        "articleBody": "In September 2026, Anthropic reported that a suspected ShinyHunters affiliate conducted an extensive operation to download more than 1.8 million Android application packages across various app stores. These applications were then decompiled and scanned for hardcoded secrets such as credentials and tokens, which were automatically sold on Telegram to the highest bidder. The scale of this operation is staggering—examining so many applications would have been impossible without modern AI capabilities.\n\nThis attack further highlights how public-facing mobile app stores are attractive targets for threat actors due to their rich trove of sensitive information. Financial institutions' apps, in particular, pose significant risks since they often contain critical data like account access, transaction details, and personal information. Moreover, these applications can be reverse-engineered by attackers who seek vulnerabilities or opportunities to facilitate fraud.\n\nAccording to Digital.ai's telemetry, attacks against financial services applications increased from 62% in 2023 to a high of 91% in 2026. This trend is concerning given that financial institutions have traditionally been at the forefront of security measures but continue to face mounting threats. The report also noted that iOS and Android operating systems are now experiencing similar attack rates (86% for iOS vs. 89% for Android), suggesting a narrowing gap between them as potential targets.",
+        "verificationNotes": "The information provided by Anthropic and Digital.ai was used directly, including specific statistics and examples from their reports.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797074618082-0",
       "title": "Nvidia CEO Jensen Huang Faces Intense Congressional Scrutiny Over AI Chip Smuggling and Extramarital Affair",
