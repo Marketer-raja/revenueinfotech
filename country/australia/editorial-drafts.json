@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTk1NTEvdmVyc2VudC1jdG8tZ2xlbm4tY2FybWljaGFlbC1zZWVzLWh1bWFucy1hdC10aGUtaGVsbS1hcy1tb3JlLXRoYW4tbGlwLXNlcnZpY2UuaHRtbA",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:48:53.378Z",
       "approvedAt": "2026-12-12T11:49:47.390336+00:00",
-      "publishAt": "2026-12-12T11:49:47.390336+00:00"
+      "publishAt": "2026-12-12T11:49:47.390336+00:00",
+      "published": "2026-12-12T11:51:50.830325+00:00",
+      "slug": "versent-cto-glenn-carmichael-emphasises-humans-at-the-helm-in-ai-deliv-c6f749ec7b28",
+      "image": "https://revenueinfotech.com/country/australia/images/c6f749ec7b28cc5b6b47686a.svg"
     },
     {
       "title": "Australian Organisations Face Urgent Cyber Resilience Push Amid Escalating Breach Wave",
