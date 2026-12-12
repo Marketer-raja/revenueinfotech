@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGJ1c2luZXNzbmV3cy5jb20uYXUvbmV3cy9haS1jb21wYW5pb25zLXJhaXNlLXNhZmV0eS1jb25jZXJucy1hbW9uZy10aG91c2FuZHMtb2YtYXVzdHJhbGlhbi1jaGlsZHJlbi8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T16:08:59.493Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T16:08:59.493Z",
+      "approvedAt": "2026-12-12T16:11:48.679310+00:00",
+      "publishAt": "2026-12-12T16:11:48.679310+00:00"
     },
     {
       "title": "Versent CTO Glenn Carmichael Emphasises \"Humans at the Helm\" in AI Delivery",
