@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-12T11:03:42.600Z",
+  "updated": "2026-12-12T11:23:38.082Z",
   "items": [
+    {
+      "id": "n8n-1797074618082-0",
+      "title": "Nvidia CEO Jensen Huang Faces Intense Congressional Scrutiny Over AI Chip Smuggling and Extramarital Affair",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-12T11:23:35.693Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Nvidia CEO Jensen Huang Faces Intense Congressional Scrutiny Over AI Chip Smuggling and Extramarital Affair",
+        "summary": "Nvidia’s chief executive officer, Jensen Huang, faced harsh criticism from US lawmakers during a House Intelligence Committee hearing. He apologized for his affair with Alice Huang, suspected of being a Chinese spy, and admitted that Nvidia chips were smuggled into China.",
+        "articleBody": "In an unprecedented display of political scrutiny, Nvidia's CEO, Jensen Huang, appeared before the House Intelligence Committee on Thursday to address concerns over alleged smuggling of company AI chips into China and his personal scandal involving an extramarital affair with a woman suspected by some as a Chinese intelligence asset.\n\nHuang acknowledged in prepared remarks that 'recent reporting appears to confirm' that Nvidia chips had been diverted to China through intermediary companies, despite previous assurances from the firm. This revelation has raised significant national security questions regarding the flow of technology between nations.\n\nThe controversy deepened when Huang apologized for taking electronic devices containing sensitive information to China without proper protection measures, admitting he failed to meet expected standards of care. His admission came amidst ongoing investigations targeting Megaspeed, one of Nvidia's major Southeast Asian buyers, which is alleged to have facilitated chip smuggling into China.\n\nDespite his reassurances and proposed changes aimed at preventing future incidents, including a pledge to retain ownership of AI systems sold overseas and share intelligence with US authorities on unauthorized end use, lawmakers expressed dissatisfaction. They emphasized that further testimony from other company officials may be necessary as part of an investigation into potential criminal activity or negligence.",
+        "verificationNotes": "The article is based directly on the provided source content, containing verifiable statements about Jensen Huang’s appearance before Congress regarding his affair and concerns over AI chips being smuggled into China.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797073422600-0",
       "title": "Threat Actors Probing for Newly Patched Microsoft HTTP.sys Vulnerability",
