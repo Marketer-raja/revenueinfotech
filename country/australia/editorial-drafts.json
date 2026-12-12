@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTk0ODMvY3liZXItcmVzaWxpZW5jZS12aXRhbC1hbWlkLWF1c3RyYWxpYXMtYnJlYWNoLW9uc2xhdWdodC5odG1s",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.492Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.492Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Australia Faces Growing AI Security Challenges Amid Onshore Capacity Growth",
@@ -72,9 +74,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VudGVycHJpc2Utc3RhZmYvd2h5LTIwMjctd2lsbC1icmluZy1hLW1ham9yLWFpLWJyZWFjaA",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.492Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.492Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Data Sovereignty Lessons for Australian Tech Executives Navigating Cloud and Compliance",
@@ -110,9 +114,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VkdWNhdGlvbi9kYXRhLXNvdmVyZWlnbnR5LWFuZC1hc3NldC1wcm90ZWN0aW9uLWxlc3NvbnMtZm9yLWF1c3RyYWxpYW4tdGVjaC1leGVjdXRpdmVz",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.492Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.492Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Australian Research Reveals AI Trust Gap and Consumer Expectations in Digital Advertising",
@@ -148,9 +154,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS9uZXctaWFzLXJlc2VhcmNoLXJldmVhbHMtYW4tYWktdHJ1c3QtZ2FwLWJldHdlZW4tY29uc3VtZXItYWRvcHRpb24tYW5kLWNvbmZpZGVuY2UtaW4tYWR2ZXJ0aXNpbmctZW52aXJvbm1lbnRz",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.492Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.492Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Adactin Named OpenAI Select Partner to Scale Enterprise AI in Australia",
@@ -186,9 +194,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTk1NDYvYWRhY3Rpbi1kZXNpZ25hdGVkLW9wZW5haS1zZWxlY3QtcGFydG5lci5odG1s",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.492Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.492Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Albanese to Press AI Leaders at G20 Over Cyber Attacks Targeting Australian Organisations",
@@ -224,9 +234,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvcG9saXRpY3MvYWxiYW5lc2UtdG8tY29uZnJvbnQtYWktY2hpZWZzLW92ZXItY3liZXItYXR0YWNrcy1hdC1nMjAv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.492Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.492Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "ASD's ACSC Issues Urgent Warnings Over Multiple Microsoft IIS Vulnerabilities",
@@ -262,9 +274,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3Mvc2VjdXJpdHkvdGhyZWUtc3RyaWtlcy1mb3ItaWlzLWFzZHMtYWNzYy1pc3N1ZXMtaXRzLXRoaXJkLXdhcm5pbmctaW4tdHdvLWRheXMtYXMtbW9yZS1taWNyb3NvZnQtd2ViLXNlcnZlci1mbGF3cy1jb21lLXVuZGVyLWF0dGFjaw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.492Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.492Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "AI Breakthroughs Prompt Urgent Calls for Post-Quantum Cryptography as Australian Firms Face Cyber Attacks",
@@ -300,9 +314,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9haS1hZHZhbmNlcy1mb3JjZS11cmdlbnQtc2hpZnQtaW4tZ2xvYmFsLWludGVybmV0LXNlY3VyaXR5Lw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.491Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.491Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Recent Data Breach Spike Drives Urgent Calls for Overhaul of Australian Privacy Laws",
@@ -338,9 +354,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvbGVnYWwvZGF0YS1icmVhY2gtc3Bpa2UtcHJvbXB0cy1jYWxscy10by1vdmVyaGF1bC1vdXRkYXRlZC1wcml2YWN5LWxhd3Mv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.482Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.482Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Google Pixel 11 Pro Launches in Australia Amid Flagship Rivalry",
@@ -376,9 +394,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL3lvdXItaXQtbmV3cy9ob21lLWl0L2dvb2dsZS1waXhlbC0xMS1wcm8tcmV2aWV3LWdlbWluaXMtYmVzdC1ob21lLXRha2VzLW9uLXRoZS1pcGhvbmUtMTgtcHJvLWFuZC1nYWxheHktczI2",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-12T11:34:33.480Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-12T11:34:33.480Z",
+      "approvedAt": "2026-12-12T11:39:47.658462+00:00",
+      "publishAt": "2026-12-12T11:39:47.658462+00:00"
     },
     {
       "title": "Australian Organisations Face 1,801 Weekly Cyber Attacks in November as Global Threats Evolve",
