@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTk0ODMvY3liZXItcmVzaWxpZW5jZS12aXRhbC1hbWlkLWF1c3RyYWxpYXMtYnJlYWNoLW9uc2xhdWdodC5odG1s",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.492Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "australian-organisations-face-urgent-cyber-resilience-push-amid-escala-939f4f645048",
+      "image": "https://revenueinfotech.com/country/australia/images/939f4f645048399659c6fd67.svg"
     },
     {
       "title": "Australia Faces Growing AI Security Challenges Amid Onshore Capacity Growth",
@@ -74,11 +77,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VudGVycHJpc2Utc3RhZmYvd2h5LTIwMjctd2lsbC1icmluZy1hLW1ham9yLWFpLWJyZWFjaA",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.492Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "australia-faces-growing-ai-security-challenges-amid-onshore-capacity-g-3221cb91f7b4",
+      "image": "https://revenueinfotech.com/country/australia/images/3221cb91f7b4a1ebeec06186.svg"
     },
     {
       "title": "Data Sovereignty Lessons for Australian Tech Executives Navigating Cloud and Compliance",
@@ -114,11 +120,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VkdWNhdGlvbi9kYXRhLXNvdmVyZWlnbnR5LWFuZC1hc3NldC1wcm90ZWN0aW9uLWxlc3NvbnMtZm9yLWF1c3RyYWxpYW4tdGVjaC1leGVjdXRpdmVz",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.492Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "data-sovereignty-lessons-for-australian-tech-executives-navigating-clo-9628805bffef",
+      "image": "https://revenueinfotech.com/country/australia/images/9628805bffeff0a184d1e74c.svg"
     },
     {
       "title": "Australian Research Reveals AI Trust Gap and Consumer Expectations in Digital Advertising",
@@ -154,11 +163,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS9uZXctaWFzLXJlc2VhcmNoLXJldmVhbHMtYW4tYWktdHJ1c3QtZ2FwLWJldHdlZW4tY29uc3VtZXItYWRvcHRpb24tYW5kLWNvbmZpZGVuY2UtaW4tYWR2ZXJ0aXNpbmctZW52aXJvbm1lbnRz",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.492Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "australian-research-reveals-ai-trust-gap-and-consumer-expectations-in-cc254626514a",
+      "image": "https://revenueinfotech.com/country/australia/images/cc254626514a374ec0915d71.svg"
     },
     {
       "title": "Adactin Named OpenAI Select Partner to Scale Enterprise AI in Australia",
@@ -194,11 +206,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNTk1NDYvYWRhY3Rpbi1kZXNpZ25hdGVkLW9wZW5haS1zZWxlY3QtcGFydG5lci5odG1s",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.492Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "adactin-named-openai-select-partner-to-scale-enterprise-ai-in-australi-4caae6d0c122",
+      "image": "https://revenueinfotech.com/country/australia/images/4caae6d0c1228c4f335454f0.svg"
     },
     {
       "title": "Albanese to Press AI Leaders at G20 Over Cyber Attacks Targeting Australian Organisations",
@@ -234,11 +249,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvcG9saXRpY3MvYWxiYW5lc2UtdG8tY29uZnJvbnQtYWktY2hpZWZzLW92ZXItY3liZXItYXR0YWNrcy1hdC1nMjAv",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.492Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "albanese-to-press-ai-leaders-at-g20-over-cyber-attacks-targeting-austr-e70e01b97022",
+      "image": "https://revenueinfotech.com/country/australia/images/e70e01b9702288fac1f4f04f.svg"
     },
     {
       "title": "ASD's ACSC Issues Urgent Warnings Over Multiple Microsoft IIS Vulnerabilities",
@@ -274,11 +292,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3Mvc2VjdXJpdHkvdGhyZWUtc3RyaWtlcy1mb3ItaWlzLWFzZHMtYWNzYy1pc3N1ZXMtaXRzLXRoaXJkLXdhcm5pbmctaW4tdHdvLWRheXMtYXMtbW9yZS1taWNyb3NvZnQtd2ViLXNlcnZlci1mbGF3cy1jb21lLXVuZGVyLWF0dGFjaw",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.492Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "asd-s-acsc-issues-urgent-warnings-over-multiple-microsoft-iis-vulnerab-15ad9de91883",
+      "image": "https://revenueinfotech.com/country/australia/images/15ad9de91883ea64989c321e.svg"
     },
     {
       "title": "AI Breakthroughs Prompt Urgent Calls for Post-Quantum Cryptography as Australian Firms Face Cyber Attacks",
@@ -314,11 +335,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9haS1hZHZhbmNlcy1mb3JjZS11cmdlbnQtc2hpZnQtaW4tZ2xvYmFsLWludGVybmV0LXNlY3VyaXR5Lw",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.491Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "ai-breakthroughs-prompt-urgent-calls-for-post-quantum-cryptography-as-376ae347725b",
+      "image": "https://revenueinfotech.com/country/australia/images/376ae347725b0cac31e8d5d2.svg"
     },
     {
       "title": "Recent Data Breach Spike Drives Urgent Calls for Overhaul of Australian Privacy Laws",
@@ -354,11 +378,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvbGVnYWwvZGF0YS1icmVhY2gtc3Bpa2UtcHJvbXB0cy1jYWxscy10by1vdmVyaGF1bC1vdXRkYXRlZC1wcml2YWN5LWxhd3Mv",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.482Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "recent-data-breach-spike-drives-urgent-calls-for-overhaul-of-australia-ff10898bb4d7",
+      "image": "https://revenueinfotech.com/country/australia/images/ff10898bb4d7ccefb19946b0.svg"
     },
     {
       "title": "Google Pixel 11 Pro Launches in Australia Amid Flagship Rivalry",
@@ -394,11 +421,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL3lvdXItaXQtbmV3cy9ob21lLWl0L2dvb2dsZS1waXhlbC0xMS1wcm8tcmV2aWV3LWdlbWluaXMtYmVzdC1ob21lLXRha2VzLW9uLXRoZS1pcGhvbmUtMTgtcHJvLWFuZC1nYWxheHktczI2",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-12T11:34:33.480Z",
       "approvedAt": "2026-12-12T11:39:47.658462+00:00",
-      "publishAt": "2026-12-12T11:39:47.658462+00:00"
+      "publishAt": "2026-12-12T11:39:47.658462+00:00",
+      "published": "2026-12-12T11:39:53.321228+00:00",
+      "slug": "google-pixel-11-pro-launches-in-australia-amid-flagship-rivalry-472a03dfa919",
+      "image": "https://revenueinfotech.com/country/australia/images/472a03dfa919952fc619b598.svg"
     },
     {
       "title": "Australian Organisations Face 1,801 Weekly Cyber Attacks in November as Global Threats Evolve",
