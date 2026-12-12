@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-09T11:23:19.853Z",
+  "updated": "2026-12-12T10:13:08.737Z",
   "items": [
+    {
+      "id": "n8n-1797070388737-1",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Supply Chain Attack",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-12T10:13:06.284Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "GitHub Confirms Enterprise Customer Data Exposure in Supply Chain Attack",
+        "summary": "GitHub disclosed details of an internal supply chain attack that led to the exposure of approximately 4,300 repositories containing customer-provided operational data.",
+        "articleBody": "In May, GitHub experienced a significant breach linked to another supply chain attack which exposed information from some enterprise customers' internal repositories. The company has now confirmed this incident involved about 4,300 repositories—around 500 more than initially reported—and notified affected organizations accordingly. While no hosted customer data was compromised, the leak included sensitive administrative and support-related records, with limited personal identifiable information (PII) such as names and business contact details.\n\nThe stolen data primarily consisted of account setup, platform administration configurations, and excerpts of support interactions. One repository held the private key used for signing updates, but it had already been replaced by May due to security concerns. Administrators are advised to follow the replacement instructions provided on May 26 if they have not yet done so.\n\nGitHub attributes this breach to a malicious npm package attack that occurred between May 11-18. A token from an Nx Console extension maintainer was compromised during these events, which then allowed unauthorized access to GitHub repositories containing customer information.",
+        "verificationNotes": "The details in the article were directly sourced and verified through the provided evidence.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797070388737-0",
+      "title": "Security Researcher Exposes Vulnerabilities in Passport Data Systems",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-12T10:13:06.278Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Security Researcher Exposes Vulnerabilities in Passport Data Systems",
+        "summary": "A security researcher named Eaton Zveare has uncovered significant vulnerabilities in the passport data systems of several countries, including Sri Lanka, Ghana, Zambia, Nigeria, Fiji, and Ethiopia. He obtained images of over 830,000 passports by exploiting these weaknesses.",
+        "articleBody": "In a concerning revelation, security researcher Eaton Zveare managed to access sensitive information from official government immigration databases across six nations—Sri Lanka, Ghana, Zambia, Nigeria, Fiji, and Ethiopia. This breach exposed detailed passport data for more than 830,000 individuals. While Zveare is described as an 'ethical hacker' who aims to identify system flaws before they can be exploited criminally, the incident highlights serious vulnerabilities in public service systems that may have been overlooked due to budget constraints or outdated technology.\n\nZveare's findings were published on his blog, drawing attention not only because of their scale but also by including examples of high-profile passports belonging to celebrities such as Prince Harry and Meghan Markle (Duke and Duchess of Sussex), Angelina Jolie, Boris Johnson, and Sam Altman from OpenAI. Despite these revelations potentially causing widespread concern, some experts like Rik Ferguson from Rapid7 emphasize that the privacy risks for all travelers should remain equal regardless of celebrity status.",
+        "verificationNotes": "The information is based directly on a BBC article which provides detailed context about the incident involving Eaton Zveare's findings in passport data systems across multiple countries.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1796815399853-0",
       "title": "New Ransomware Group Emperador Uses Custom SystemKiller Tool to Disable Security Products",
