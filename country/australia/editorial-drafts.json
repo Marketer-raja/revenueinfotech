@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "title": "Australian Cyber Leaders Urge Defensive AI Access Amid Surge in AI-Powered Threats",
+      "originalTitle": "AI fuelling surge in cyber attacks, leaders call for defensive AI access",
+      "link": "https://federalnews.com.au/tech/ai-fuelling-surge-in-cyber-attacks-leaders-call-for-defensive-ai/",
+      "originalUrl": "https://federalnews.com.au/tech/ai-fuelling-surge-in-cyber-attacks-leaders-call-for-defensive-ai/",
+      "summary": "Australia's top security officials and government leaders are warning that artificial intelligence is driving a surge in cyber attacks, prompting urgent calls for widespread access to defensive AI tools and better network protections.",
+      "content": "AI fuelling surge in cyber attacks, leaders call for defensive AI access Learn why Australia's cyber leaders are urging immediate adoption of defensive AI to counter rapidly evolving, AI-powered cyber threats. Australia's top spy agency warns sophisticated AI-powered hacks are becoming cheaper and faster, prompting calls from government and business for defensive AI tools. The head of the Australian Signals Directorate has warned the country is at a 'tipping point' of AI-fuelled cyber attacks, where hacking tools once requiring specialist knowledge are now available to anyone online. Prime Minister Anthony Albanese confirmed the technology is contributing to a global spike in incidents, as seen in recent weeks against major Australian organisations. AI systems can now autonomously find and exploit security vulnerabilities faster than any human, operating tirelessly on tasks like penetration testing. Tools such as PentestGPT, developed by researchers including Griffith University's Dr Yi Liu, have evolved from simple chatbots to capabilities matching professional security testers within a few years. While designed for defence, powerful AI models are being co-opted by malicious actors, dramatically lowering the expertise needed to launch sophisticated campaigns. The ASD's Abigail Bradshaw has urged organisations to reduce their 'attack surface' by taking non-essential devices offline, segmenting networks, and promptly applying software patches. Contact us to advertise here In response, political and business leaders argue access to the world's most advanced AI models is now crucial for national defence. The federal government is actively seeking to secure such access from major AI companies, with both OpenAI and Anthropic confirming they are working with Australian cyber defenders. An emerging domestic industry is also creating specialised AI models for cybersecurity, offering an alternative to reliance on foreign big tech. Experts like Monash University's Nigel Phair advise companies to hold less customer data to limit breach damage and to increase transparency so others can learn from attacks. Why it matters Why it matters: The democratisation of AI hacking tools means no organisation, large or small, is immune. The push for defensive AI access underscores a fundamental shift in national security, where protecting critical infrastructure now depends on mastering the same technology used to attack it. Source: abc.net.au Photo: Australian Government / Wikimedia Commons, CC BY 4.0, cropped Background: illustration",
+      "publishedAt": "2026-12-12T18:45:55.000Z",
+      "timestamp": 1797101155000,
+      "source": "federalnews.com.au",
+      "country": "Australia",
+      "countryCode": "AU",
+      "sourceLanguage": "en",
+      "language": "en",
+      "duplicateChecked": true,
+      "selectedUrl": "https://federalnews.com.au/tech/ai-fuelling-surge-in-cyber-attacks-leaders-call-for-defensive-ai/",
+      "sourceUrl": "https://federalnews.com.au/tech/ai-fuelling-surge-in-cyber-attacks-leaders-call-for-defensive-ai/",
+      "researchQuery": "AI fuelling surge in cyber attacks, leaders call for defensive AI access Australia technology news federalnews.com.au",
+      "researchStatus": "validated",
+      "researchContent": "AI fuelling surge in cyber attacks, leaders call for defensive AI access Learn why Australia's cyber leaders are urging immediate adoption of defensive AI to counter rapidly evolving, AI-powered cyber threats. Australia's top spy agency warns sophisticated AI-powered hacks are becoming cheaper and faster, prompting calls from government and business for defensive AI tools. The head of the Australian Signals Directorate has warned the country is at a 'tipping point' of AI-fuelled cyber attacks, where hacking tools once requiring specialist knowledge are now available to anyone online. Prime Minister Anthony Albanese confirmed the technology is contributing to a global spike in incidents, as seen in recent weeks against major Australian organisations. AI systems can now autonomously find and exploit security vulnerabilities faster than any human, operating tirelessly on tasks like penetration testing. Tools such as PentestGPT, developed by researchers including Griffith University's Dr Yi Liu, have evolved from simple chatbots to capabilities matching professional security testers within a few years. While designed for defence, powerful AI models are being co-opted by malicious actors, dramatically lowering the expertise needed to launch sophisticated campaigns. The ASD's Abigail Bradshaw has urged organisations to reduce their 'attack surface' by taking non-essential devices offline, segmenting networks, and promptly applying software patches. Contact us to advertise here In response, political and business leaders argue access to the world's most advanced AI models is now crucial for national defence. The federal government is actively seeking to secure such access from major AI companies, with both OpenAI and Anthropic confirming they are working with Australian cyber defenders. An emerging domestic industry is also creating specialised AI models for cybersecurity, offering an alternative to reliance on foreign big tech. Experts like Monash University's Nigel Phair advise companies to hold less customer data to limit breach damage and to increase transparency so others can learn from attacks. Why it matters Why it matters: The democratisation of AI hacking tools means no organisation, large or small, is immune. The push for defensive AI access underscores a fundamental shift in national security, where protecting critical infrastructure now depends on mastering the same technology used to attack it. Source: abc.net.au Photo: Australian Government / Wikimedia Commons, CC BY 4.0, cropped Background: illustration",
+      "researchValid": true,
+      "researchWordCount": 369,
+      "researchContentLength": 2556,
+      "technologyRelevant": true,
+      "australiaRelevant": true,
+      "articleBody": "Australian cybersecurity leaders and government officials have issued urgent warnings that artificial intelligence is fueling a rapid increase in sophisticated cyber attacks across the country. According to the Australian Signals Directorate (ASD), Australia has reached a critical tipping point as AI-powered hacking tools become cheaper, faster, and widely available to malicious actors online, lowering the technical expertise previously required for complex campaigns.\n\nPrime Minister Anthony Albanese confirmed that this technology is driving a global spike in security incidents, which has targeted major Australian organisations in recent weeks. Advanced AI systems can autonomously identify and exploit security vulnerabilities much faster than human operators. While defensive tools such as PentestGPT—co-developed by Griffith University researcher Dr Yi Liu—aid professional security testing, powerful AI models are increasingly co-opted by cyber criminals.\n\nIn response to these evolving threats, the federal government is actively negotiating with major artificial intelligence providers, including OpenAI and Anthropic, to secure advanced AI models for national defence. Simultaneously, a domestic sector is emerging to build specialised cybersecurity AI models, reducing reliance on overseas technology giants.\n\nTo mitigate risks, ASD's Abigail Bradshaw has advised organisations to minimise their attack surfaces by segmenting networks, applying software patches promptly, and taking non-essential devices offline. Additionally, experts such as Monash University's Nigel Phair recommend that companies retain less customer data to limit the potential impact of data breaches and improve transparency to help other organisations learn from security incidents. This strategic push for defensive AI highlights a fundamental shift in national security, where protecting critical infrastructure now depends on mastering the very technology driving modern cyber threats.",
+      "category": "Cybersecurity",
+      "sufficient": true,
+      "wordCount": 262,
+      "contentLength": 1979,
+      "generatedBy": "Google Gemini",
+      "aiModel": "gemini-3.5-flash-lite",
+      "qualityPassed": true,
+      "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9haS1mdWVsbGluZy1zdXJnZS1pbi1jeWJlci1hdHRhY2tzLWxlYWRlcnMtY2FsbC1mb3ItZGVmZW5zaXZlLWFpLw",
+      "status": "draft",
+      "editorApproved": false,
+      "createdAt": "2026-12-12T19:08:41.535Z"
+    },
+    {
       "title": "eSafety Research Reveals Hundreds of Thousands of Australian Children Using AI Companions",
       "originalTitle": "AI Companions Raise Safety Concerns Among Thousands of Australian Children",
       "link": "https://www.techbusinessnews.com.au/news/ai-companions-raise-safety-concerns-among-thousands-of-australian-children/",
@@ -2493,7 +2531,7 @@
       "image": "https://revenueinfotech.com/country/australia/images/dd6c7c0b81fa6a2682af7f89.svg"
     }
   ],
-  "updated": "2026-12-12T16:08:59.493Z",
+  "updated": "2026-12-12T19:08:41.535Z",
   "country": "Australia",
   "countryCode": "AU"
 }
