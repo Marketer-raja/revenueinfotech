@@ -460,15 +460,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-13T15:18:23.988865+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-13T15:18:26.902855+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/e3c1ba9d0d5474541659a5e1.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-13T15:18:23.988865+00:00"
+      "publishAt": "2026-12-13T15:18:23.988865+00:00",
+      "slug": "nuance-audio-highlights-medical-focus-of-smart-glasses-amid-wider-uk-i-e3c1ba9d0d54"
     }
   ]
 }
