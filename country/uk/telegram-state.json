@@ -4,7 +4,8 @@
   "offset": 370707173,
   "notifiedIds": [
     "28e14d5a0499e4feecf1efec",
-    "ddd632ce3682decdf064b38f"
+    "ddd632ce3682decdf064b38f",
+    "e3c1ba9d0d5474541659a5e1"
   ],
   "approvedIds": [
     "28e14d5a0499e4feecf1efec",
@@ -20,6 +21,6 @@
       "e3c1ba9d0d5474541659a5e1": "f29551c69142d27e123ff207b7339d9c69b438d7ebc7ae3a0ad82b930aa2617a"
     },
     "sent": 1,
-    "ready": false
+    "ready": true
   }
 }
