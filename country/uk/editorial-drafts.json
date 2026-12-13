@@ -372,15 +372,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-13T12:50:11.528243+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-13T12:50:15.726994+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/28e14d5a0499e4feecf1efec.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-13T12:50:11.528243+00:00"
+      "publishAt": "2026-12-13T12:50:11.528243+00:00",
+      "slug": "major-uk-diy-retailers-b-q-wickes-and-travis-perkins-face-outages-amid-28e14d5a0499"
     },
     {
       "id": "uk-f3782308",
@@ -415,15 +416,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-13T12:50:11.528243+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-13T12:50:15.726994+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/ddd632ce3682decdf064b38f.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-13T12:50:11.528243+00:00"
+      "publishAt": "2026-12-13T12:50:11.528243+00:00",
+      "slug": "anthropic-launches-claude-duet-ai-agent-in-general-availability-with-u-ddd632ce3682"
     }
   ]
 }
