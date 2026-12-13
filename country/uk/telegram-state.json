@@ -2,7 +2,10 @@
   "country": "United Kingdom",
   "countryCode": "GB",
   "offset": 370707172,
-  "notifiedIds": [],
+  "notifiedIds": [
+    "28e14d5a0499e4feecf1efec",
+    "ddd632ce3682decdf064b38f"
+  ],
   "approvedIds": [],
   "rejectedIds": [],
   "activeBatch": {
@@ -16,6 +19,6 @@
       "ddd632ce3682decdf064b38f": "3272f2af58174408b86ab1221eb7a6c4f1d16325f24a628c83c121a9edee34fd"
     },
     "sent": 2,
-    "ready": false
+    "ready": true
   }
 }
