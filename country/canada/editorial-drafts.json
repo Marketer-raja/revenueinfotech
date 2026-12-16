@@ -423,13 +423,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-ce89c4e02e39e8f4",
       "createdAt": "2026-12-16T15:22:52.805Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-16T15:25:07.490587+00:00",
+      "publishAt": "2026-12-16T15:25:07.490587+00:00"
     },
     {
       "creator": "Knowlton Thomas",
@@ -481,13 +481,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-df444e07c5259297",
       "createdAt": "2026-12-16T15:22:52.805Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-16T15:25:07.490587+00:00",
+      "publishAt": "2026-12-16T15:25:07.490587+00:00"
     }
   ],
   "updated": "2026-12-16T15:22:52.805Z",
