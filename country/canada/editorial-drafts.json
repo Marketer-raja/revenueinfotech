@@ -544,13 +544,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-b9bb97d7c5f7ebf7",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "mcgill-university-report-criticizes-canada-s-disinformation-strategy-a26f6a978bbf",
+      "image": "https://revenueinfotech.com/country/canada/images/a26f6a978bbf1e04ec0911a0.svg"
     },
     {
       "creator": "Jesse Cole",
@@ -605,13 +607,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-d314c813c8b34925",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "alberta-government-confirms-personal-data-breached-in-cybersecurity-in-4a909aa2cedc",
+      "image": "https://revenueinfotech.com/country/canada/images/4a909aa2cedc1ccda7f4b38a.svg"
     },
     {
       "creator": "Sarah Rieger",
@@ -662,13 +666,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-f877992ddbb11d2d",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "canadian-tech-ecosystem-developments-betakit-redesign-alberta-data-cen-cfddc9224c9f",
+      "image": "https://revenueinfotech.com/country/canada/images/cfddc9224c9faa1a857004f7.svg"
     },
     {
       "creator": "Matthew Mountjoy",
@@ -722,13 +728,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-fd0f69c38830072f",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "rogers-customer-sues-telecom-giant-following-device-protection-plan-di-d7f41114fcd3",
+      "image": "https://revenueinfotech.com/country/canada/images/d7f41114fcd334867efc6c69.svg"
     },
     {
       "creator": "Techcouver Newsdesk",
@@ -778,13 +786,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-3c8861c167cbdce3",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "vancouver-s-btq-technologies-targets-us-8-5-million-in-south-korean-qu-6234837593de",
+      "image": "https://revenueinfotech.com/country/canada/images/6234837593de3d1b9cffdafd.svg"
     },
     {
       "creator": "Jesse Cole",
@@ -840,13 +850,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-1cd4bb79351ab66b",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "calgary-s-terraferno-secures-15-5-million-seed-round-to-advance-geothe-182ea4083a4e",
+      "image": "https://revenueinfotech.com/country/canada/images/182ea4083a4e5d106434539a.svg"
     },
     {
       "creator": "Josh Scott",
@@ -902,13 +914,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-caf7654c301ea024",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "ottawa-defence-tech-startup-dominion-dynamics-launches-sovereign-a12-c-02e0cb789058",
+      "image": "https://revenueinfotech.com/country/canada/images/02e0cb789058358e21038986.svg"
     },
     {
       "creator": "Irish Mae Silvestre",
@@ -962,13 +976,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-17T01:05:10.714065+00:00",
       "id": "ca-eb928db67dd79918",
       "createdAt": "2026-12-17T00:55:20.921Z",
       "approvedAt": "2026-12-17T01:05:07.000486+00:00",
-      "publishAt": "2026-12-17T01:05:07.000486+00:00"
+      "publishAt": "2026-12-17T01:05:07.000486+00:00",
+      "slug": "ottawa-releases-preparedness-checklist-amid-rising-digital-disruption-bde1ec357c79",
+      "image": "https://revenueinfotech.com/country/canada/images/bde1ec357c796e0a50248cdf.svg"
     }
   ],
   "updated": "2026-12-17T00:55:20.921Z",
