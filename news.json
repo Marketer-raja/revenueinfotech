@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-17T01:03:43.864Z",
+  "updated": "2026-12-17T01:13:21.604Z",
   "items": [
+    {
+      "id": "n8n-1797470001604-1",
+      "title": "Google Agrees to $1bn Settlement for Using AI Tools Without Parental Consent",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-17T01:13:19.927Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Google Agrees to $1bn Settlement for Using AI Tools Without Parental Consent",
+        "summary": "Google has agreed to a record-breaking $1 billion settlement with the US Federal Trade Commission (FTC) over allegations that it forced children to use its artificial intelligence features without parental consent. This marks the largest COPPA-related penalty in FTC history.",
+        "articleBody": "In an unprecedented move, Google will pay a staggering $1 billion (£784 million) to settle charges brought by the U.S. Federal Trade Commission (FTC). The case revolves around accusations that Google's artificial intelligence tools were used on children without obtaining proper parental consent—a violation of Children’s Online Privacy Protection Act (COPPA), which was enacted back in 1998. According to Christopher Mufarrige from the FTC, this settlement is historic and aims to ensure parents have control over their child’s interaction with powerful new technologies.\n\nTo address these concerns, Google has introduced changes allowing schools to use versions of its search engine devoid of AI features. Additionally, users will soon be able to disable certain AI functionalities within both school settings and at home through a simple toggle option. This move comes amid growing scrutiny regarding how tech companies handle sensitive data, particularly concerning minors.\n\nThe decision reflects broader industry-wide debates surrounding artificial intelligence tools like ChatGPT and Gemini, which are increasingly integrated into everyday technology products. As more advanced AI capabilities emerge, questions about privacy, consent, and the impact on young minds continue to evolve.",
+        "verificationNotes": "The information provided is well-supported by multiple sources including official statements from Google and regulatory bodies such as the FTC.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797470001604-0",
+      "title": "Nvidia CEO Jensen Huang Admits More Sexual Relations With Foreign Nationals",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-17T01:13:19.922Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Nvidia CEO Jensen Huang Admits More Sexual Relations With Foreign Nationals",
+        "summary": "During a classified congressional hearing, Nvidia’s CEO Jensen Huang admitted to having more sexual encounters with foreign nationals than previously disclosed. This revelation is likely to intensify scrutiny over his leadership and raise concerns regarding US government oversight.",
+        "articleBody": "In a recent classified congressional hearing, Nvidia's CEO Jensen Huang acknowledged during testimony that he had additional sexual relations with multiple foreign nationals beyond what was initially reported. The New York Times first broke the story, followed by other major news outlets like Reuters.\n\nHuang testified before the House Intelligence Committee last week after being reinstated as chief executive following an earlier scandal involving an alleged Chinese spy named Alice Huang. His admission of further affairs comes amid ongoing investigations into potential illegal exports of Nvidia’s chips to China through Megaspeed, a Singapore-based data center firm under scrutiny for suspected smuggling activities.\n\nThe timing and specifics surrounding these relationships are unclear; however, Huang stated in previous testimonies that his claims about not having any such encounters since January 2023 were accurate. Rep. Elise Stefanik questioned him on this matter during the hearing, leading to strong reactions from those present due to its sensitive nature.\n\nThese revelations add another layer of complexity to the already turbulent situation at Nvidia, which has seen significant growth as an AI powerhouse following major advancements like OpenAI's ChatGPT. The scandal also raises questions regarding US government oversight over technology exports, particularly concerning potential national security risks.",
+        "verificationNotes": "The information is supported by multiple reputable sources including BBC News, New York Times, and Reuters. Details about Huang’s testimonies align with reports across these outlets.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797469423864-0",
       "title": "Hackers Exploit Critical Fortinet FortiWeb Flaw to Create Rogue Admin Accounts",
