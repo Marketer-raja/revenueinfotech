@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-16T15:30:05.488Z",
+  "updated": "2026-12-17T00:54:55.125Z",
   "items": [
+    {
+      "id": "n8n-1797468895125-1",
+      "title": "New Linux Kernel Flaw (Dirty Wrap) Lets Unprivileged Users Gain Root Access",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-17T00:54:53.759Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "New Linux Kernel Flaw (Dirty Wrap) Lets Unprivileged Users Gain Root Access",
+        "summary": "A security researcher has disclosed a critical flaw called Dirty Wrap in the Linux kernel's kTLS component, allowing unprivileged users to gain root access under certain conditions.",
+        "articleBody": "A newly discovered vulnerability in the Linux kernel, known as Dirty Wrap and tracked by CVE-2026-145930, enables an attacker with local privileges on a machine to escalate their rights to full system control. This issue lies within the kernel’s TLS encryption handling mechanism, specifically affecting versions from December 2018 onwards.\n\nSecurity researcher Juan Agustin Niccolini reported this exploit, which can be used not just for direct attacks but also to escape Docker containers into host systems where specific modules are loaded. The flaw was fixed earlier this week across all supported stable kernels, making it essential for users of major distributions like Ubuntu, Debian, Red Hat Enterprise Linux (RHEL), and Fedora to update immediately.\n\nThe vulnerability is particularly concerning in environments such as shared servers or Kubernetes nodes, where untrusted parties might have local execution capabilities. While no public reports indicate current exploitation attempts, the risk remains high due to its potential impact on containerized applications running with kTLS enabled.",
+        "verificationNotes": "Information sourced from a detailed security advisory published by the researcher Juan Agustin Niccolini.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797468895124-0",
+      "title": "Hostelworld Experiences Data Breach Exploiting System Vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-17T00:54:53.758Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Hostelworld Experiences Data Breach Exploiting System Vulnerability",
+        "summary": "Online travel booking platform Hostelworld is notifying customers following a data breach where attackers accessed guest booking information through a vulnerability in its systems.",
+        "articleBody": "Travelers using online booking service Hostelworld may have had their personal details exposed after an incident involving a data breach, the company has announced.\n\nThe security issue was identified on December 10 and affected approximately 16,500 hostels across more than 180 countries. The breach involved sensitive customer data such as full names, email addresses, phone numbers, booking dates, and booked properties. However, no passwords or financial information were compromised according to officials at Hostelworld.\nThe platform notified impacted users via emails sent yesterday and reported the matter to Ireland's Data Protection Commission. Additional security measures are being implemented by the firm in response to this event.\n\nSince December 12, suspicious WhatsApp messages have been circulating among travelers, prompting concerns over potential phishing attacks. These messages purportedly contained trip confirmation details and asked recipients to click on links for further verification of their bookings – a tactic often used by scammers aiming to steal payment card data.",
+        "verificationNotes": "The news is based directly from BleepingComputer with additional context provided through notifications published online by security researcher Joshua Rogers as well as several users on Reddit.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797435005488-1",
       "title": "US Commerce Secretary Howard Lutnick Faces Senate Hearing Amid Nvidia Scandal",
