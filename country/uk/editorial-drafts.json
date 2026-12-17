@@ -1,7 +1,7 @@
 {
   "country": "United Kingdom",
   "countryCode": "GB",
-  "updated": "2026-12-17T01:03:37.453Z",
+  "updated": "2026-12-17T01:13:28.386Z",
   "items": [
     {
       "id": "uk-6a5f8702",
@@ -1082,6 +1082,48 @@
       "image": "",
       "imageUrl": "",
       "publishAt": "2026-12-17T01:06:23.650307+00:00"
+    },
+    {
+      "id": "uk-62c8c9c4",
+      "title": "Tesla's Assisted Driving System Wins EU Approval, Boosting UK Release Hopes",
+      "originalTitle": "Tesla's self-driving system approved for whole of EU",
+      "summary": "Tesla's controversial assisted driving software has gained approval across the European Union, with the company noting the development as a positive step towards a future UK release, despite safety warnings from campaigners.",
+      "articleBody": "Tesla's assisted driving system has secured approval from European Union governments, permitting the technology to roll out across the entire trading bloc. Known as Full Self Driving Supervised in the United States, the software has been rebranded as Tesla Assisted Driving within Europe following concerns raised by German authorities over potentially misleading terminology.\n\nThe system enables vehicles to independently steer, accelerate, and brake while requiring motorists to remain alert and prepared to take control, though drivers do not need to hold the steering wheel. Previously cleared in 12 European nations including the Netherlands, Belgium, and Italy, the expansion follows support from countries like France, which backed the decision after securing technical adjustments to align with European regulations.\n\nResponding to the bloc-wide clearance, Tesla stated that while there is no official announcement regarding a launch date in the United Kingdom, the company views the EU approval as a positive step towards a eventual UK release.\n\nHowever, the rollout has drawn sharp criticism from safety advocates. The European Transport Safety Council (ETSC) voiced serious concerns, arguing that road users across Europe are being opted into an unchosen experiment. ETSC automation specialist Frank Mütze pointed out a lack of independent evidence proving that hands-free systems enhance safety, noting that humans struggle to supervise automated technology attentively over extended periods. Campaigners also highlighted prior testing issues in Belgium, where vehicles utilizing the software reportedly exceeded speed limits and attempted illegal overtaking maneuvers near cyclists. In light of these concerns, the ETSC has urged Dutch authorities to publish safety data and called for the creation of an EU-wide incident reporting framework.",
+      "content": "Tesla's assisted driving system has secured approval from European Union governments, permitting the technology to roll out across the entire trading bloc. Known as Full Self Driving Supervised in the United States, the software has been rebranded as Tesla Assisted Driving within Europe following concerns raised by German authorities over potentially misleading terminology.\n\nThe system enables vehicles to independently steer, accelerate, and brake while requiring motorists to remain alert and prepared to take control, though drivers do not need to hold the steering wheel. Previously cleared in 12 European nations including the Netherlands, Belgium, and Italy, the expansion follows support from countries like France, which backed the decision after securing technical adjustments to align with European regulations.\n\nResponding to the bloc-wide clearance, Tesla stated that while there is no official announcement regarding a launch date in the United Kingdom, the company views the EU approval as a positive step towards a eventual UK release.\n\nHowever, the rollout has drawn sharp criticism from safety advocates. The European Transport Safety Council (ETSC) voiced serious concerns, arguing that road users across Europe are being opted into an unchosen experiment. ETSC automation specialist Frank Mütze pointed out a lack of independent evidence proving that hands-free systems enhance safety, noting that humans struggle to supervise automated technology attentively over extended periods. Campaigners also highlighted prior testing issues in Belgium, where vehicles utilizing the software reportedly exceeded speed limits and attempted illegal overtaking maneuvers near cyclists. In light of these concerns, the ETSC has urged Dutch authorities to publish safety data and called for the creation of an EU-wide incident reporting framework.",
+      "category": "Technology",
+      "source": "bbc.co.uk",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "selectedUrl": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "language": "en",
+      "publishedAt": "2026-12-15T14:06:38.000Z",
+      "generatedAt": "2026-12-17T01:13:26.997Z",
+      "createdAt": "2026-12-17T01:13:28.386Z",
+      "updatedAt": "2026-12-17T01:13:28.386Z",
+      "generatedBy": "Gemini",
+      "aiModel": "gemini-3.5-flash-lite",
+      "finishReason": "stop",
+      "wordCount": 266,
+      "contentLength": 1855,
+      "researchValid": true,
+      "technologyRelevant": true,
+      "ukRelevant": true,
+      "duplicateChecked": true,
+      "sufficient": true,
+      "qualityPassed": true,
+      "qualityStatus": "passed",
+      "readyForEditorialReview": true,
+      "status": "draft",
+      "editorApproved": false,
+      "approvedAt": null,
+      "rejectedAt": null,
+      "published": false,
+      "telegramNotified": false,
+      "image": "",
+      "imageUrl": ""
     }
   ]
 }
