@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-17T00:54:55.125Z",
+  "updated": "2026-12-17T01:03:43.864Z",
   "items": [
+    {
+      "id": "n8n-1797469423864-0",
+      "title": "Hackers Exploit Critical Fortinet FortiWeb Flaw to Create Rogue Admin Accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-17T01:03:42.759Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Hackers Exploit Critical Fortinet FortiWeb Flaw to Create Rogue Admin Accounts",
+        "summary": "A critical vulnerability in Fortinet's FortiWeb has been exploited by hackers who can create backdoor administrator accounts, steal device configurations, and gain access to internal applications.",
+        "articleBody": "Security researchers at Lava Security have reported that a recently disclosed Fortinet FortiWeb authentication bypass flaw (CVE-2026-142383) is being actively used. The vulnerability allows remote unauthenticated attackers to execute any requests as an admin through specially crafted HTTP requests. This enables the creation of rogue admin accounts even after security updates are installed.\n\nFortinet patched this path traversal issue on December 9th but did not initially indicate active exploitation. However, starting from December 15th, Lava observed attacks against their deployed honeypot within two hours of its activation. These exploits led threat actors to gain access by stealing complete configuration backups containing sensitive information such as administrator password hashes and TLS private keys for websites protected by FortiWeb appliances.\n\nThe attack demonstrated how persistent access could be maintained post-patch installation due to unremoved backdoor accounts created during initial compromise. To mitigate risks, administrators should restrict management interface access and review devices for unauthorized admin accounts after updates are applied.",
+        "verificationNotes": "Information is based on a detailed report from security researchers at Lava Security who observed active exploitation attempts against a honeypot deployed around December 15th.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797468895125-1",
       "title": "New Linux Kernel Flaw (Dirty Wrap) Lets Unprivileged Users Gain Root Access",
