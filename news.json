@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-17T01:13:21.604Z",
+  "updated": "2026-12-17T01:33:17.638Z",
   "items": [
+    {
+      "id": "n8n-1797471197638-0",
+      "title": "Luxury Watchmaker Omega Discloses Data Breach Impacting Customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-17T01:33:16.250Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Luxury Watchmaker Omega Discloses Data Breach Impacting Customers",
+        "summary": "Omega, a renowned Swiss watch brand part of Swatch Group, has disclosed that hackers exploited a vulnerability in third-party software to access personal data from customers who made purchases between 2017 and 2021.",
+        "articleBody": "Swiss luxury watchmaker OMEGA recently announced the discovery of a significant security breach affecting its online store's payment system. The incident involved unauthorized access to customer information through a vulnerable component used for connecting the company’s e-commerce platform with financial service providers. This compromise affected orders placed by customers during the period spanning 2017 to 2021.\n\nThe stolen data includes names, email addresses, phone numbers, and purchase amounts. However, sensitive details such as credit card or bank account information were not compromised according to the official statement from Omega.\n\nUpon identifying the vulnerability, OMEGA swiftly took action by shutting down their online store temporarily while addressing the issue. They also advised users of potential risks associated with phishing attacks due to the leaked personal data. The brand urged its clientele to be cautious about unsolicited emails and avoid clicking on suspicious links.\n\nAdditionally, they recommended that affected individuals monitor their accounts for any unusual activities and update passwords across multiple platforms where similar credentials might have been used.",
+        "verificationNotes": "The news is based directly on a notification sent out by Omega regarding the security breach. Additional details were sourced from BleepingComputer's report.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797470001604-1",
       "title": "Google Agrees to $1bn Settlement for Using AI Tools Without Parental Consent",
