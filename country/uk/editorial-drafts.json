@@ -944,15 +944,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-17T01:06:23.650307+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-17T01:14:45.693895+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/cfe55977fba444c1d868eced.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-17T01:06:23.650307+00:00"
+      "publishAt": "2026-12-17T01:06:23.650307+00:00",
+      "slug": "sainsbury-s-confirms-data-breach-affecting-food-to-order-platform-ahea-cfe55977fba4"
     },
     {
       "id": "uk-c74a5412",
@@ -987,15 +988,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-17T01:06:23.650307+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-17T01:14:45.693895+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/5e992737d77a5af3c7f94b31.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-17T01:06:23.650307+00:00"
+      "publishAt": "2026-12-17T01:06:23.650307+00:00",
+      "slug": "bt-finalises-talktalk-acquisition-after-securing-uk-government-approva-5e992737d77a"
     },
     {
       "id": "uk-d9b186ce",
@@ -1030,15 +1032,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-17T01:06:23.650307+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-17T01:14:45.693895+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/50e5768975dab3a76b96c00a.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-17T01:06:23.650307+00:00"
+      "publishAt": "2026-12-17T01:06:23.650307+00:00",
+      "slug": "yesim-expands-international-esim-service-with-uk-virtual-numbers-and-g-50e5768975da"
     },
     {
       "id": "uk-d3c5189e",
@@ -1073,15 +1076,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-17T01:06:23.650307+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-17T01:14:45.693895+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/545646efc1757f9fdfeab620.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-17T01:06:23.650307+00:00"
+      "publishAt": "2026-12-17T01:06:23.650307+00:00",
+      "slug": "new-british-sign-language-vocabulary-launched-for-artificial-intellige-545646efc175"
     },
     {
       "id": "uk-62c8c9c4",
