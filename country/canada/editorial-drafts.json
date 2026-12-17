@@ -544,13 +544,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-b9bb97d7c5f7ebf7",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     },
     {
       "creator": "Jesse Cole",
@@ -605,13 +605,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-d314c813c8b34925",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     },
     {
       "creator": "Sarah Rieger",
@@ -662,13 +662,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-f877992ddbb11d2d",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     },
     {
       "creator": "Matthew Mountjoy",
@@ -722,13 +722,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-fd0f69c38830072f",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     },
     {
       "creator": "Techcouver Newsdesk",
@@ -778,13 +778,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-3c8861c167cbdce3",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     },
     {
       "creator": "Jesse Cole",
@@ -840,13 +840,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-1cd4bb79351ab66b",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     },
     {
       "creator": "Josh Scott",
@@ -902,13 +902,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-caf7654c301ea024",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     },
     {
       "creator": "Irish Mae Silvestre",
@@ -962,13 +962,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-eb928db67dd79918",
       "createdAt": "2026-12-17T00:55:20.921Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-17T01:05:07.000486+00:00",
+      "publishAt": "2026-12-17T01:05:07.000486+00:00"
     }
   ],
   "updated": "2026-12-17T00:55:20.921Z",
