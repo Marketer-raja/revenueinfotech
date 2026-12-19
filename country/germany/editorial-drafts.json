@@ -4377,7 +4377,7 @@
       ],
       "research": "Die mindestens seit Kalenderwoche 48 andauernde Störung beim ÖPNV-Fahrkartendienstleister Handyticket.de ist teilweise behoben – zumindest in der von der Betreiberfirma Init Cloud Solutions (vormals HanseCom) selbst angebotenen Deutschlandticket-App. Weitere zentrale Services, darunter die Nutzung des Dienstes in Angeboten von Verkehrsbetrieben (worüber Ticketverkäufe abgewickelt werden) mit Ausnahme der App „Mainzer Mobilität“, sind weiterhin nicht verfügbar. Auch die einzeln angebotene Handyticket-Deutschland-App kann nicht verwendet werden. Zudem liegen nach wie vor keine Informationen vor, ob bei den offiziell als „IT-Sicherheitsvorfall“ titulierten schwerwiegenden technischen Problemen Daten von Nutzern abgeflossen sind. Meldungen an Kunden dazu erfolgten bislang nicht, es gab überhaupt keine direkte Kommunikation. Allein Personen, die das Deutschlandticket zwischenzeitlich frustriert über den jeweiligen Verkehrsanbieter gekündigt hatten, erhielten verspätet eine Bestätigung von der Adresse „noreply@deutschlandticket.app“. Was bei Handyticket.de jetzt wieder geht Nachdem die Handyticket.de-Website über Wochen unerreichbar blieb, was auch einen Login innerhalb der Deutschlandticket-App verunmöglichte, ist diese jetzt wieder online. Ein Ticketkauf ist jedoch weder über die App des Anbieters selbst noch über die Einbindung bei ÖPNV-Anbieter-Apps, die Handyticket.de nutzen, möglich. In einer „FAQ zur Störung“ heißt es dazu, es liege „leider eine Störung“ vor, ohne dass nähere Angaben gemacht werden. „Wir bedauern die aktuellen Einschränkungen sehr und tun alles dafür Notwendige, damit du die HandyTicket Deutschland App schnellstmöglich wieder uneingeschränkt nutzen kannst“, heißt es nur. In der Handyticket.de-App lassen sich auch keine gekauften Fahrkarten anzeigen, darunter das Deutschlandticket, so Init Cloud Solutions. Viele Verkehrsanbieter hatten deshalb Anfang Dezember Deutschlandtickets per PDF an ihre Kunden verschickt, damit sich diese bei Kontrollen ausweisen konnten. Die PDFs sind zumindest für Kunden der Deutschlandticket-App, über die Init Cloud Solutions Deutschlandtickets diverser Verkehrsbetriebe verkauft, nicht mehr notwendig. Dort ist das Einloggen wieder möglich, zudem auch die Anzeige des Tickets sowie die Änderung von Daten inklusive Zahlungsmitteln. Auch eine Hinterlegung in der Apple Wallet war am Freitag durchführbar. Die Features wurden im Laufe des Tages wieder freigeschaltet, nachdem es zunächst geheißen hatte, die Funktionen seien derzeit nicht verfügbar – siehe Screenshot. Wer das Deutschlandticket in der Handyticket.de-App gekauft hat, soll übergangsweise die Deutschlandticket-App nutzen können, um an seine Daten zu gelangen. Damit können jedoch keine Einzelfahrscheine gekauft werden. Kündigen: Besser direkt Wer nach dem langen Ausfall mit spartanischer Informationspolitik nicht weiter Kunde bei der Deutschlandticket-App sein möchte, kann das Ticket dort nun auch wieder direkt kündigen – zumindest konnten wir eine vorgemerkte Kündigung dort einsehen. Wichtig zu wissen ist, dass man stets Kunde des jeweiligen ÖPNV-Anbieters ist, den man beim Erwerb des Tickets gewählt hat. Bestenfalls kündigt man also bei diesem direkt. Das Deutschlandticket wird von vielen unterschiedlichen Verkehrsbetrieben offeriert, die auch nicht von dem aktuellen Handyticket.de-Ausfall betroffen waren. Der Hamburger Verkehrsverbund HVV bietet beispielsweise auch Unterstützung für die Apple Wallet an, was die Deutschlandticket-App von Init Cloud Solutions anfangs über Jahre nicht beherrschte. Den verwendeten Verkehrsbetrieb findet man nun wieder in der Deutschlandticket-App, alternativ sollte man von diesem sein Deutschlandticket als PDF erhalten haben. Die Dienste der Init Cloud Solutions werden unter anderem von MoBiel in Bielefeld, vom Berlin-Brandenburger Verkehrsverbund VBB und vielen weiteren deutschen Verkehrsbetrieben verwendet. All diese mussten und müssen sich Lösungen einfallen lassen. (bsc)",
       "researchAvailable": true,
-      "status": "draft",
+      "status": "scheduled",
       "wordCount": 289,
       "contentLength": 2042,
       "extractionValidated": true,
@@ -4386,11 +4386,13 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "sufficient": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-19T09:55:57.856Z"
+      "createdAt": "2026-12-19T09:55:57.856Z",
+      "approvedAt": "2026-12-19T10:47:01.216764+00:00",
+      "publishAt": "2026-12-19T10:47:01.216764+00:00"
     }
   ],
   "updated": "2026-12-19T09:55:57.856Z",
