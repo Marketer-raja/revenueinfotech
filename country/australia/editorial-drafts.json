@@ -414,9 +414,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvcG9saWN5L2FsYmFuZXNlLXRvLWNvbmZyb250LWFpLWxlYWRlcnMtb3Zlci1jeWJlci10aHJlYXRzLWF0LWcyMC1zdW1taXQv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-13T05:58:27.724Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-13T05:58:27.724Z",
+      "approvedAt": "2026-12-19T11:51:53.265889+00:00",
+      "publishAt": "2026-12-19T11:51:53.265889+00:00"
     },
     {
       "title": "Australian Cyber Leaders Urge Defensive AI Access Amid Surge in AI-Powered Threats",
