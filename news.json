@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-19T12:33:25.624Z",
+  "updated": "2026-12-19T16:13:33.554Z",
   "items": [
+    {
+      "id": "n8n-1797696813554-0",
+      "title": "GitHub Malware Campaign Targets Bug Reports with Tailored Fake Fixes",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-19T16:13:31.627Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "GitHub Malware Campaign Targets Bug Reports with Tailored Fake Fixes",
+        "summary": "Threat actors are using GitHub bug reports to push malware by responding with tailored fake fixes that trick users into running a PowerShell command.",
+        "articleBody": "Threat actors have launched a sophisticated campaign targeting developers on GitHub, where they leave malicious comments in response to reported bugs. These comments appear across various repositories and claim to offer solutions for the same issues mentioned in original bug reports. The responses are highly personalized, often written within minutes of the initial report being posted. Each comment directs users to run a PowerShell command that fetches and executes malware from an unknown domain. This tactic has been observed in projects such as OpenAI's Codex, Anthropic's Claude Code, Bambu Studio, v2rayN, and Audacity.\n\nResearchers identified 50 malicious comments from around 36 accounts affecting at least 45 different repositories. Some developers who ran these commands have seen their reported bugs seemingly resolved after restarting software or devices. However, this resolution is illusory; the actual result is device compromise through execution of potentially harmful code. The tactics used are not limited to AI tools but extend to other applications like a 3D printing slicer (Bambu Studio) and an audio editor (Audacity). GitHub has previously faced similar issues with malware hosted in bug reports.",
+        "verificationNotes": "The information provided by BleepingComputer was comprehensive and included specific examples from various projects affected. It also detailed how these fake fixes operate and their potential impact on users.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797683605624-0",
       "title": "Barracuda Releases Patches to Address Critical Email Security Gateway Vulnerability",
