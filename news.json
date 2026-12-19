@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-19T08:53:22.121Z",
+  "updated": "2026-12-19T09:03:17.125Z",
   "items": [
+    {
+      "id": "n8n-1797670997125-0",
+      "title": "Critical Flaws in LiteLLM Proxy Could Grant Full Admin Access",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-19T09:03:14.529Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical Flaws in LiteLLM Proxy Could Grant Full Admin Access",
+        "summary": "Security advisories from the maintainers of LiteLLM reveal critical vulnerabilities that could allow unauthorized users with any valid key to gain full administrative control over the gateway. These flaws affect various versions of LiteLLM, an open-source AI gateway used by companies for managing their applications' interactions with AI model providers.",
+        "articleBody": "The project's maintainers have disclosed several security issues affecting LiteLLM, a popular open-source AI gateway designed to sit between company applications and AI models provided by third parties. The latest set of five security advisories highlight significant risks ranging from unauthenticated access without keys on older versions to more complex paths involving credential exposure and spend forgery.\n\nTwo of these advisories are rated critical at 9.9 and 9.8 out of 10. They detail vulnerabilities that could enable full administrative control over the proxy if exploited. One path required no key for an attacker to gain direct API keys through virtual keys issued by the gateway itself. Another involved crafting specific requests that allowed unauthorized users with any valid key to escalate their privileges, ultimately gaining admin-level access via custom_code guardrails.\n\nOther high-risk issues include flaws in how LiteLLM handles request bodies and spends logs, which can be manipulated to forge costs or bypass budget constraints set on proxies. Additionally, there is a concern related to Model Context Protocol (MCP) servers where untrusted endpoints might expose sensitive information about cloud credentials when not properly configured.",
+        "verificationNotes": "The news article was based directly on provided evidence from the source content without adding unsupported details.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797670402121-2",
       "title": "AI Chatbots: Your Frontline but Also Your Biggest Risk",
