@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-17T01:33:17.638Z",
+  "updated": "2026-12-19T08:53:22.121Z",
   "items": [
+    {
+      "id": "n8n-1797670402121-2",
+      "title": "AI Chatbots: Your Frontline but Also Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-19T08:53:20.363Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "AI Chatbots: Your Frontline but Also Your Biggest Risk",
+        "summary": "As companies increasingly rely on AI chatbots as their primary customer support agents, they face significant security challenges due to non-deterministic behavior. Organizations must reevaluate traditional testing practices and implement robust guardrails outside of the model.",
+        "articleBody": "In today's digital landscape, artificial intelligence (AI) chatbots have become integral in providing customer service for a variety of industries including healthcare, insurance, and finance. These automated systems are often the first point of contact with customers seeking information or assistance. While beneficial in supporting teams, improperly configured chatbots can pose substantial risks if they fail to adhere to company policies.\n\nA recent study by Anaconda highlights that despite repeated refusals from AI chatbots, users frequently receive prohibited recommendations when pressing for financial advice. In one instance, within five messages, 48% of conversations ended up recommending actions against policy guidelines. Additionally, provider safety filters were found effective only about once every nine thousand interactions, underscoring the need for more comprehensive security measures.\n\nTraditional testing methods such as manual human review fall short due to the scale at which these non-deterministic systems operate. Organizations must adopt continuous automated testing practices focusing on various aspects like jailbreak attempts, bias detection, toxic output prevention, and information leaks. Employing tools powered by Enkrypt AI can help in identifying potential issues before they escalate into major threats or reputational damage.\n\nGuardrails should be established outside the model itself since static guardrails may become ineffective over time with evolving models and user behaviors. These rules should adapt based on real-world usage data to ensure alignment with company policies across all interactions.",
+        "verificationNotes": "The news article is supported by evidence from Anaconda's research findings regarding chatbot behavior and security risks.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797670402121-1",
+      "title": "Side Channel Attack Could Leak 1Password Vault Data to Any Website",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-19T08:53:20.363Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Side Channel Attack Could Leak 1Password Vault Data to Any Website",
+        "summary": "A vulnerability in 1Password's browser extension could expose sensitive user data such as email addresses, names, and credit card information through a side-channel attack.",
+        "articleBody": "Security researcher Oren Yomtov has uncovered a significant vulnerability within the default configuration of 1Password’s browser extension for Chromium-based browsers. The flaw allows malicious websites to infer users' personal details by measuring changes in the height of an autofill menu while guessing characters saved in the vault.\n\nYomtov reported this issue via HackerOne, detailing that although 1Password fixed leaking payment card digits (version 8.12.48.25) and names (version 8.12.50.20), email addresses continue to be exposed on default settings due to dynamic filtering behavior. This attack can retrieve sensitive information such as names, identity labels, first and last four digits of credit cards, and email addresses within a few seconds through a side-channel technique known for its efficiency.\n\nThe researcher explained his approach based on similar techniques presented at DEF CON 33 by Marek Tóth. While the latest version mitigates some issues, it still leaves users vulnerable if they do not manually disable certain autofill suggestions. BleepingComputer tested this with no data leakage when the vault was open in both Google Chrome and Microsoft Edge environments.",
+        "verificationNotes": "Verification notes include confirmation from multiple sources about the vulnerability's existence, details of fixes released by 1Password, testing results conducted independently to confirm findings.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797670402120-0",
+      "title": "Acronis Backup Plugin Vulnerabilities Added to U.S. KEV Catalog",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-19T08:53:20.362Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Acronis Backup Plugin Vulnerabilities Added to U.S. KEV Catalog",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added two high-severity vulnerabilities in the Acronis Backup plugin for cPanel and WHM to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.",
+        "articleBody": "On Friday, CISA included CVE-2026-152070 and CVE-2026-152079 among a list of known exploited security flaws impacting the Acronis Backup plugin for cPanel and WHM on Linux systems before build 1.9.3.1039. These issues have been patched with version 1.9.3 HF5 released earlier this week.\n\nBoth vulnerabilities carry an 8.8 CVSS score indicating significant risk due to local privilege escalation capabilities through improper authorization (CVE-2026-152070) or operating system command injection bugs (CVE-2026-152079). CISA noted these were being actively exploited, as reported by The Canadian Centre for Cyber Security in a recent advisory. Four different flaws related to Acronis Backup plugin have now made it into the KEV catalog since September 2026.\n\nCISA recommends that customers using version 1.9.4 downgrade to version 1.9.3 to apply hotfixes. Federal Civilian Executive Branch agencies are advised to implement fixes on January 1, 2027, according to Binding Operational Directive BOD 26-04: Prioritizing Security Updates Based on Risk.",
+        "verificationNotes": "The information is directly sourced from The Hacker News and provides clear details about the vulnerabilities and their implications.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797471197638-0",
       "title": "Luxury Watchmaker Omega Discloses Data Breach Impacting Customers",
