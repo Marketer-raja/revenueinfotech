@@ -414,11 +414,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvcG9saWN5L2FsYmFuZXNlLXRvLWNvbmZyb250LWFpLWxlYWRlcnMtb3Zlci1jeWJlci10aHJlYXRzLWF0LWcyMC1zdW1taXQv",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2026-12-13T05:58:27.724Z",
       "approvedAt": "2026-12-19T11:51:53.265889+00:00",
-      "publishAt": "2026-12-19T11:51:53.265889+00:00"
+      "publishAt": "2026-12-19T11:51:53.265889+00:00",
+      "published": "2026-12-19T11:51:55.818920+00:00",
+      "slug": "albanese-demands-ai-giants-help-combat-cyber-threats-at-g20-summit-20208da19c36",
+      "image": "https://revenueinfotech.com/country/australia/images/20208da19c3600496a758cb8.svg"
     },
     {
       "title": "Australian Cyber Leaders Urge Defensive AI Access Amid Surge in AI-Powered Threats",
