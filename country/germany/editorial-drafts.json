@@ -4423,14 +4423,14 @@
       ],
       "research": "Elektromobilitätsgesetz: Bundesrat gibt grünes Licht für Sonderrechte von E-Autos Die Bundesregierung baut die Vorteile für Fahrer von Elektroautos aus. Grundlage sind Änderungen am Elektromobilitätsgesetz, dessen Novelle auf den Weg gebracht wurde. Die (befristeten) Regelungen aus 2015 werden in dieser verlängert und erweitert. Jetzt hat auch der Bundesrat zugestimmt. Damit ist der Weg frei für ein paar Privilegien im Alltag. Ob und wie sie vor Ort tatsächlich kommen, hängt allerdings von den Kommunen ab. Die Anreize sollen die monetäre E-Auto-Förderung ergänzen und die Attraktivität der Elektromobilität weiter steigern. Konkret geht es um drei Punkte. E-Autos sollen Busspuren nutzen dürfen. Dazu kommt kostenloses Parken an Ladestationen. Außerdem ist kostenloses Anwohnerparken für Elektrofahrzeuge möglich. Laut Bundesregierung stellen die Änderungen sicher, dass Kommunen ihren E-Auto-Nutzern diese Vorteile anbieten können. Eine bundesweite Pflicht ist das wohl nicht. Es geht eher um einen rechtlichen Rahmen, den Städte und Gemeinden nach eigenem Ermessen ausfüllen. Diese Antriebe fallen unter die Regelung Bei den berechtigten Fahrzeugtypen bleibt der Kreis wie gehabt. Profitieren können: - Reine Batterie-Elektrofahrzeuge (BEV) - Plug-in-Hybride - Fahrzeuge mit Range Extender - Brennstoffzellenfahrzeuge mit Wasserstoffantrieb Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
       "researchAvailable": true,
-      "status": "scheduled",
+      "status": "published",
       "wordCount": 230,
       "contentLength": 1639,
       "extractionValidated": true,
       "articleBody": "The German Federal Council (Bundesrat) has given its approval to a revised Elektromobilitätsgesetz that broadens the range of privileges available to electric vehicle (EV) drivers. The amendments build on the 2015 temporary regulations and extend them, giving the law a longer shelf‑life and adding new benefits.\n\nUnder the new framework, electric cars—including battery‑electric vehicles (BEV), plug‑in hybrids, range‑extended vehicles, and hydrogen fuel‑cell cars—will be permitted to use bus lanes. In addition, the law introduces free parking at charging stations and the possibility of free resident parking for EVs. These measures are designed to complement monetary subsidies and increase the overall attractiveness of electric mobility.\n\nThe Bundesrat’s approval does not create a nationwide mandate; instead, it establishes a legal foundation that municipalities can adapt to their local needs. Local authorities will decide how to apply the incentives, ensuring flexibility while maintaining a consistent national standard.\n\nThe policy shift reflects the German government’s commitment to accelerating the transition to sustainable transport. By easing everyday traffic constraints and reducing parking costs, the amendments aim to make electric vehicles more convenient and appealing to a broader segment of the population.\n\nThe changes are expected to be rolled out in the coming months, with local governments preparing implementation plans. The government has emphasized that the new provisions will support the broader goal of reducing emissions and fostering a greener, more efficient transportation network across Germany.",
       "category": "Enterprise Technology",
       "author": "RevenueInfoTech Editorial Desk",
-      "image": "https://revenueinfotech.com/logo/logo.png",
+      "image": "https://revenueinfotech.com/country/germany/images/8fd3e6bc353d40350bf0b582.svg",
       "section": "latest",
       "editorApproved": true,
       "sufficient": true,
@@ -4438,7 +4438,9 @@
       "aiModel": "openai/gpt-oss-20b",
       "createdAt": "2026-12-19T10:55:58.483Z",
       "approvedAt": "2026-12-19T10:56:58.841969+00:00",
-      "publishAt": "2026-12-19T10:56:58.841969+00:00"
+      "publishAt": "2026-12-19T10:56:58.841969+00:00",
+      "published": "2026-12-19T10:58:58.035097+00:00",
+      "slug": "german-federal-council-approves-new-incentives-for-electric-vehicles-8fd3e6bc353d"
     }
   ],
   "updated": "2026-12-19T10:55:58.483Z",
