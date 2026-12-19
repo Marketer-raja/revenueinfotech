@@ -1560,15 +1560,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-19T11:52:26.603534+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-19T11:58:38.135118+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/9a83adf2e6c918b591b85e7c.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-19T11:52:26.603534+00:00"
+      "publishAt": "2026-12-19T11:52:26.603534+00:00",
+      "slug": "home-office-accused-of-using-children-s-images-without-consent-for-ai-9a83adf2e6c9"
     },
     {
       "id": "uk-e6a723b7",
@@ -1603,15 +1604,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-19T11:52:26.603534+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-19T11:58:38.135118+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/078e7630a0d02156d624148f.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-19T11:52:26.603534+00:00"
+      "publishAt": "2026-12-19T11:52:26.603534+00:00",
+      "slug": "bitdefender-uncovers-pendlock-rust-backdoor-targeting-uk-organisations-078e7630a0d0"
     },
     {
       "id": "uk-5a549b26",
@@ -1646,15 +1648,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-19T11:52:26.603534+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-19T11:58:38.135118+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/351c2b7cc8a375a70a1119ad.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-19T11:52:26.603534+00:00"
+      "publishAt": "2026-12-19T11:52:26.603534+00:00",
+      "slug": "amazon-faces-pressure-to-disclose-details-on-ai-tool-used-to-monitor-u-351c2b7cc8a3"
     },
     {
       "id": "uk-f5f42f91",
@@ -1689,15 +1692,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-19T11:52:26.603534+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-19T11:58:38.135118+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/352a1025d9b30f3881e9023c.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-19T11:52:26.603534+00:00"
+      "publishAt": "2026-12-19T11:52:26.603534+00:00",
+      "slug": "uk-must-improve-strategic-planning-to-tackle-evolving-ransomware-threa-352a1025d9b3"
     },
     {
       "id": "uk-63e8db71",
@@ -1732,15 +1736,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-19T11:52:26.603534+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-19T11:58:38.135118+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/b71bea18ea33c609b07e6a2d.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-19T11:52:26.603534+00:00"
+      "publishAt": "2026-12-19T11:52:26.603534+00:00",
+      "slug": "government-digital-service-explores-ukgear-to-improve-public-sector-te-b71bea18ea33"
     },
     {
       "id": "uk-ab49afc8",
@@ -1775,15 +1780,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-19T11:52:26.603534+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-19T11:58:38.135118+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/b3b97ac3473883abf7fcf5d9.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-19T11:52:26.603534+00:00"
+      "publishAt": "2026-12-19T11:52:26.603534+00:00",
+      "slug": "meta-s-ai-book-scanning-plans-draw-sharp-criticism-from-uk-book-trade-b3b97ac34738"
     },
     {
       "id": "uk-483b1708",
@@ -1818,15 +1824,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-19T11:52:26.603534+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-19T11:58:38.135118+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/89b936b119b2182308ba4bd3.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-19T11:52:26.603534+00:00"
+      "publishAt": "2026-12-19T11:52:26.603534+00:00",
+      "slug": "ncsc-outlines-roadmap-to-help-uk-organisations-transition-to-post-quan-89b936b119b2"
     }
   ]
 }
