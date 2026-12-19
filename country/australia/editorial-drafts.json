@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9mb3VyLXVzLXN0YXRlcy1zdWUtdGVjaC1naWFudHMtb3Zlci1zYWZldHktb2YtYWR2YW5jZWQtYWktbW9kZWxzLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.236Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.236Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "Australian Mid-Market IT Leaders Urged to Address Capacity Gaps Before AI Adoption",
@@ -72,9 +74,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuaXRuZXdzLmNvbS5hdS9mZWF0dXJlL3RoZS1taWQtbWFya2V0LW5lZWRzLWNhcGFjaXR5LXRvLWNoYW5nZS02MzExMDI",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.236Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.236Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "Fujitsu's Uvance Wayfinders Focuses on Quantum and Cyber Readiness in Australia",
@@ -110,9 +114,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNjE0ODYvbWF0LWZyYW5rbGluLXRvLXF1YWxpZnktcXVhbnR1bS13aXRoLXV2YW5jZS13YXlmaW5lcnMtbG9jYWwtY2hhcHRlci5odG1s",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.235Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.235Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "NSW and ACT Police Take Online Reporting Services Offline Amid Cyber Incident Wave",
@@ -148,9 +154,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuaXRuZXdzLmNvbS5hdS9uZXdzL25zdy1hY3QtcG9saWNlLXRha2Utb25saW5lLXJlcG9ydGluZy1zZXJ2aWNlcy1vZmZsaW5lLTYzMTE3Mg",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.234Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.234Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "Visa Trust Index Reveals Australian Consumer Hesitancy and #1 Ranking in AI Payments",
@@ -186,9 +194,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2d1ZXN0LWFydGljbGVzL2d1ZXN0LXJlc2VhcmNoL25ldy12aXNhLXJlc2VhcmNoLXJlaW5mb3JjZXMtdGhhdC10cnVzdC13aWxsLWFjY2VsZXJhdGUtdGhlLXBhdGgtdG8tYWdlbnRpYy1jb21tZXJjZQ",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.234Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.234Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "New Relic Announces First Australian Data Centre Hosted on AWS for 2027",
@@ -224,9 +234,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNjIxMTIvbmV3LXJlbGljLXBsYW5zLWF1c3RyYWxpYW4tZGF0YS1jZW50cmUtaG9zdGVkLW9uLWF3cy5odG1s",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.234Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.234Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "Omdia Analyst Outlines AI and Marketplace Shifts for Australian Tech Partners",
@@ -262,9 +274,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNjIwODAvb21kaWFzLWpheS1tY2JhaW4tb24tMjAyNy1zaGlmdGluZy1mb3VuZGF0aW9ucy1vZi10aGUtdHJhZGl0aW9uYWwtY2hhbm5lbC5odG1s",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.234Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.234Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "HP Rolls Out Agentic AI Tool Nexus in Australian Beta as Part of Major Channel Strategy Shift",
@@ -300,9 +314,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNjAxOTYvaHAtcHVzaGVzLWFwYWMtcGFydG5lcnMtYmV5b25kLWhhcmR3YXJlLXNhbGVzLWluLW1ham9yLWFpLXNoaWZ0Lmh0bWw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.234Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.234Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "FinTech Australia Shifts Flagship Intersekt Conference and Finnies Awards to the Gold Coast",
@@ -338,9 +354,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuc3RhcnR1cGRhaWx5Lm5ldC90b3BpYy9ldmVudHMvZmludGVjaC1hdXN0cmFsaWFzLWFubnVhbC1pbnRlcnNla3QtY29uZmVyZW5jZS1pcy1oZWFkaW5nLXRvLXRoZS1nb2xkLWNvYXN0LWFsb25nLXdpdGgtdGhlLWZpbm5pZXMtYXdhcmRzLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.234Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.234Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "Wavelink Expands Fortinet Ecosystem with ThreatSabre Distribution Deal",
@@ -376,9 +394,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNjIxMTQvd2F2ZWxpbmstYm9sc3RlcnMtZm9ydGluZXQtc3VwcG9ydC10aHJvdWdoLXRocmVhdHNhYnJlLWRpc3RpZS1kZWFsLmh0bWw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-17T00:53:24.233Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-17T00:53:24.233Z",
+      "approvedAt": "2026-12-19T11:55:55.118886+00:00",
+      "publishAt": "2026-12-19T11:55:55.118886+00:00"
     },
     {
       "title": "Albanese Demands AI Giants Help Combat Cyber Threats at G20 Summit",
