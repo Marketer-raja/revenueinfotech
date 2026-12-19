@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-19T09:13:27.513Z",
+  "updated": "2026-12-19T09:33:35.463Z",
   "items": [
+    {
+      "id": "n8n-1797672815463-0",
+      "title": "Mitel Confirms Exploitation of Eight Critical Vulnerabilities in MiCollab, MiVB SVI",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-19T09:33:33.579Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Mitel Confirms Exploitation of Eight Critical Vulnerabilities in MiCollab, MiVB SVI",
+        "summary": "Mitel has confirmed that threat actors are exploiting eight critical security flaws affecting its MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) products. The affected versions include MiCollab 10.3 and earlier, as well as MiVB SVI R2.1.0.9-5 or older.",
+        "articleBody": "On Thursday, Mitel announced the confirmation by threat actors of exploits targeting a total of ten vulnerabilities across their MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI). These issues were identified through internal testing and reports from external researchers before being publicly disclosed.\n\nThe most severe threats among these are CVE-2026-146888 and CVE-2026-155121, both rated with CVSS scores of 10.0 due to allowing unauthenticated attackers to execute arbitrary commands within the system context via command injection attacks on various components like NuPoint Unified Messaging (NPM) and Audio, Web & Video Conferencing (AWV).\n\nAdditionally, there is a high-risk vulnerability in MiCollab Client Service that permits authenticated users to upload malicious files leading to remote code execution (CVE-2026-146868). Other critical flaws include SQL injection vulnerabilities and privilege escalation issues.\n\nMitel has released patches for these versions:\n- For MiCollab: Update from version 10.3 or earlier to at least HF1 release of 10.3.0.105.\n- For MiVB SVI R2.1.0.9-5 and older updates are required to reach the latest patch level.",
+        "verificationNotes": "The information provided is directly sourced from Mitel's official announcement on their security bulletin, which details specific CVE identifiers along with CVSS scores and mitigation strategies.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797671607513-0",
       "title": "How to Prove Your AI Guardrails Stop Motivated Attacks",
