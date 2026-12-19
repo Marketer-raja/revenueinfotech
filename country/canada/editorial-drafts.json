@@ -1583,7 +1583,7 @@
       "researchSource": "full_article",
       "sufficient": true,
       "readyForAI": true,
-      "status": "draft",
+      "status": "scheduled",
       "researchedAt": "2026-12-19T12:09:20.730Z",
       "articleBody": "A recent study conducted by Virginia Tech Assistant Professor of Computer Science Shaddi Hasan has revealed that Starlink’s dynamic pricing system has increased service costs for most customers. Although the research primarily examines the United States, its findings are highly relevant to Canadians due to Starlink’s widespread adoption in rural areas and the Canadian government's ongoing engagement with the satellite internet provider.\n\nPerforming what is described as the first national census of Starlink residential broadband pricing, researchers analyzed plans and pricing data across more than 160,000 U.S. addresses between October and December 2026. Utilizing an affordability threshold set at two percent of a customer's monthly income, the study determined that Starlink was unaffordable for 27 million households as of December 1, an increase from 25.5 million households in October. \n\nThe research indicated that constrained pricing made the service unaffordable for 5.9 million households. While the exact reasons for these pricing constraints remain unclear, researchers suggest factors such as higher demand, limited satellite capacity, spectrum limitations, or ground station constraints could be responsible. Overall, the first-year cost of Starlink service rose for 35.6 million locations and decreased for just 3.6 million locations compared to October.\n\nKey drivers behind the increased costs include Starlink restricting access to its more affordable plans and implementing demand surcharges ranging from US$100 (approximately C$144) to US$1,500 (approximately C$2,162). While select regions near launch sites received discounts cutting plan costs by half—such as a SpaceX Neighbor discount—other neighborhoods faced severe restrictions, gaining access only to the expensive Max plan alongside additional demand surcharges. These heavy surcharges affected areas spanning eastern Texas, western North Carolina, parts of Florida, densely populated regions of Alaska, and Kentucky.\n\nResearchers noted limitations in their methodology, stating they could only evaluate prices available to new customers and were unable to track how pricing changes over time for existing subscribers.",
       "category": "Telecommunications",
@@ -1593,12 +1593,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-706f8134863d53c2",
       "createdAt": "2026-12-19T12:09:26.327Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T12:11:11.242251+00:00",
+      "publishAt": "2026-12-19T12:11:11.242251+00:00"
     }
   ],
   "updated": "2026-12-19T12:09:26.327Z",
