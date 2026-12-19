@@ -1038,13 +1038,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-fe6f700ce4c50f6a",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "toronto-fintech-beacon-clears-first-phase-in-bid-to-become-a-canadian-d2a84acb94a3",
+      "image": "https://revenueinfotech.com/country/canada/images/d2a84acb94a3bed7714ee5d0.svg"
     },
     {
       "creator": "Bradly Shankar",
@@ -1099,13 +1101,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-f625989a7ff86262",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "canadian-streaming-platforms-highlight-december-releases-across-crave-c0105f021996",
+      "image": "https://revenueinfotech.com/country/canada/images/c0105f02199613068c9b10be.svg"
     },
     {
       "creator": "Josh Scott",
@@ -1159,13 +1163,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-0ec829d5e21165e9",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "canadian-fields-medalist-jacob-tsimerman-s-ai-safety-institute-secures-27103d45249c",
+      "image": "https://revenueinfotech.com/country/canada/images/27103d45249c56f3897c9def.svg"
     },
     {
       "creator": "Natalia Buia",
@@ -1219,13 +1225,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-4262eb8e20e021b8",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "casper-endy-and-indigo-among-latest-canadian-companies-hit-by-data-bre-55491ea96e92",
+      "image": "https://revenueinfotech.com/country/canada/images/55491ea96e92dc197d604911.svg"
     },
     {
       "creator": "Madison McLauchlan",
@@ -1278,13 +1286,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-abc2caad9344a907",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "quebec-s-artificial-intelligence-portfolio-faces-uncertainty-following-35c9a6f13263",
+      "image": "https://revenueinfotech.com/country/canada/images/35c9a6f1326376fa4de3e0a9.svg"
     },
     {
       "creator": "Isabelle Kirkwood",
@@ -1336,13 +1346,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-51a22458e044651a",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "msi-canada-targets-high-cloud-costs-with-local-ai-hardware-solution-3beba2dc41e6",
+      "image": "https://revenueinfotech.com/country/canada/images/3beba2dc41e6e1d199d014b0.svg"
     },
     {
       "creator": "Jonathan Lamont",
@@ -1399,13 +1411,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-730946bdef81f3f3",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "mobilesyrup-review-highlights-2026-canadian-telecom-gaming-and-tech-mi-5ed5d9d97eaf",
+      "image": "https://revenueinfotech.com/country/canada/images/5ed5d9d97eaff452d8b99587.svg"
     },
     {
       "creator": "Techcouver Newsdesk",
@@ -1455,13 +1469,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-0fc10b36e1a9cd84",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "burnaby-founded-d-wave-secures-us-15-million-agreement-for-first-gate-c108bb63d064",
+      "image": "https://revenueinfotech.com/country/canada/images/c108bb63d0643c272a6267fe.svg"
     },
     {
       "creator": "itnerd",
@@ -1513,13 +1529,15 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-19T08:39:15.099511+00:00",
       "id": "ca-6ec091ffa46b45b9",
       "createdAt": "2026-12-19T08:35:38.755Z",
       "approvedAt": "2026-12-19T08:39:10.707314+00:00",
-      "publishAt": "2026-12-19T08:39:10.707314+00:00"
+      "publishAt": "2026-12-19T08:39:10.707314+00:00",
+      "slug": "canadian-government-issues-new-guidance-on-ai-powered-cyber-threats-an-7f440d7fad39",
+      "image": "https://revenueinfotech.com/country/canada/images/7f440d7fad395429b28d3d55.svg"
     }
   ],
   "updated": "2026-12-19T08:35:38.755Z",
