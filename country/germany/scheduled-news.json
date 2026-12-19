@@ -2,5 +2,50 @@
   "country": "Germany",
   "countryCode": "DE",
   "lastReleasedAt": "2026-12-19T09:27:03.274103+00:00",
-  "items": []
+  "items": [
+    {
+      "title": "Shelly Cloud Breach: German Smart‑Home Maker Urges Password Reset",
+      "link": "https://stadt-bremerhaven.de/shelly-unbefugter-zugriff-auf-die-cloud-passwort-sollte-geaendert-werden/",
+      "originalUrl": "https://stadt-bremerhaven.de/shelly-unbefugter-zugriff-auf-die-cloud-passwort-sollte-geaendert-werden/",
+      "summary": "German smart‑home manufacturer Shelly disclosed a security incident involving unauthorized access to its cloud infrastructure on December 17, 2026. The breach exposed account data, prompting the company to block access, revoke credentials, and require users to change passwords after a cloud update.",
+      "content": "Shelly: Unbefugter Zugriff auf die Cloud, Passwort sollte geändert werden Shelly hat einen Sicherheitsvorfall bei der eigenen Cloud öffentlich gemacht. Am 17. Dezember 2026 wurde ein unbefugter Zugriff auf Teile der IT-Infrastruktur der Shelly Cloud entdeckt, die Untersuchung läuft noch. Betroffen sind die Cloud, die Shelly Smart Control App und Geräte, die ihre Firmware-Updates über die Cloud beziehen. Welche Modelle und Firmware-Versionen konkret dranhängen, nennt Shelly nicht. Angeblich wurden Sicherungskopien der Kontodatenbank abgerufen. Darin stecken E-Mail-Adressen und die IP-Adressen von Shelly-Geräten. Immerhin: Schädliche Firmware im Update-System oder eine Sicherheitslücke in Geräte-Firmware oder Cloud hat Shelly nach eigenen Angaben nicht gefunden. Das Risiko liegt woanders. Angreifer könnten versuchen, Passwörter zu knacken (vor allem schwache oder mehrfach verwendete) oder Phishing-Mails verschicken. Passwort-Zwang nach dem Cloud-Update Nach dem Cloud-Update auf Version 4.1.15 werden Nutzer aufgefordert, ihr Passwort zu ändern. Dabei wird ein neuer API-Schlüssel erzeugt, und das hat einen ganz ungeilen Nebeneffekt: Bestehende Integrationen werden getrennt, darunter Amazon Alexa, Google Home und SmartThings. Wer die wieder nutzen will, verknüpft das Konto einfach neu. Nervig, aber kein Beinbruch. Shelly hat nach eigenen Angaben den Zugriff blockiert, betroffene Konten und Tools entfernt, offengelegte Zugangsdaten widerrufen und Sicherheitsschlüssel ersetzt. Firmware-Updates sind vorsorglich pausiert, bis das Update-System neu aufgebaut ist. Wer also gerade auf ein neues Firmware-Release wartet, muss sich gedulden. Shelly empfiehlt Folgendes: - Passwort in der App ändern, nicht über Links aus E-Mails - Gleiche Passwörter bei anderen Diensten ebenfalls ändern - Firmware nur über die offizielle App oder die Weboberfläche des Geräts installieren - Das Konto auf unbekannte Geräte, Szenen, geteilte Nutzer und Integrationen prüfen Shelly fragt nach eigenen Angaben nie per Mail nach Passwort oder Zahlungsdaten. Kommt also in den nächsten Tagen eine Mail im Shelly-Look, die genau das will, ab damit in den Papierkorb. - ... - 𝗟𝗲𝗶𝘀𝘁𝘂𝗻𝗴𝘀𝗺𝗲𝘀𝘀𝘂𝗻𝗴: Integrierter Energiemesser zur... - 𝗜𝗻𝘁𝗲𝗴𝗿𝗶𝗲𝗿𝘁𝗲 𝗦𝗶𝗰𝗵𝗲𝗿𝗵𝗲𝗶𝘁: Mehrfarbigen... - 𝟮-𝗞𝗮𝗻𝗮𝗹-𝗦𝗺𝗮𝗿𝘁-𝗦𝘁𝗲𝘂𝗲𝗿𝘂𝗻𝗴: Steuere zwei... - 𝗟𝗲𝗶𝘀𝘁𝘂𝗻𝗴𝘀𝗺𝗲𝘀𝘀𝘂𝗻𝗴: Überwache den EchtzeitStromverbrauch... - ... - 𝟭-𝗞𝗮𝗻𝗮𝗹-𝗦𝗺𝗮𝗿𝘁-𝗦𝘁𝗲𝘂𝗲𝗿𝘂𝗻𝗴: Unterstützt bis zu... - 𝗣𝗼𝘁𝗲𝗻𝘁𝗶𝗮𝗹𝗳𝗿𝗲𝗶𝗲 𝗞𝗼𝗻𝘁𝗮𝗸𝘁𝗲: Perfekt zur... - 𝗔𝗽𝗽- & 𝗦𝗽𝗿𝗮𝗰𝗵𝘀𝘁𝗲𝘂𝗲𝗿𝘂𝗻𝗴: Steuere Deine Geräte von... Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
+      "publishedAt": "2026-12-19T09:28:21.000Z",
+      "timestamp": 1797672501000,
+      "source": "stadt-bremerhaven.de",
+      "country": "Germany",
+      "countryCode": "DE",
+      "sourceLanguage": "de",
+      "language": "en",
+      "originalTitle": "Shelly: Unbefugter Zugriff auf die Cloud, Passwort sollte geändert werden",
+      "duplicateChecked": true,
+      "selectedUrl": "https://stadt-bremerhaven.de/shelly-unbefugter-zugriff-auf-die-cloud-passwort-sollte-geaendert-werden/",
+      "url": "https://stadt-bremerhaven.de/shelly-unbefugter-zugriff-auf-die-cloud-passwort-sollte-geaendert-werden/",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "title": "Shelly: Unbefugter Zugriff auf die Cloud, Passwort sollte geändert werden",
+          "url": "https://stadt-bremerhaven.de/shelly-unbefugter-zugriff-auf-die-cloud-passwort-sollte-geaendert-werden/",
+          "publishedAt": "2026-12-19T09:28:21.000Z"
+        }
+      ],
+      "research": "Shelly: Unbefugter Zugriff auf die Cloud, Passwort sollte geändert werden Shelly hat einen Sicherheitsvorfall bei der eigenen Cloud öffentlich gemacht. Am 17. Dezember 2026 wurde ein unbefugter Zugriff auf Teile der IT-Infrastruktur der Shelly Cloud entdeckt, die Untersuchung läuft noch. Betroffen sind die Cloud, die Shelly Smart Control App und Geräte, die ihre Firmware-Updates über die Cloud beziehen. Welche Modelle und Firmware-Versionen konkret dranhängen, nennt Shelly nicht. Angeblich wurden Sicherungskopien der Kontodatenbank abgerufen. Darin stecken E-Mail-Adressen und die IP-Adressen von Shelly-Geräten. Immerhin: Schädliche Firmware im Update-System oder eine Sicherheitslücke in Geräte-Firmware oder Cloud hat Shelly nach eigenen Angaben nicht gefunden. Das Risiko liegt woanders. Angreifer könnten versuchen, Passwörter zu knacken (vor allem schwache oder mehrfach verwendete) oder Phishing-Mails verschicken. Passwort-Zwang nach dem Cloud-Update Nach dem Cloud-Update auf Version 4.1.15 werden Nutzer aufgefordert, ihr Passwort zu ändern. Dabei wird ein neuer API-Schlüssel erzeugt, und das hat einen ganz ungeilen Nebeneffekt: Bestehende Integrationen werden getrennt, darunter Amazon Alexa, Google Home und SmartThings. Wer die wieder nutzen will, verknüpft das Konto einfach neu. Nervig, aber kein Beinbruch. Shelly hat nach eigenen Angaben den Zugriff blockiert, betroffene Konten und Tools entfernt, offengelegte Zugangsdaten widerrufen und Sicherheitsschlüssel ersetzt. Firmware-Updates sind vorsorglich pausiert, bis das Update-System neu aufgebaut ist. Wer also gerade auf ein neues Firmware-Release wartet, muss sich gedulden. Shelly empfiehlt Folgendes: - Passwort in der App ändern, nicht über Links aus E-Mails - Gleiche Passwörter bei anderen Diensten ebenfalls ändern - Firmware nur über die offizielle App oder die Weboberfläche des Geräts installieren - Das Konto auf unbekannte Geräte, Szenen, geteilte Nutzer und Integrationen prüfen Shelly fragt nach eigenen Angaben nie per Mail nach Passwort oder Zahlungsdaten. Kommt also in den nächsten Tagen eine Mail im Shelly-Look, die genau das will, ab damit in den Papierkorb. - ... - 𝗟𝗲𝗶𝘀𝘁𝘂𝗻𝗴𝘀𝗺𝗲𝘀𝘀𝘂𝗻𝗴: Integrierter Energiemesser zur... - 𝗜𝗻𝘁𝗲𝗴𝗿𝗶𝗲𝗿𝘁𝗲 𝗦𝗶𝗰𝗵𝗲𝗿𝗵𝗲𝗶𝘁: Mehrfarbigen... - 𝟮-𝗞𝗮𝗻𝗮𝗹-𝗦𝗺𝗮𝗿𝘁-𝗦𝘁𝗲𝘂𝗲𝗿𝘂𝗻𝗴: Steuere zwei... - 𝗟𝗲𝗶𝘀𝘁𝘂𝗻𝗴𝘀𝗺𝗲𝘀𝘀𝘂𝗻𝗴: Überwache den EchtzeitStromverbrauch... - ... - 𝟭-𝗞𝗮𝗻𝗮𝗹-𝗦𝗺𝗮𝗿𝘁-𝗦𝘁𝗲𝘂𝗲𝗿𝘂𝗻𝗴: Unterstützt bis zu... - 𝗣𝗼𝘁𝗲𝗻𝘁𝗶𝗮𝗹𝗳𝗿𝗲𝗶𝗲 𝗞𝗼𝗻𝘁𝗮𝗸𝘁𝗲: Perfekt zur... - 𝗔𝗽𝗽- & 𝗦𝗽𝗿𝗮𝗰𝗵𝘀𝘁𝗲𝘂𝗲𝗿𝘂𝗻𝗴: Steuere Deine Geräte von... Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
+      "researchAvailable": true,
+      "status": "scheduled",
+      "wordCount": 245,
+      "contentLength": 1673,
+      "extractionValidated": true,
+      "articleBody": "Shelly, a German‑based maker of smart‑home devices, publicly announced a security incident on December 17, 2026. An unauthorized party gained access to portions of the Shelly Cloud, the company’s cloud‑based infrastructure that powers the Shelly Smart Control app and firmware updates for its devices. While the exact models and firmware versions affected were not disclosed, the breach reportedly involved copies of the account database, which contained e‑mail addresses and IP addresses of Shelly devices.\n\nShelly confirmed that it had blocked the intrusion, removed affected accounts and tools, revoked exposed credentials, and replaced security keys. Firmware updates were temporarily paused until the update system could be rebuilt.\n\nIn response to the incident, Shelly released a new cloud update (version 4.1.15) that forces users to change their passwords. The update also generates a new API key, which disconnects existing integrations such as Amazon Alexa, Google Home and SmartThings. Users can re‑link their accounts to restore these services.\n\nThe company advised customers to:\n1. Change passwords within the Shelly app, not via e‑mail links.\n2. Update any identical passwords used on other services.\n3. Install firmware only through the official app or device web interface.\n4. Review account activity for unknown devices, scenes, shared users and integrations.\n\nShelly emphasized that it never requests passwords or payment details via e‑mail, and warned users to discard suspicious messages that mimic the company’s branding.\n\nThe incident underscores the importance of robust password hygiene and secure cloud practices for German‑based IoT manufacturers.",
+      "category": "Cybersecurity",
+      "author": "RevenueInfoTech Editorial Desk",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "section": "latest",
+      "editorApproved": true,
+      "sufficient": true,
+      "generatedBy": "Groq",
+      "aiModel": "openai/gpt-oss-20b",
+      "createdAt": "2026-12-19T09:36:19.876Z",
+      "approvedAt": "2026-12-19T09:37:00.723002+00:00",
+      "publishAt": "2026-12-19T09:37:00.723002+00:00"
+    }
+  ]
 }
