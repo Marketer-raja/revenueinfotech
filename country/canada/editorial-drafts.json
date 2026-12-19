@@ -1038,13 +1038,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-fe6f700ce4c50f6a",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "Bradly Shankar",
@@ -1099,13 +1099,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-f625989a7ff86262",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "Josh Scott",
@@ -1159,13 +1159,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-0ec829d5e21165e9",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "Natalia Buia",
@@ -1219,13 +1219,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-4262eb8e20e021b8",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "Madison McLauchlan",
@@ -1278,13 +1278,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-abc2caad9344a907",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "Isabelle Kirkwood",
@@ -1336,13 +1336,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-51a22458e044651a",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "Jonathan Lamont",
@@ -1399,13 +1399,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-730946bdef81f3f3",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "Techcouver Newsdesk",
@@ -1455,13 +1455,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-0fc10b36e1a9cd84",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     },
     {
       "creator": "itnerd",
@@ -1513,13 +1513,13 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "status": "draft",
-      "editorApproved": false,
+      "status": "scheduled",
+      "editorApproved": true,
       "published": false,
       "id": "ca-6ec091ffa46b45b9",
       "createdAt": "2026-12-19T08:35:38.755Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-19T08:39:10.707314+00:00",
+      "publishAt": "2026-12-19T08:39:10.707314+00:00"
     }
   ],
   "updated": "2026-12-19T08:35:38.755Z",
