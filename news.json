@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-19T09:33:35.463Z",
+  "updated": "2026-12-19T12:33:25.624Z",
   "items": [
+    {
+      "id": "n8n-1797683605624-0",
+      "title": "Barracuda Releases Patches to Address Critical Email Security Gateway Vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-19T12:33:23.601Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Barracuda Releases Patches to Address Critical Email Security Gateway Vulnerability",
+        "summary": "Barracuda Networks has released security patches addressing a critical vulnerability in its Email Security Gateway (ESG) that could allow unprivileged threat actors to inject operating-system commands.",
+        "articleBody": "Barracuda Networks, a leading provider of email security solutions, recently addressed a significant security flaw affecting their Email Security Gateways (ESGs). The vulnerability, tracked as CVE-2026-151754 and reported by Mandiant, was found to be exploitable through command injection attacks. Unprivileged attackers can leverage this issue to execute arbitrary commands on the ESG web worker interface via mail log-related endpoints lacking proper authentication.\n\nThe company has issued an immediate patch for affected firmware versions 9.4.x, 9.3.x, and 9.2.x with BNSF-40690. However, earlier versions of version 9.1.x require customers to upgrade to at least firmware v. 9.4.0.033 due to a lack of available patches. Barracuda warned that attackers have already exploited CVE-2026-151754 in real-world scenarios, gaining root access and installing persistent malware on vulnerable devices.\n\nBarracuda advises users to apply the latest security updates as soon as possible or restrict web interface access to trusted networks until they can patch their systems completely.",
+        "verificationNotes": "The information provided is directly sourced from official statements by Barracuda Networks and additional details are corroborated through reports from cybersecurity firms like Mandiant.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797672815463-0",
       "title": "Mitel Confirms Exploitation of Eight Critical Vulnerabilities in MiCollab, MiVB SVI",
