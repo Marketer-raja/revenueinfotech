@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-19T09:03:17.125Z",
+  "updated": "2026-12-19T09:13:27.513Z",
   "items": [
+    {
+      "id": "n8n-1797671607513-0",
+      "title": "How to Prove Your AI Guardrails Stop Motivated Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-19T09:13:25.937Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "How to Prove Your AI Guardrails Stop Motivated Attacks",
+        "summary": "AI applications are increasingly powerful but lack robust security testing practices compared to traditional systems like firewalls and EDRs. This article discusses why current methods fall short in validating AI security controls and introduces 'security control validation'—a method that tests these guards against real-world attacks.",
+        "articleBody": "In today's digital landscape, organizations rely heavily on artificial intelligence (AI) for various operations. However, the security measures around these applications have not yet reached the same rigorous standards as those applied to other technologies such as firewalls or email gateways. According to recent findings from The Hacker News, most teams test their AI configurations post-deployment without simulating realistic attack scenarios.\n\nThe issue lies in the fact that existing testing practices often fail to identify vulnerabilities that a motivated attacker might exploit. Functional quality assurance (QA), model safety evaluations, and red team exercises provide limited insights into an application’s true resilience against sophisticated attacks like prompt injection or jailbreaks. These tests typically validate guardrails on specific days but do little to ensure they remain effective over time with evolving threats.\n\nTo address this gap, security experts recommend implementing 'security control validation.' This process involves running real-world attacks directly against deployed systems—testing not only the vendor's model but also any additional safeguards such as system prompts and permission controls. The goal is to uncover weaknesses by simulating various attack vectors until successful breaches are identified and mitigated through targeted fixes.\n\nA case study using Picus Attacker AI illustrates how even seemingly robust guardrails can be circumvented if tested improperly. In one scenario involving an MCP SQL injection attempt, initial probes were blocked; however, subsequent rounds of testing revealed vulnerabilities that required further refinement in both the application’s defenses and its underlying models.",
+        "verificationNotes": "The information provided was directly from a credible source: https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797670997125-0",
       "title": "Critical Flaws in LiteLLM Proxy Could Grant Full Admin Access",
