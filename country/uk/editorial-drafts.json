@@ -2132,15 +2132,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-20T09:08:29.431075+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-20T09:08:33.004074+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/c9b065cc9f375aba6db18776.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-20T09:08:29.431075+00:00"
+      "publishAt": "2026-12-20T09:08:29.431075+00:00",
+      "slug": "uk-homeowners-advised-to-look-beyond-winter-sales-when-buying-solar-ba-c9b065cc9f37"
     }
   ]
 }
