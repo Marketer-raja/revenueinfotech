@@ -3589,7 +3589,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Inlets.ai Secures $800K to Expand AI Search Optimization for Healthcare Canada Canadian technology news",
       "researchContent": "Vancouver’s Inlets.ai has secured $800,000 in combined pre-seed financing and government research and development support. The startup is building AI search optimization tools for health systems, at a moment when patients increasingly ask ChatGPT and Gemini where to find care instead of searching a hospital’s website. More than 40 million people ask ChatGPT healthcare questions daily, according to OpenAI’s 2026 report, AI as a Healthcare Ally. That shift creates a visibility problem for providers, whose services, locations, and physicians are often described across fragmented and outdated hospital websites, provider directories, and third-party sources. Inlets.ai’s platform shows health systems where their organization and physicians are missing from AI-generated answers, and which online sources shape what AI recommends. Specialized AI agents then help teams act on those findings, including improving the structured data that helps AI understand an organization’s clinical and physician expertise. Healthcare teams guide and approve the agents’ work, according to a statement from the startup. “Patients aren’t just searching for information. They’re deciding who to trust with their care,” says Emily Clarke, chief executive officer of Inlets.ai. “That decision can now begin in an AI conversation, before someone ever reaches a hospital website,” Clarke continued. “As websites become the infrastructure behind those answers, health systems need to make their expertise clear to AI, from procedure volumes and outcomes to physician credentials and recognitions,” she stated. The financing includes private investment with participation from Jason Schuy, cofounder of RL Solutions, the Toronto healthcare quality and patient safety software company that merged with Datix in 2018 to form RLDatix. Inlets.ai has also received non-dilutive research and development funding through the National Research Council of Canada Industrial Research Assistance Program, for completed and ongoing projects advancing new AI capabilities. The company is an alumnus of the Vector Institute for Artificial Intelligence, and in September it partnered with Healthcare Success, a U.S. healthcare marketing agency, to bring its AI monitoring technology to that firm’s health system clients. Next, Inlets.ai is pursuing enterprise contracts with health systems and multi-site provider organizations across North America, alongside expansion of its specialized AI agents.",
@@ -3607,12 +3607,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-e1bb32d4365a7e20",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Knowlton Thomas",
@@ -3654,7 +3654,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Vancouver’s VasoCore Wins INOVAIT Pilot Fund Support for Wearable Ultrasound Canada Canadian technology news",
       "researchContent": "Vancouver-based VasoCore is one of four companies selected for the latest round of INOVAIT‘s Pilot Fund. The fund this month committed over $500,000 across the four projects, which carry a combined value of $1.7 million. VasoCore is developing PulseVue, a wearable ultrasound sensor that uses artificial intelligence to measure blood flow continuously and hands-free. The company is starting with cardiac resuscitation, where clinicians have almost no real-time information on whether their efforts are working. VasoCore was founded by clinicians and engineers working in point-of-care monitoring, signal processing, and resuscitation science. It is led by practising emergency physicians and built alongside experts in miniaturized sensing, embedded systems, and medical signal processing. The B.C. company’s work is supported by academic and clinical collaborators across British Columbia. The Canadian firm says sudden cardiac arrest kills more than half a million people in North America each year, with fewer than 10% of out-of-hospital cases surviving neurologically intact. PulseVue is being pursued under Health Canada and U.S. Food and Drug Administration frameworks for class II and class III medical devices. INOVAIT is Canada’s image-guided therapy and artificial intelligence network, launched in 2020, hosted by Sunnybrook Research Institute, and funded through the Government of Canada’s Strategic Response Fund. “This latest cohort brings the total number of selected Pilot Fund projects to 96,” said Raphael Ronen, co-executive director of INOVAIT. The other three projects are Qalam Health Solutions in Montreal, Skinopathy in Toronto, and Reyo Medtech in Calgary and Montreal. Qalam is testing a device that identifies cancer in real time during bone cancer surgery, while Skinopathy is adding artificial intelligence to its wound assessment platform for long-term care homes. Reyo is validating an artificial intelligence-powered platform to assess the lumbar spine and support image-guided treatment of lower back pain.",
@@ -3672,12 +3672,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-e053347575716695",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Robert Lewis",
@@ -3723,7 +3723,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Beyond Software, Vancouver Is Emerging as a Hard Tech Hub Canada Canadian technology news",
       "researchContent": "For much of the past decade, Vancouver’s technology success has been defined by software companies. From Hootsuite and Global Relay to Clio and Jane, the region has demonstrated its ability to build globally competitive businesses around digital products. But one of the most compelling and arguably underreported stories of Vancouver’s innovation economy in 2026 is happening beyond software. Across Metro Vancouver, companies are developing quantum computers, industrial robots, advanced materials, medical devices, semiconductor technologies, and next-generation energy storage systems. Collectively, they are helping establish Vancouver as an increasingly credible global hub for hard tech — technologies rooted in scientific discovery, complex engineering, and physical products. The trend was particularly evident at BC Tech’s 2026 Technology Impact Awards in October. Industrial robotics company Novarc Technologies was named Company of the Year – Scale, quantum computing innovator Photonic received the Ambition award, and sustainable pigment developer Lite-1 took home the Startup award. Medical device manufacturer Kardium, subsurface imaging specialist Ideon Technologies, and AI-powered drug discovery company Variational AI were also recognized. It was a snapshot of an innovation economy whose identity is increasingly extending beyond the traditional software-as-a-service business model. From Scientific Discovery to Industrial Scale Perhaps the most visible example is Coquitlam’s Photonic, which closed a financing round exceeding US$200 million at a $2.7 billion valuation in May. Backed by investors including Microsoft, BCI, TELUS, RBC, and international investment firms, Photonic is developing commercially scalable quantum computers and quantum networks. Earlier this month, the company announced a partnership with Maybell Quantum to address the complex cooling requirements of commercial-scale quantum computing. Photonic’s ambitions illustrate how far Vancouver’s technology ecosystem has evolved. The region is no longer simply competing to build better software applications. It is competing to develop the computing infrastructure of the future. Other local companies are bringing similarly ambitious technologies into established industries. Burnaby’s Novarc Technologies is applying artificial intelligence and robotics to industrial welding. Its recently announced partnership with Texas-based Valstad will bring its technology to shipbuilding, building on an existing relationship with Canadian shipbuilder Seaspan. Vancouver’s Miru Smart Technologies is commercializing electronically dimmable glass for the automotive industry. In November, the company partnered with automotive glass manufacturer Carlex to integrate its technology into an existing manufacturing facility in Tennessee. Richmond’s Ideon Technologies is using naturally occurring cosmic-ray particles to image beneath the Earth’s surface, helping mining companies better understand mineral deposits and reduce exploration risk. These companies are not building technology that exists exclusively on a screen. They are applying scientific breakthroughs to some of the world’s largest and most established industries. Bringing Advanced Manufacturing Back Into the Conversation Another encouraging development in 2026 has been the commitment of several Vancouver-area technology companies to manufacturing locally. In August, the federal government announced support for Kardium’s $125 million manufacturing expansion in Burnaby. The medical technology company plans to increase annual production capacity for its flagship heart-treatment system from 500 to 30,000 units, with the expansion expected to create and maintain a total of 1,000 highly skilled jobs in British Columbia. Meanwhile, Moment Energy opened a battery repurposing megafactory in Surrey after raising a US$40 million Series B financing round earlier this year. The company, founded by four Simon Fraser University alumni, began production of its Nova commercial energy storage system at the facility in November. Vancouver’s Mangrove Lithium also started the year with a US$85 million financing announcement to advance commercialization of its lithium refining technology, building on the development of its commercial facility in Delta. These investments matter because hard tech companies have the potential to generate economic activity well beyond traditional technology employment, creating demand for skilled tradespeople, manufacturing specialists, research scientists, engineers, and local suppliers. They also represent an opportunity for British Columbia to retain more of the economic value generated by its homegrown intellectual property. The Next Generation Is Already Emerging Perhaps even more encouraging is the pipeline of early-stage hard tech companies emerging from Vancouver’s research institutions. In September, UBC spinout Dream Photonics won the 2026 New Ventures BC Competition, taking home the $110,000 first-place prize for its technology that uses 3D-printed micro-optics to simplify the assembly of advanced semiconductor components. Vancouver’s Lite-1 is developing bio-based pigments using microorganisms, offering an alternative to conventional synthetic dyes used across numerous global industries. And at this month’s Innovation UBC Venture Showcase, emerging companies presented innovations ranging from biodegradable knee implants and self-heating batteries to advanced satellite materials and automated radiopharmaceutical production. British Columbia’s universities have long been a source of scientific discovery. Increasingly, their research is also becoming the foundation for commercially ambitious technology companies. A More Difficult but Defensible Path Building a hard tech company is rarely straightforward. Unlike software startups, these businesses often require specialized laboratories, expensive equipment, lengthy development cycles, regulatory approvals, manufacturing partnerships, and significant amounts of patient capital. Vancouver’s high cost of industrial real estate and competition for specialized talent add to those challenges. But the complexity that makes these companies difficult to build can also make them difficult to replicate. At a time when artificial intelligence is dramatically lowering the barriers to software development, proprietary scientific discoveries, patented technologies, specialized manufacturing processes, and years of accumulated engineering expertise can provide meaningful competitive advantages. For Vancouver, the opportunity is to build an ecosystem that supports these companies not only through research and early-stage development, but through commercialization and industrial-scale production. That means greater access to patient capital, stronger connections between universities and industry, more domestic procurement opportunities, and infrastructure that enables companies to manufacture and scale locally. Vancouver’s software success stories will continue to play an important role in the region’s innovation economy. But if 2026 is any indication, the next generation of companies that defines Vancouver on the global technology stage may be building something considerably harder.",
@@ -3741,12 +3741,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-3527d92a112e177a",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Josh Scott",
@@ -3786,7 +3786,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Waatr launches to help large orgs cut through AI sales “slop grenades” Canada Canadian technology news",
       "researchContent": "As companies start to tune out the deluge of AI-driven sales pitches, Toronto-based Waatr has launched to help enterprise sellers hone their efforts. While generative AI has made it far cheaper and easier for sales professionals to quickly reach potential customers and lob millions of seemingly relevant messages and so-called “slop grenades” their way, that convenience has come at a cost, Waatr co-founder and CEO Josh Mal argued in an exclusive interview with BetaKit. “In the era of AI SDRs, we are at an existential crisis where buyers are going to cut us out.” Josh Mal, Waatr The CEO said AI has made it much harder to engage those prospective buyers, as they in turn struggle to contend with the sheer volume of messages now flooding their inboxes on a daily basis. Mal has teamed up with fellow repeat Canadian technology entrepreneur James Baskin to usher in what he believes is “a more thoughtful” and targeted approach with Waatr, using—you guessed it—AI, coupled with a human touch. Baskin previously co-founded and exited a trio of local communication tech and services providers in Pragmatic, OneConnect, and Enunciate alongside Anthony Lacavera under Globalive. He is also the founder and CEO of ZeroStone, a Toronto-based AI transformation firm that helped develop Waatr’s tech and provides its engineering, machine learning, and data science expertise to the startup. Mal has spent most of his career working in Toronto tech, serving as fintech firm Vena Solutions’ first employee (and building out its initial sales team), leading growth at AI-powered customer support provider Ada, and co-founding fellow fintech Fluence Technologies. He now worries that the sales world in which he has made his mark is “eating itself” thanks to AI. “In the era of AI [sales development representatives], we are at an existential crisis where buyers are going to cut us out,” Mal argued. “Buyers are numb; they’re absolutely pissed.” Mal believes that if we continue on the current path, “everyone’s going to tune out.” RELATED: Vena Solutions set to acquire Morpheo AI in agentic push “We are on the edge of a cliff, and I think Waatr is an answer,” he said. The bootstrapped, 17-person startup uses a combination of proprietary AI and in-house sales and marketing operators with experience at complex business-to-business companies (“forward-deployed revenue engineers”) to help enterprise sales teams find the right buyers. Waatr’s forward-deployed revenue engineers interview its clients’ own teams, analyze their internal data, interview their best customers, and look at what has changed in the market. The company then leverages its AI to identify other businesses with similar needs and the folks who deal with these problems directly based on how they describe their work. The goal is to help these companies compile a shorter list of prospects and a clear reason and method for pitching them. While AI has proven adept at helping with the sales research process and drafting focused emails, and Waatr offers guidance on what might work, the startup ultimately reserves judgment on what to say and how to say it for the salespeople themselves, Mal said. Waatr is targeting larger business-to-business companies, including other tech firms and companies like tree, shrub, and lawn care provider SavATree, that possess more complex revenue operations. RELATED: Ada to merge with Dialpad in reported $600-million deal Mal doesn’t expect salespeople to stop hitting “the spam cannon easy button” anytime soon. The more sales professionals create an environment that is inhospitable to buyers using AI, the more likely those potential end customers are to offload the buying process to AI, he said. While Waatr aims to help clients navigate whatever the future might bring, from human-to-human to human-to-agent to agent-to-agent communications, Mal thinks that the organizations that adopt a more targeted approach to outbound will stand out even more. The CEO sees room for Waatr to reduce the time salespeople spend spamming leads that may not be the right fit for their products, and hopefully, reduce some inbox strain in the process. Feature image courtesy Waatr.",
@@ -3804,12 +3804,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-48329a1637632a1c",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Techtalent.ca Newsdesk",
@@ -3844,7 +3844,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Ottawa Launches Free AI Literacy Course for All Canadians Canada Canadian technology news",
       "researchContent": "Canadians looking to upgrade their artificial intelligence skills can now do so for free, regardless of their education, occupation or technical background. The federal government has officially launched AI for All: Essentials for Canadians, a bilingual online course developed by Edmonton’s Alberta Machine Intelligence Institute (Amii). Part of Ottawa’s $13-million National AI Literacy Initiative, the six-chapter course aims to equip Canadians with the practical skills needed to navigate an increasingly AI-powered economy. Participants will learn how artificial intelligence works, how to identify its limitations and how to use it responsibly in their personal and professional lives. Those who complete the course will receive a shareable digital badge. The launch comes as employers across Canada grapple with a growing gap between AI adoption and workforce training. As TechTalent.ca reported in April, a survey by Express Employment Professionals and The Harris Poll found that 79% of Canadian job seekers believe employers should provide formal AI training. Among hiring managers, 77% said that training should be a company priority.",
@@ -3862,12 +3862,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-ecb83ea524874ed3",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Trevor Nichols",
@@ -3910,7 +3910,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Wittington Ventures doles out Made in Canada Program’s first cheques Canada Canadian technology news",
       "researchContent": "The first cheques from a $100-million fund intended to shore up Canadian food supply chains were announced this week, with farms in Ontario, Québec, and British Columbia cashing in. The news: The funding, which came through Wittington Ventures’ Made in Canada Program, was announced on Monday. The four recipients include Springhills Fish and Gibson Farms from Ontario, Québec’s Serres Brand radish farm, and Okanagan Sunshine Fruit Packers from British Columbia. A spokesperson for Wittington Ventures told BetaKit in an email that funds are already being operationalized across the projects. From the source: “Canada has no shortage of farmers and growers with the ability and ambition to produce more here at home. What many need is access to long-term capital to help them scale,” Wittington Ventures managing partner Jim Orlando said in a press release. The context: Wittington Ventures is the VC arm of Wittington Investments, the holding company for the billionaire Weston family’s group of companies, which includes Canadian grocery giant Loblaw. Its Made in Canada Program backs Canadian food producers with the aim of strengthening domestic supply chains and reducing reliance on imports. Capital will go toward funding infrastructure and technology upgrades and includes a fish-farming enclosure capable of operating beneath lake ice at Springhills Fish’s Manitoulin Island farm; protective equipment to reduce damage from rain and hail on Gibson Farm’s cherry and apple orchards; greenhouse expansions for Quebec’s Serres Bertrand; and a controlled-environment apple storage facility at Okanagan Sunshine Fruit Packers that will prolong the shelf life of produce. Wittington Ventures declined to disclose the exact investment sums, saying that each investment was structured based on the needs of the business. It also said profits from its investments will be reinvested into the Made in Canada program. Final thought: Supply chain disruptions have contributed to a persistent inflationary environment in Canada that are most readily seen in cost-of-living purchases like groceries, which have skyrocketed in price in recent years. The Weston group’s grocery brands have seen substantial backlash to those costs, including nationwide efforts to boycott supermarkets under its banner in 2024. As the venture branch of the Weston group of companies, Wittington Ventures’ investment in stabilizing supply chains may be an opportunity to both prevent future price fluctuations and earn some reputational goodwill. Feature image courtesy Unsplash. Photo by Skylar Zilka. UPDATE (12/14/2026): The following article has been updated to add comment from Wittington Ventures.",
@@ -3928,12 +3928,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-ebc157b7977d51a3",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Jesse Cole",
@@ -3972,7 +3972,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Canada’s digital economy outpaces national productivity by nearly 25 percent Canada Canadian technology news",
       "researchContent": "Canada’s digital economy is outpacing the national average when it comes to productivity, spurred on by an influx of non-traditional tech roles, according to a new report from the Information and Communications Technology Council (ICTC). “Canada’s next wave of digital jobs may be emerging as much from the transformation of traditional industries as from the growth of the technology sector itself.” ICTC report Released on Monday, ICTC’s report looks at the state of Canada’s digital economy during the first quarter of 2026. It found that the sector’s labour productivity clocked in at nearly 25 percent above the national average. The non-profit also found the sector, which now tallies more than 2.75 million workers nationwide, saw less than half the unemployment rate of other industries, against a national average of nearly 6.5 percent. In a statement, ICTC president and CEO Namir Anani said the findings underscore the sector’s growing importance at a time when productivity and competitiveness are front of mind for Canada. “[The digital economy] is becoming an increasingly important driver of national productivity, competitiveness, and economic growth,” Anani said. Shifting centres of focus The report finds that much of the growth seen over the past year isn’t actually occurring in roles like software development or data science. Instead, it’s accelerating in what ICTC calls “digitally intensive” roles where advanced technology is increasingly integral to industrial, manufacturing, and engineering jobs. Employment in digitally intensive roles jumped more than 16 percent between 2025 and 2026, while job postings for those roles surged by more than 150 percent. Meanwhile, core occupations for tech—like cybersecurity, software development, or data science—saw a less than one-percent increase over that same period. “Canada’s next wave of digital jobs may be emerging as much from the transformation of traditional industries as from the growth of the technology sector itself,” ICTC said in a press release. Uneven growth While Canada’s digital economy might be growing by leaps and bounds, that growth isn’t being felt equally across the country. Looking provincially, ICTC ranks Alberta and Ontario as netting the biggest gains, with digital employment rising nearly five percent and 3.5 percent, respectively. Québec saw more modest growth at nearly 2.5 percent, while all other provinces except for British Columbia saw a combined 0.2-percent percent growth rate. British Columbia, on the other hand, saw its digital growth contract, with its quarter-over-quarter employment growth shrinking by more than 5.5 percent despite the province having Canada’s highest median digital economy wages, at roughly $48 per hour. Looking forward ICTC predicts these trends will continue over the coming fiscal year, relying heavily on upticks in digitally intensive roles continuing. It also predicts sustained difficulty in recruitment for companies looking to hire, noting that Statistics Canada metrics on job vacancy rates and time-to-fill rates are both on the rise across all fields of employment. “The hard-to-fill rates and average time-to-fill have now increased for two consecutive quarters, while the vacancy rate has begun rising again following a period of decline,” a section of the report reads. “These trends warrant attention but they do not yet indicate a widespread labour shortage.” Feature image courtesy Unsplash. Photo by Annie Spratt.",
@@ -3990,12 +3990,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-35257ea11f05501f",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Trevor Nichols",
@@ -4037,7 +4037,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Feds give Deep Sky $2 million for more carbon capture research at Québec site Canada Canadian technology news",
       "researchContent": "Deep Sky is receiving $2 million from the federal government as part of a larger envelope for cleantech projects in Québec. The news: The funding is meant to support Deep Sky in demonstrating long-term carbon dioxide capture and storage at its site in Thetford Mines, Qué. The Montréal-based carbon capture startup uses various methods to extract carbon directly from ambient air, separate the CO2, and sequester it underground after turning it into a rock through a mineralization process. Energy and Natural Resources Parliamentary Secretary Claude Guay announced the funding as part of more than $9 million going to five clean energy projects in Québec on Monday afternoon, with the largest funding commitments coming from Natural Resources Canada’s Energy Innovation Program. From the source: Last December, Deep Sky said it successfully injected CO2 deep beneath the Earth’s surface at the Thetford Mines site—a first in Québec. A Deep Sky spokesperson told BetaKit that the next phase, supported by this federal funding, will test how much CO2 the site could permanently store. The context: Ayrton Energy received the largest share of the funding batch, nabbing $5 million to design, build, deploy, and demonstrate a one-tonne-per-day liquid organic hydrogen carrier (LOHC) system. Ayrton has previously received funding from the Energy Innovation Program to introduce its technology as the first large-scale LOHC solution in Canada. Meanwhile, Pyrovac got $2 million to generate electricity using pyrolysis—a chemical reaction that produces bio-oil and biochar by heating plant-based feedstock in an oxygen-deficient environment. Carbonaxion Bioénergies’ projects received nearly $270,000 combined to conduct two renewable natural gas feasibility studies. Final thought: Prime Minister Mark Carney’s refreshed climate plan, unveiled last week, relies heavily on cleantech like carbon capture to meet net-zero emissions goals by 2050. The Net-Zero Action Agenda outlines four pillars that will help eliminate Canada’s 685 million tonnes of annual CO2 emissions, with the largest responsibility placed on the “Innovate” pillar. That pillar promises that scaling technologies like carbon capture and storage, carbon removal, and biofuels will eliminate 40 percent of Canada’s carbon emissions. Feature image courtesy Deep Sky.",
@@ -4055,12 +4055,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-2d164965bcfc21d5",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Trevor Nichols",
@@ -4100,7 +4100,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Québec’s EncephalX tests adaptive cranial implant in first human patient Canada Canadian technology news",
       "researchContent": "A Québec medtech startup’s device that reduces brain surgery risk by managing pressure inside the skull has been implanted in a human for the first time. The news: Sherbrooke, Que.-based EncephalX, a medical device startup, announced on Monday that a patient at CHUS Hôpital Fleurimont received its intracranial implant for patients with severe traumatic brain injury or stroke as part of a clinical validation study. The implant, called Dynamic CranioPlasty System (DCPS), is a surgical kit with non-rigid metal plates meant to adapt to changes in pressure inside the skull during emergency brain surgery. After a surgeon opens the skull to operate, they could affix DCPS’s dynamic plates to the bone flaps and close it up again, where it will stay in place for the rest of the patient’s life. This could potentially eliminate the need for a second surgery to replace a portion of the skull, as it could be done all in one operation. From the source: “After a severe head injury or stroke, the brain can swell dangerously. To relieve the pressure, surgeons sometimes remove a large piece of the skull, and patients must return weeks later for a second operation to have it put back,” EncephalX founder and CEO Simon Lapointe explained in an email to BetaKit. “The DCPS aims to avoid that second step.” The context: EncephalX was founded in 2020 by Lapointe, building on academic research by physicians such as medical director and neurosurgeon Dr. Christian Iorio-Morin. According to the company, the two-step surgical approach to treat patients with severe brain injuries or stroke is stressful for families and extends hospital stays; EncephalX hopes to address these concerns with its device. To get closer to validating its tech, the startup closed a $2.25-million CAD pre-seed round last January from local investors ACET Capital, Investissement Québec, Anges Québec, and Halo Health, in part to fund this clinical study. Final thought: Lapointed explained that the device is undergoing a feasibility study—a regulatory term used by Health Canada when a small number of patients confirm the device’s safety and performance—and is not yet commercially available. The next step would be a “pivotal” study, a larger trial that is used to inform statistical evidence of effectiveness, and whose results can lead to regulatory approval.",
@@ -4118,12 +4118,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-87c6b899a8e5deed",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     },
     {
       "creator": "Trevor Nichols",
@@ -4164,7 +4164,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Canada rolls out free online AI literacy training Canada Canadian technology news",
       "researchContent": "The federal government’s free online AI training program is now available to all Canadians. AI and digital innovation minister Evan Solomon announced the launch of the AI for All: Essentials for Canadians online course on Monday. It’s part of the government’s $13-million National AI Literacy Initiative that falls under Canada’s broader AI strategy, which was released in June. “AI isn’t something that should happen to Canadians. It should work for them.” AI Minister Evan Solomon The bilingual online course aims to teach Canadians the basics of how AI works and how to use it. Programming will also aim to provide learners with the skills to assess AI-generated information and identify misinformation, bias, or privacy concerns surrounding the technology. The Alberta Machine Intelligence Institute (Amii), one of Canada’s three national AI institutes, led the creation of the online course. At the announcement in Toronto, Solomon said Canada is the only country in the G7 with a “free, national, accessible, thorough” online AI literacy course. “This isn’t about turning everybody into an AI expert. It’s about giving every Canadian the confidence to navigate the world of AI that’s increasingly present, to ask good questions, to distinguish against disinformation,” Solomon said. The six chapters of the course cover the basics of large language models, the risks associated with generative AI, examples of everyday use cases, and its utility in the economy. The government said 127 community organizations, including the Toronto Public Library, have signed up to provide feedback and help refine the online modules over the coming months. “This is not a TikTok video; education is a commitment,” Solomon said, encouraging people to complete the course in bite-sized modules and talk about it with friends and family, including around the dinner table over the holidays. “The strategy is called AI for All,” Solomon told BetaKit in an interview following the announcement. “Core to this strategy is democratizing access, and the first way you democratize access is with education.” Two versions of the literacy program have already been released: one for students, and one for educators. Monday’s announcement unveiled the online course tailored to all Canadians, which was already available online earlier that morning. “One of the things I’m hoping for is for people to engage in this, criticize it, take it up, break it up, use it … I expect tougher questions about AI because of this, because Canadians will have a deeper understanding,” Solomon said. Canadians who complete the program will receive a digital badge they can show employers to demonstrate that, which Solomon said was one of the top requests in early consultations. Solomon said the course is modular and designed to be changed, noting that the intent was to design a literacy program that more closely aligns with the pace of AI development. “You can’t just go in the back, wait two years, design something that you think is perfect, then launch it and hope it lasts for two [years]. That just doesn’t work in this world anymore,” Solomon said. “You launch, you iterate, you get feedback, you iterate.” RELATED: Canada unveils national AI literacy initiative In an interview with BetaKit, Amii CEO Cam Linke said the AI research institute leveraged AI to help with background research and critique its work, but not for the writing itself. “For us, it’s always human-driven and AI-assisted and -informed,” he said. Linke said Amii plans to gather feedback and revise the course on a continuous basis, including with new chapters. “The goal is to be able to really help build out Canadian agency in the area [of AI],” Linke said. “It’s not about us trying to get people to blindly trust it, but [to] have a depth of understanding that allows them to leverage [AI] when it’s helpful and to understand when there may be challenges with it.” Another leg of the federal government’s AI literacy initiative is catered toward job seekers and workers looking to upgrade their AI skills: Solomon previously said “short-duration” AI training would be available through the Government of Canada’s Job Bank portal. Today, the portal lists several AI training courses, some free and some paid, from universities such as Northern Alberta Institute of Technology and Toronto Metropolitan University. Less than a quarter of Canadians say they’ve received any formal AI training, according to KPMG. A separate 2025 study by the same consulting firm and the University of Melbourne found that Canada ranked as one of the lowest out of 47 countries on AI literacy and trust in the technology. Solomon added that the feds would launch an “AI-safe student agent” for every young Canadian early next year—another component of its AI strategy. Feature image courtesy Amii.",
@@ -4182,12 +4182,12 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
+      "editorApproved": true,
       "published": false,
       "id": "ca-5686f91f1b879359",
       "createdAt": "2026-12-20T07:36:18.370Z",
-      "approvedAt": null,
-      "publishAt": null
+      "approvedAt": "2026-12-20T07:37:22.892336+00:00",
+      "publishAt": "2026-12-20T07:37:22.892336+00:00"
     }
   ],
   "updated": "2026-12-20T07:36:18.370Z",
