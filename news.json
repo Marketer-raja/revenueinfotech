@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-19T16:13:33.554Z",
+  "updated": "2026-12-20T05:33:00.825Z",
   "items": [
+    {
+      "id": "n8n-1797744780825-0",
+      "title": "AI Call Bots Revolutionize Customer Service: Benefits and Challenges",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-20T05:32:59.646Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "AI Call Bots Revolutionize Customer Service: Benefits and Challenges",
+        "summary": "Artificial Intelligence (AI) is transforming customer service by allowing businesses to automate phone calls through AI bots. While this technology offers convenience, it poses challenges such as identity verification issues and potential misuse.",
+        "articleBody": "A new wave of artificial intelligence (AI) call bots has emerged, revolutionizing the way customers interact with businesses over the telephone. These bots can dial numbers, make calls on behalf of users, analyze real-time conversations, and respond accordingly based on initial instructions provided by humans. According to security company Pindrop, more than 2.6 million automated calls have been made in the US since July alone. This trend is still nascent but shows significant promise for both consumers and businesses alike.\n\nOne user tested an AI bot called OsmO through ChatGPT's plugin feature. The experiment involved calling a local BBQ restaurant to inquire about vegan options. While the experience was described as fun and voyeuristic, it highlighted potential issues such as verifying customer identities when using these bots. For instance, banks like Wells Fargo are updating their terms of service to explicitly state that any actions initiated by AI agents are deemed authorized directly by customers without further verification.\n\nThe UK Association of British Insurers (ABI) has raised concerns over this emerging issue, emphasizing the need for safeguards to protect consumer interests since AI firms may not be subject to the same regulatory oversight as traditional businesses. ABI recommends consumers understand both the advantages and risks associated with delegating important tasks through AI technology while always reading policy documents themselves.",
+        "verificationNotes": "Information is derived from a published BBC article which details user experiences, industry reactions, and statistics provided by security companies such as Pindrop.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797696813554-0",
       "title": "GitHub Malware Campaign Targets Bug Reports with Tailored Fake Fixes",
