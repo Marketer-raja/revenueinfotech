@@ -4471,7 +4471,7 @@
       "researchAvailable": true,
       "contentLength": 1145,
       "finalUrl": "https://stadt-bremerhaven.de/hugendubel-onlineshop-nach-cyberangriff-offline/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 175,
       "extractionValidated": true,
@@ -4480,10 +4480,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T05:23:39.075Z"
+      "createdAt": "2026-12-20T05:23:39.075Z",
+      "approvedAt": "2026-12-20T05:26:59.594725+00:00",
+      "publishAt": "2026-12-20T05:26:59.594725+00:00"
     },
     {
       "title": "Shelly Cloud Smart‑Home Service Hit by Cyber Attack, German Users Urged to Change Passwords",
@@ -4514,7 +4516,7 @@
       "researchAvailable": true,
       "contentLength": 1359,
       "finalUrl": "https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 200,
       "extractionValidated": true,
@@ -4523,10 +4525,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T05:23:39.076Z"
+      "createdAt": "2026-12-20T05:23:39.076Z",
+      "approvedAt": "2026-12-20T05:26:59.594725+00:00",
+      "publishAt": "2026-12-20T05:26:59.594725+00:00"
     },
     {
       "title": "USB‑C Dockingstations: German Test Highlights Asus Sim Pro Dock 2 as Top Choice",
@@ -4557,7 +4561,7 @@
       "researchAvailable": true,
       "contentLength": 1852,
       "finalUrl": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 305,
       "extractionValidated": true,
@@ -4566,10 +4570,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T05:23:39.076Z"
+      "createdAt": "2026-12-20T05:23:39.076Z",
+      "approvedAt": "2026-12-20T05:26:59.594725+00:00",
+      "publishAt": "2026-12-20T05:26:59.594725+00:00"
     },
     {
       "title": "Booking.com Warns of Identity‑Verification Data Breach",
@@ -4600,7 +4606,7 @@
       "researchAvailable": true,
       "contentLength": 1196,
       "finalUrl": "https://www.computerbase.de/news/wirtschaft/datenleck-bei-dienstleister-booking-com-warnt-vor-moeglichem-zugriff-auf-ausweisdaten.100916/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 171,
       "extractionValidated": true,
@@ -4609,10 +4615,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T05:23:39.076Z"
+      "createdAt": "2026-12-20T05:23:39.076Z",
+      "approvedAt": "2026-12-20T05:26:59.594725+00:00",
+      "publishAt": "2026-12-20T05:26:59.594725+00:00"
     },
     {
       "title": "Raycast iOS App Adds Local Clipboard History Feature",
@@ -4643,7 +4651,7 @@
       "researchAvailable": true,
       "contentLength": 1358,
       "finalUrl": "https://stadt-bremerhaven.de/raycast-ios-app-erhaelt-lokalen-verlauf-der-zwischenablage/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 211,
       "extractionValidated": true,
@@ -4652,10 +4660,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T05:23:39.076Z"
+      "createdAt": "2026-12-20T05:23:39.076Z",
+      "approvedAt": "2026-12-20T05:26:59.594725+00:00",
+      "publishAt": "2026-12-20T05:26:59.594725+00:00"
     }
   ],
   "updated": "2026-12-20T05:23:39.076Z",
