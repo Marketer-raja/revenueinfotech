@@ -1,37 +1,4 @@
 {
-  "items": [
-    {
-      "id": "6842dc17ec396b108aed0812",
-      "title": "Mitel Confirms Exploitation of Eight Critical Vulnerabilities in MiCollab and MiVoice Solutions",
-      "summary": "Mitel has confirmed that threat actors are exploiting eight critical vulnerabilities affecting its communication solutions, including MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI). The affected components include Audio, Web, and Video Conferencing as well as NuPoint Unified Messaging. Patch updates have been released to mitigate the risks.",
-      "articleBody": "On Thursday, Mitel acknowledged a series of security breaches impacting their communication platforms due to unpatched vulnerabilities. According to the company's statement, threat actors are actively exploiting these issues across multiple versions of their products.\n\nThe exploited vulnerabilities span several critical areas within MiCollab and MiVB SVI, specifically targeting the Audio, Web, and Video Conferencing component with seven separate CVEs (Common Vulnerabilities and Exposures) identified. Additionally, there is one vulnerability in the NuPoint Unified Messaging system that has also seen exploitation attempts. These flaws range from command injection to arbitrary file upload and privilege escalation risks. The highest CVSS score among them is 10.0 for two related command injection vulnerabilities affecting the NuPoint Unified Messaging component.\n\nMitel advises customers using affected software versions to update immediately to mitigate these threats. Critical updates are available starting at version 10.3 HF1 of MiCollab or R2.1.0.9-6 of MiVB SVI.\n\nWhile Mitel states no other internal security issues have been exploited 'in the wild,' they recommend all users apply patches promptly as a precaution.",
-      "author": "RevenueInfoTech Editorial Desk",
-      "source": "thehackernews.com",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "image": "https://revenueinfotech.com/logo/logo.png",
-      "category": "Security",
-      "sources": [],
-      "section": "latest",
-      "status": "scheduled",
-      "editorApproved": true,
-      "publishAt": "2026-12-20T07:25:27.849633+00:00"
-    },
-    {
-      "id": "4e3d67c685016ee3165e5b06",
-      "title": "South Korea Exam Cheating Scandal Sparks Debate on Fairness and Pressure",
-      "summary": "In South Korea, exam cheating has become a major issue as the country grapples with intense academic pressure. The case of Lee Jin-woo, who allegedly cheated using AI but denied it until his death, highlights concerns about fairness in high-stakes exams.",
-      "articleBody": "Lee Jin-woo's tragic demise after reportedly using artificial intelligence (AI) to cheat in national exams has brought into sharp focus the immense stress placed upon students by rigorous testing systems in South Korea. Known for acing difficult tests multiple times despite earlier failures, Lee rose from modest grades to perfect scores through what he claimed were simple lifestyle changes and hard work. However, doubts emerged when other exam prodigies like Han Won-seok admitted to cheating with similar methods.\n\nThe controversy underscores a broader crisis of trust among young people who feel their futures are determined solely based on test results. Professor Koo Jeong-woo at Sungkyunkwan University notes this fear that 'an unknown, large number of people could have been systematically cheating,' leading many to question whether they should continue studying diligently without assurance of fairness.\n\nIn response to the scandal, South Korea's Education Minister Choi Kyo-jin resigned after admitting his inability to completely eliminate AI-assisted cheating during national exams. President Lee Jae Myung has since offered significant bounties and harsh penalties for cheaters in an attempt to restore public confidence.",
-      "author": "RevenueInfoTech Editorial Desk",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "image": "https://revenueinfotech.com/logo/logo.png",
-      "category": "Education",
-      "sources": [],
-      "section": "latest",
-      "status": "scheduled",
-      "editorApproved": true,
-      "publishAt": "2026-12-20T07:25:27.849633+00:00"
-    }
-  ],
-  "lastReleasedAt": "2026-12-20T07:17:31.219775+00:00"
+  "items": [],
+  "lastReleasedAt": "2026-12-20T07:29:27.784935+00:00"
 }
