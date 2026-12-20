@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-20T07:00:54+00:00",
+  "updated": "2026-12-20T07:12:49.420Z",
   "items": [
+    {
+      "id": "n8n-1797750769420-2",
+      "title": "Critical Flaws in LiteLLM Proxy Could Grant Full Admin Access",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-20T07:12:48.646Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Critical Flaws in LiteLLM Proxy Could Grant Full Admin Access",
+        "summary": "Security advisories from LiteLLM's maintainers reveal critical vulnerabilities that could enable attackers with any valid key to gain full administrative control over the gateway. These flaws affect AI providers' keys and master keys.",
+        "articleBody": "LiteLLM, an open-source AI gateway used by companies for managing their applications and AI model providers, has disclosed several security issues affecting its latest releases. The project’s maintainers have issued five separate advisories detailing these critical flaws which can allow a caller with just one virtual key to take complete administrative control of the gateway.\n\nTwo of the advisories are rated at 9.8 and 9.9 out of 10 due to severe risks associated with them. One flaw allows attackers to use any valid virtual key to read secrets such as provider API keys and even the proxy's environment variables including master keys and database URLs without needing additional authentication on older versions of LiteLLM. This vulnerability is fixed in releases 1.108.21, 1.111.1, among others.\n\nAnother advisory highlights that crafted request fields can alter queries running through the proxy’s spend logs, allowing for creation of an admin user and subsequent access to critical credentials like cloud metadata addresses. These issues are present across various versions until patched by specific updates.\n\nThe maintainers recommend deploying recent fixes or implementing stopgaps from their advisories, noting that none of these flaws have been confirmed as exploited yet.",
+        "verificationNotes": "Verification is based on detailed security advisories published directly by LiteLLM's project maintainers.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797750769419-1",
+      "title": "AI Chatbots: Your Frontline but Also Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-20T07:12:48.646Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "AI Chatbots: Your Frontline but Also Your Biggest Risk",
+        "summary": "As companies increasingly rely on AI chatbots as their primary point of contact with customers, they must reevaluate traditional security practices due to these non-deterministic systems' potential risks.",
+        "articleBody": "In today’s digital landscape, artificial intelligence (AI) chatbots have become a staple in customer service across industries such as healthcare, insurance, and finance. These automated assistants can handle an unprecedented volume of interactions that human employees cannot manage alone. However, the unique nature of AI means organizations face new challenges when it comes to ensuring compliance and security.\n\nA recent study by Anaconda revealed significant issues where users repeatedly pressed bank bots for financial advice despite being denied, leading to prohibited recommendations over half the time within five messages. This underscores the tension between user satisfaction and policy adherence. Traditional testing methods like manual reviews are insufficient; they need to be replaced with continuous, scalable solutions using AI itself.\n\nOrganizations must implement robust guardrails outside their models to address evolving threats dynamically. Static rules fail because both systems and behaviors change continuously. Continuous feedback loops should adapt these guards based on real-world interactions. Even in low-stakes environments, such as a restaurant chain’s chatbot recommending competitors’ products, reputational damage can occur. Therefore, scope-restricted guardrails tailored for specific industries are crucial.",
+        "verificationNotes": "The information provided is directly from the source content which details the challenges of securing AI chatbots against policy violations through continuous testing practices and dynamic guardrails.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797750769419-0",
+      "title": "Side-Channel Attack Could Leak 1Password Vault Data to Any Website",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-20T07:12:48.645Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Side-Channel Attack Could Leak 1Password Vault Data to Any Website",
+        "summary": "A security researcher has uncovered a vulnerability in the default configuration of 1Password's browser extension that could expose sensitive user data such as email addresses, names, and credit card details through side-channel attacks.",
+        "articleBody": "A critical flaw exists within the 1Password browser extension for Chromium-based browsers when it is configured by default, potentially exposing users' personal information. The issue was reported by Oren Yomtov from Terra Security Research via HackerOne, highlighting vulnerabilities related to name, email address, and partial credit card number leaks.\n\nYomtov explained how websites can infer this data using techniques known as side-channel attacks. By measuring changes in height during autofill menu suggestions based on guessed characters entered into form fields, attackers could reconstruct sensitive user data quickly—within about 30 seconds per piece of information. This method works because while webpages cannot directly access content within the protected shadow DOM used for 1Password's autofill feature, they can observe its dynamic behavior through these indirect means.\n\nIn response, 1Password addressed some issues with versions 8.12.48.25 (fixing payment card exposure) and 8.12.50.20 (addressing name leaks). However, email addresses remain at risk due to default settings that retain menu filtering behaviors enabling such inferences.",
+        "verificationNotes": "The information provided is detailed enough to write a comprehensive news article without needing additional sources or verification steps.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "e4729b27167f",
       "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal",
@@ -14,7 +71,7 @@
     },
     {
       "id": "646fc3d95f4e",
-      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they\u2019re right",
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
       "url": "https://indianexpress.com/article/technology/tech-news-technology/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-11013454/",
       "source": "Indian Express",
       "published": "2026-12-20T04:51:08+00:00",
@@ -25,7 +82,7 @@
     },
     {
       "id": "ab552e55a02f",
-      "title": "Meta\u2019s new AI device is fun and mostly useless",
+      "title": "Meta’s new AI device is fun and mostly useless",
       "url": "https://indianexpress.com/article/technology/tech-news-technology/metas-new-ai-device-is-fun-and-mostly-useless-11013411/",
       "source": "Indian Express",
       "published": "2026-12-20T04:16:40+00:00",
@@ -36,7 +93,7 @@
     },
     {
       "id": "db3842156396",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
       "published": "2026-12-19T20:43:28+00:00",
@@ -47,7 +104,7 @@
     },
     {
       "id": "a0810aa18a74",
-      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "source": "TechCrunch",
       "published": "2026-12-19T20:05:57+00:00",
@@ -58,7 +115,7 @@
     },
     {
       "id": "adb113c1a6b5",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it\u2019s not really distraction-free",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
       "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
       "source": "TechCrunch",
       "published": "2026-12-19T18:00:00+00:00",
@@ -113,7 +170,7 @@
     },
     {
       "id": "5d21ce2fab08",
-      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "source": "TechCrunch",
       "published": "2026-12-18T23:43:27+00:00",
@@ -157,7 +214,7 @@
     },
     {
       "id": "ac4981a84cec",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a \u2018security concern\u2019",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
       "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
       "source": "TechCrunch",
       "published": "2026-12-18T17:04:15+00:00",
@@ -201,7 +258,7 @@
     },
     {
       "id": "c58dc2e61b8f",
-      "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "source": "TechCrunch",
       "published": "2026-12-18T01:02:00+00:00",
