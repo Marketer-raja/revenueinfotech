@@ -4847,7 +4847,7 @@
       "researchAvailable": true,
       "contentLength": 1608,
       "finalUrl": "https://stadt-bremerhaven.de/affinity-kostenlose-canva-app-jetzt-im-mac-app-store/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 247,
       "extractionValidated": true,
@@ -4856,10 +4856,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T07:03:29.867Z"
+      "createdAt": "2026-12-20T07:03:29.867Z",
+      "approvedAt": "2026-12-20T07:04:57.612966+00:00",
+      "publishAt": "2026-12-20T07:04:57.612966+00:00"
     },
     {
       "title": "Klarna Card Now Works with Swatch Pay for Contactless Payments",
@@ -4890,7 +4892,7 @@
       "researchAvailable": true,
       "contentLength": 1444,
       "finalUrl": "https://stadt-bremerhaven.de/klarna-karte-laesst-sich-jetzt-mit-swatch-pay-nutzen/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 222,
       "extractionValidated": true,
@@ -4899,10 +4901,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T07:03:29.868Z"
+      "createdAt": "2026-12-20T07:03:29.868Z",
+      "approvedAt": "2026-12-20T07:04:57.612966+00:00",
+      "publishAt": "2026-12-20T07:04:57.612966+00:00"
     }
   ],
   "updated": "2026-12-20T07:03:29.868Z",
