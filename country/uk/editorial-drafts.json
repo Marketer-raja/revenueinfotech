@@ -1868,15 +1868,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-20T05:26:26.239752+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-20T05:26:28.971941+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/9e46f55e04b92c4c8bbc59b4.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-20T05:26:26.239752+00:00"
+      "publishAt": "2026-12-20T05:26:26.239752+00:00",
+      "slug": "shadow-library-closure-highlights-growing-scrutiny-over-ai-copyright-p-9e46f55e04b9"
     },
     {
       "id": "uk-3c9ba097",
@@ -1911,15 +1912,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-20T05:26:26.239752+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-20T05:26:28.971941+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/69edf522f529859abed1df5a.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-20T05:26:26.239752+00:00"
+      "publishAt": "2026-12-20T05:26:26.239752+00:00",
+      "slug": "roberts-launches-revere-300-dab-radio-and-cd-player-in-the-uk-69edf522f529"
     }
   ]
 }
