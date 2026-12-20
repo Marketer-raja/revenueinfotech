@@ -1,4 +1,21 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "69409391dcca332bda7678e8",
+      "title": "Malicious Actors Use GitHub Bug Reports to Deploy Malware",
+      "summary": "Threat actors are exploiting bug reports on GitHub by posting tailored fake fixes that trick users into running PowerShell commands which install malware.",
+      "articleBody": "Threat actors have begun using malicious comments in open-source projects hosted on GitHub, particularly targeting repositories like OpenAI's Codex and Anthropic's Claude Code. These comments appear as genuine solutions but actually contain harmful code designed to infect systems with malware when executed via a PowerShell command. According to BleepingComputer’s research, 50 such malicious comments were identified across multiple repositories from at least 36 accounts. The tactics used involve personalizing the replies based on specific error strings and version numbers mentioned in original bug reports, making them highly convincing.\n\nEach comment directs users to run a one-line PowerShell command that fetches its payload dynamically through an encoded ZIP archive. This domain (syslog[.]sbs) has been flagged by several security vendors while others remain clean, indicating ongoing efforts to evade detection. Once executed, this process can lead to the installation of unknown loaders or other malware variants.\n\nThe impact extends beyond AI tools; Bambu Studio's issue repository was also targeted along with v2rayN, Audacity, and more. Notably, some developers who fell for these traps reported success after running the commands, highlighting how effective such social engineering tactics are.",
+      "author": "RevenueInfoTech Editorial Desk",
+      "source": "bleepingcomputer.com",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "category": "Security",
+      "sources": [],
+      "section": "latest",
+      "status": "scheduled",
+      "editorApproved": true,
+      "publishAt": "2026-12-20T07:33:25.351399+00:00"
+    }
+  ],
   "lastReleasedAt": "2026-12-20T07:29:27.784935+00:00"
 }
