@@ -1956,15 +1956,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-20T07:12:28.634053+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-20T07:12:31.637033+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/c2d8c901aa55df0c01d72b07.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-20T07:12:28.634053+00:00"
+      "publishAt": "2026-12-20T07:12:28.634053+00:00",
+      "slug": "uk-records-over-100-cyber-attacks-a-week-amid-global-warnings-over-ai-c2d8c901aa55"
     },
     {
       "id": "uk-90c84941",
@@ -1999,15 +2000,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-20T07:12:28.634053+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-20T07:12:31.637033+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/86881e31d79885fe153ff456.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-20T07:12:28.634053+00:00"
+      "publishAt": "2026-12-20T07:12:28.634053+00:00",
+      "slug": "uk-cybersecurity-firms-maxed-out-as-autonomous-ai-hacking-attacks-surg-86881e31d798"
     },
     {
       "id": "uk-4d8578ac",
@@ -2042,15 +2044,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-20T07:12:28.634053+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-20T07:12:31.637033+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/d34290754206a1801ff5b6a3.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-20T07:12:28.634053+00:00"
+      "publishAt": "2026-12-20T07:12:28.634053+00:00",
+      "slug": "uk-modelling-agencies-urge-regulation-as-major-retailers-deploy-ai-gen-d34290754206"
     },
     {
       "id": "uk-292f6a0e",
@@ -2085,15 +2088,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-20T07:12:28.634053+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-20T07:12:31.637033+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/eaaea642f3a4bf026378c126.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-20T07:12:28.634053+00:00"
+      "publishAt": "2026-12-20T07:12:28.634053+00:00",
+      "slug": "the-rise-of-ai-face-british-experts-warn-over-chatbots-and-beauty-advi-eaaea642f3a4"
     }
   ]
 }
