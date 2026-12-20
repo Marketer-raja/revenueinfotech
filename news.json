@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-20T05:33:00.825Z",
+  "updated": "2026-12-20T05:42:56.776Z",
   "items": [
+    {
+      "id": "n8n-1797745376776-0",
+      "title": "South Korean Exam Scandal: AI Cheating Raises Questions About Fairness",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "source": "bbc.co.uk",
+      "published": "2026-12-20T05:42:50.744Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Education",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "South Korean Exam Scandal: AI Cheating Raises Questions About Fairness",
+        "summary": "In South Korea, high-stakes exams like the university entrance and law school admission tests are crucial for securing jobs and a stable future. The recent case of Lee Jin-woo, who claimed to have aced these exams using simple tricks but was later suspected of cheating with artificial intelligence (AI), has sparked widespread debate about exam integrity.",
+        "articleBody": "Lee Jin-woo's rise from struggling student to perfect scorer on multiple national examinations in South Korea made him an overnight sensation. However, his sudden death at 32 years old brought into sharp focus the intense pressure young people face when pursuing academic success through rigorous testing. His self-help book 'Brain Accel' inspired many like Hee-chan, eager to improve their own results.\n\nThe scandal centered around allegations that both Lee and another prodigy, Han Won-seok, used AI to cheat during exams. While they denied any wrongdoing, the use of technology for such purposes raised significant concerns about fairness within these high-stakes tests. The government responded by implementing unprecedented anti-cheating measures, including a substantial bounty on informants who report cheats.\n\nThis episode has cast doubt over whether students are truly achieving based on merit alone or if external factors play a role in determining outcomes. As Education Minister Choi Kyo-jin resigned amid public outcry, there is now an urgent need to ensure transparency and integrity in South Korea's exam system.",
+        "verificationNotes": "The information provided covers Lee Jin-woo’s case, the impact of AI cheating allegations, and the broader implications for educational exams in South Korea. The source content offers detailed background and context without requiring additional verification.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797744780825-0",
       "title": "AI Call Bots Revolutionize Customer Service: Benefits and Challenges",
