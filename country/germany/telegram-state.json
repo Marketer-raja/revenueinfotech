@@ -1,16 +1,6 @@
 {
-  "offset": 384398698,
-  "activeBatch": {
-    "id": "db0a7521baa017d8f5991d55",
-    "ids": [
-      "4eaa98f5ce847ba3095ce3ce"
-    ],
-    "fingerprints": {
-      "4eaa98f5ce847ba3095ce3ce": "1ae13c399e66c433435de480b837143cc50f683f1d4ebb3fca25fb46d2f0ae87"
-    },
-    "sent": 1,
-    "ready": true
-  },
+  "offset": 384398701,
+  "activeBatch": null,
   "notifiedIds": [
     "f70a74ea865f1bfaebb14c97",
     "0329a44059ca813ca2633c80",
@@ -215,7 +205,8 @@
     "24a0ebeab321e0e15eebb993",
     "7c247dd96c3e4da30c402483",
     "6951fb565b443c463555a42f",
-    "a2a23720aad3bf7ae1e72bb2"
+    "a2a23720aad3bf7ae1e72bb2",
+    "4eaa98f5ce847ba3095ce3ce"
   ],
   "rejectedIds": [
     "f70a74ea865f1bfaebb14c97",

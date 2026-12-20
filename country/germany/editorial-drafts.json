@@ -4800,7 +4800,7 @@
       "researchAvailable": true,
       "contentLength": 1923,
       "finalUrl": "https://stadt-bremerhaven.de/immer-wieder-sonntags-kw-51-digitaler-fuehrerschein-paperless-trade-rebublic-und-claude-widgets/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 278,
       "extractionValidated": true,
@@ -4809,10 +4809,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-20T05:43:21.359Z"
+      "createdAt": "2026-12-20T05:43:21.359Z",
+      "approvedAt": "2026-12-20T06:46:58.173125+00:00",
+      "publishAt": "2026-12-20T06:46:58.173125+00:00"
     }
   ],
   "updated": "2026-12-20T05:43:21.359Z",
