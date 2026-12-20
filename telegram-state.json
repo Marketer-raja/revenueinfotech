@@ -60,5 +60,10 @@
     "3c12c02e1fc1c6e0d368ff39bf22034ba03f79128d5680288f52238e1307ee08",
     "b09a2212a901360e83899a762798c254f91f4952c485840e3cb93ad5e4b6749c"
   ],
-  "active": null
+  "active": {
+    "id": "06751b0c9bb0d049e5a8e5f3",
+    "keys": [
+      "33250231e41aac64b5ed66fdb2cd752a68d2625dbcb5afa493dbffef516f1af3"
+    ]
+  }
 }
