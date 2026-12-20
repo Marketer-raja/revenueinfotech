@@ -1,5 +1,5 @@
 {
-  "offset": 673460430,
+  "offset": 673460431,
   "notifiedIds": [
     "d1e590f6aa1906a15f63abad",
     "0fd04ba2182abce9aa81adb4",
@@ -104,36 +104,18 @@
     "12a6eb3902a0173474b1a235",
     "21304cc19a4e8348f3128c2b",
     "b3b41287bc2b003ce7d16aea",
-    "6c8fdc27fb70dfe26db60558"
+    "6c8fdc27fb70dfe26db60558",
+    "6da55ff18917170c2e8c0659",
+    "4cf61168e96c1ec22cffb571",
+    "9688d4cdc31adfbeb8b3fcb4",
+    "c59734972a3745059956e28a",
+    "be8a33f35039b740dd891d5f",
+    "14db28fad403ae84496578f9",
+    "c5966d96d8a5542d7b604fbe",
+    "35ea3cea7826cb181d53c400",
+    "28e5b4b70333d2448313be2f",
+    "53872115b4fc692e634d6c47"
   ],
   "rejectedIds": [],
-  "activeBatch": {
-    "id": "b7b3c9caefd3351c048d7a3e",
-    "ids": [
-      "6da55ff18917170c2e8c0659",
-      "4cf61168e96c1ec22cffb571",
-      "9688d4cdc31adfbeb8b3fcb4",
-      "c59734972a3745059956e28a",
-      "be8a33f35039b740dd891d5f",
-      "14db28fad403ae84496578f9",
-      "c5966d96d8a5542d7b604fbe",
-      "35ea3cea7826cb181d53c400",
-      "28e5b4b70333d2448313be2f",
-      "53872115b4fc692e634d6c47"
-    ],
-    "fingerprints": {
-      "6da55ff18917170c2e8c0659": "c9ec4e1d59e9b1672295040216ef8cb096cdb9aa21531cff31a0bc1626d4df3f",
-      "4cf61168e96c1ec22cffb571": "98297b4b2e0cb8a2afa6efd504f940d93cb96e1b43e3475c77f514d76d97f1fc",
-      "9688d4cdc31adfbeb8b3fcb4": "7cc729fdf097638369a564e47cd8dc43d72f9452148a2c75634e454e24924cfe",
-      "c59734972a3745059956e28a": "89c045504d7ae0f56401dc6b8a34297e9c2ccf789ada9e4c3e9a4213bd6cdf56",
-      "be8a33f35039b740dd891d5f": "cf6841647ef452fd93ec8727785c33784f7cc87f59bbb85078831aed60e7670c",
-      "14db28fad403ae84496578f9": "3594c13bfbc0e9180292ee2be32c1b137bd64c48757cd48aa0033e18560d6291",
-      "c5966d96d8a5542d7b604fbe": "9f54fab5a595a0464842aad0f92ef52c5e32ab7648d5bdc05b38dcdd6f7c6d71",
-      "35ea3cea7826cb181d53c400": "d53b42e79148ad09ae50a38fabbfb136c9bc27165b0846157f7ba603b0762f03",
-      "28e5b4b70333d2448313be2f": "079a19c4193e6927e2cda3fea890fec57616906e175a2f2ce38974d6e41b6d51",
-      "53872115b4fc692e634d6c47": "08eb17357dbdcb3e5b462bbb42070ab2ec7a0bf7577c1d8941653399bed3edac"
-    },
-    "sent": 10,
-    "ready": true
-  }
+  "activeBatch": null
 }
