@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-20T07:53:23.271Z",
+  "updated": "2026-12-20T10:28:28.423Z",
   "items": [
+    {
+      "id": "n8n-1797762508423-0",
+      "title": "How Security Teams Can Prove Their AI Guardrails Are Effective",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-20T10:28:27.125Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "How Security Teams Can Prove Their AI Guardrails Are Effective",
+        "summary": "Security teams are increasingly turning their attention towards validating the effectiveness of AI guardrails in protecting against prompt injection and other security threats. This article discusses why traditional testing methods fall short and introduces new practices for thorough validation.",
+        "articleBody": "In today’s rapidly evolving technological landscape, artificial intelligence (AI) applications have become integral to many businesses. However, ensuring these systems remain secure remains a significant challenge. Traditional security measures like firewalls and email gateways undergo regular tests by security teams but similar rigorous scrutiny is not yet standard practice for AI applications.\n\nAccording to recent findings from SecurityInfoTech's research, most organizations deploy AI with minimal or no real-world testing beyond initial configuration checks. When leadership asks about the security of an AI application, responses often default to 'we turned on our guardrails.' This response masks potential vulnerabilities that could be exploited by motivated attackers who continually refine their approaches over time.\n\nTo address this gap, experts recommend adopting ‘security control validation’ practices—similar to those used in traditional cybersecurity protocols such as firewall configurations and endpoint detection systems (EDR). The process involves running realistic attacks against deployed AI systems, recording outcomes, fixing any gaps identified during these tests, and retesting after each change.\n\nFor instance, a case study involving Picus Attacker AI demonstrated how even seemingly robust guardrails can fail under persistent testing. In one scenario, the system was tested for an MCP SQL injection attack on account recovery functions. While initial attempts were blocked by both the guardrail and model, subsequent rounds using different techniques eventually succeeded, highlighting critical areas needing improvement.",
+        "verificationNotes": "The information provided is based directly from the source content which discusses security practices in relation to AI applications and provides specific examples of validation methods.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797753203271-0",
       "title": "Acronis Backup Plugin Vulnerabilities Added to U.S. KEV Catalog",
