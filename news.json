@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-20T07:23:37.673Z",
+  "updated": "2026-12-20T07:32:53.828Z",
   "items": [
+    {
+      "id": "n8n-1797751973828-0",
+      "title": "Malicious Actors Use GitHub Bug Reports to Deploy Malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-20T07:32:52.530Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Malicious Actors Use GitHub Bug Reports to Deploy Malware",
+        "summary": "Threat actors are exploiting bug reports on GitHub by posting tailored fake fixes that trick users into running PowerShell commands which install malware.",
+        "articleBody": "Threat actors have begun using malicious comments in open-source projects hosted on GitHub, particularly targeting repositories like OpenAI's Codex and Anthropic's Claude Code. These comments appear as genuine solutions but actually contain harmful code designed to infect systems with malware when executed via a PowerShell command. According to BleepingComputer’s research, 50 such malicious comments were identified across multiple repositories from at least 36 accounts. The tactics used involve personalizing the replies based on specific error strings and version numbers mentioned in original bug reports, making them highly convincing.\n\nEach comment directs users to run a one-line PowerShell command that fetches its payload dynamically through an encoded ZIP archive. This domain (syslog[.]sbs) has been flagged by several security vendors while others remain clean, indicating ongoing efforts to evade detection. Once executed, this process can lead to the installation of unknown loaders or other malware variants.\n\nThe impact extends beyond AI tools; Bambu Studio's issue repository was also targeted along with v2rayN, Audacity, and more. Notably, some developers who fell for these traps reported success after running the commands, highlighting how effective such social engineering tactics are.",
+        "verificationNotes": "Verification notes include direct quotes from a researcher at BleepingComputer regarding their findings on GitHub bug reports containing malicious comments. The article references specific examples like Codex, Claude Code, Bambu Studio, and v2rayN repositories where this tactic has been observed.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797751417673-1",
       "title": "Mitel Confirms Exploitation of Eight Critical Vulnerabilities in MiCollab and MiVoice Solutions",
