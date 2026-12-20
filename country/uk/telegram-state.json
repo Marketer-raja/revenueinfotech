@@ -1,7 +1,7 @@
 {
   "country": "United Kingdom",
   "countryCode": "GB",
-  "offset": 370707182,
+  "offset": 370707183,
   "notifiedIds": [
     "28e14d5a0499e4feecf1efec",
     "ddd632ce3682decdf064b38f",
@@ -80,24 +80,12 @@
     "b3b97ac3473883abf7fcf5d9",
     "89b936b119b2182308ba4bd3",
     "9e46f55e04b92c4c8bbc59b4",
-    "69edf522f529859abed1df5a"
+    "69edf522f529859abed1df5a",
+    "c2d8c901aa55df0c01d72b07",
+    "86881e31d79885fe153ff456",
+    "d34290754206a1801ff5b6a3",
+    "eaaea642f3a4bf026378c126"
   ],
   "rejectedIds": [],
-  "activeBatch": {
-    "id": "6013ba40c82aa96cdadf1fb3",
-    "ids": [
-      "c2d8c901aa55df0c01d72b07",
-      "86881e31d79885fe153ff456",
-      "d34290754206a1801ff5b6a3",
-      "eaaea642f3a4bf026378c126"
-    ],
-    "fingerprints": {
-      "c2d8c901aa55df0c01d72b07": "988c57e0345fcd1f8ef35ed8b9ce95e3c4c1b87c3f0b33f88ddb176ed823ddde",
-      "86881e31d79885fe153ff456": "2062b88f103dc340830d4b893be0e170a87eff1c8d479c140fe23e7163959518",
-      "d34290754206a1801ff5b6a3": "5d2f26bb9d02b0b72f3b0c36319d373a8ef890ceb6d11a207e382d01f2800b93",
-      "eaaea642f3a4bf026378c126": "934ea7373150e9808e0494d1962e187fd59d8971382e998084acf57c0021f96e"
-    },
-    "sent": 4,
-    "ready": true
-  }
+  "activeBatch": null
 }
