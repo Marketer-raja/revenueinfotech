@@ -1639,7 +1639,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "What Albertans need to know about the government cyber breach Canada Canadian technology news",
       "researchContent": "The Alberta government now says it is sorting through who will be contacted regarding some of the personal information of Albertans being accessed during a cybersecurity breach that was revealed yesterday afternoon. On Thursday afternoon, Deputy Minister Ron Anderson provided an update to the media regarding the Government of Alberta’s response to a cybersecurity breach involving Albertans’ personal information. Anderson says a criminal group released Government of Alberta data online, and an investigation has confirmed that some of it is genuine. The Province was notified by the Canadian Centre for Cybersecurity on Dec. 12, 2026, roughly just after noon, and an estimated 500 gigabytes worth of information was there. He says an unauthorized party gained access to government development and testing systems. These systems contained a mix of fictitious testing information, as well as some instances of personal information of Albertans. Some of the confirmed, authentic information within the breach includes personal information such as names, addresses, birth dates, provincial health-care numbers, and social insurance numbers. There is, however, no evidence that health care information beyond the health care number is implicated in the breach, and the Province is validating those records and working to determine who may be affected. “If your information is involved, you will be contacted directly. Be cautious, cautious of anyone who contacts you about this incident and asks for personal or financial information. If you are unsure, contact the government of Alberta directly using trusted contact information,” Anderson said. A specific number of Albertans affected due to the breach was not given, with Anderson pointing to the fact that it happened on a training system that had a combination of fake information and real information mixed in. “We’re looking at all the different records that may be in there, and we have to identify which ones are valid, real individuals, and which ones aren’t.” When asked about why a training program would be using Albertans real information in the first place and not just purely fake data, he says that’s an issue that will be looked into further down the road. “We need to dig into how that information may have gotten into there, and how we can prevent that from happening again. If that was the cause of the issue, we’re still exploring how exactly that data may have gone in there, and what we need to do to prevent something like that in the future.” Within that material, Anderson estimated that there are thousands and thousands of records, and the Province will have to go through each of those records and verify whether they’re one of the training ones, or a real one that will require notifying someone about. The news of the incident impacting an unknown number of Albertans comes on the heels of the federal government announcing on Tuesday that Canadians should prepare for the risk of a digital disruption in the country that could disrupt everyday life, even sharing a checklist of what Canadians can do to better protect themselves. This article was originally published by Daily Hive on Dec. 17, 2026. Header image credit: Shutterstock",
@@ -1658,11 +1658,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-f0474915ac582893",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "alberta-government-investigates-cyber-breach-involving-personal-data-df60c2a81e99",
+      "image": "https://revenueinfotech.com/country/canada/images/df60c2a81e99a9eea6e52a44.svg"
     },
     {
       "creator": "Michael Geist",
@@ -1706,7 +1708,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Expanded Website Blocking and Age Verification for the Internet: How One-Sided Hearings Could Make Bill S-209 Worse and Expand Bill C-34 Canada Canadian technology news",
       "researchContent": "With the lawful access bill receiving royal assent this week and the under-16 social media ban continuing to attract headlines, it is easy to miss yet another dangerous Internet bill currently before Parliament. Bill S-209 would mandate age verification for access to online pornography backed by court-ordered website blocking. Given the potential for broad definitions that could scope in search engines, AI and popular chat sites, the bill raises the prospect of Canadians being required to prove their age to use some of the Internet’s most popular services or even finding those services blocked in Canada. I have been writing about this bill and its predecessors for years, once describing it as the most dangerous Canadian Internet bill you’ve never heard of. It remains below the radar, but after six committee hearings over the past month, there is a real risk it will get even worse. The bill is the longstanding initiative of Senator Julie Miville-Dechêne, who first introduced it in 2020. The previous version, Bill S-210, passed the Senate and reached a House committee before dying on the order paper. The latest version passed the Senate earlier this year and is now being studied by the House of Commons Standing Committee on Human Resources. The bill creates an offence for any organization to make pornographic material available online for commercial purposes to anyone under 18, with fines of up to $250,000 for a first offence, unless the organization uses an age verification or age estimation system prescribed by the government. If a site does not comply with a notice within 20 days, an enforcement agency can ask the Federal Court to order Internet providers to prevent young people from accessing it. Limiting children’s access to pornography is a goal that few would oppose, but the bill does not include a threshold for how much pornographic content a service must carry before it is captured by the law, which means its reach is not limited to pornography sites. Moreover, additional age verification requirements could conflict with Bill C-34, and the website-blocking provisions could expand the Digital Safety Commission’s powers. While the bill poses real risks, there is also ample reason to believe it will not work. Miville-Dechêne admitted to the committee that similar laws in other countries have not “yielded satisfactory results so far,” while MediaSmarts, the Canadian digital literacy organization, said that keeping young people off pornography sites would likely have only a modest impact. The dangers I raised when I appeared before the Senate committee studying the bill last year (I asked to appear before the House committee but was not invited) are easy to identify. The privacy risks start with adults seeking access to lawful content, who would face age checks run by third-party companies using methods the government has yet to approve. This is similar to the concerns with Bill C-34, but could expand beyond social media to search, AI, and chat sites. The website-blocking provisions raise important freedom-of-expression concerns, given the prospect of blocking access to entire lawful sites. The committee hearings could have been a chance to dig into these concerns, but they became one of the most one-sided bill studies in recent memory. The overwhelming majority of the 27 witnesses appeared in support of the bill, and the witness list included an age verification vendor but not a single Internet provider that would be ordered to block sites. The result was a set of hearings that did little to examine the bill’s flaws and instead encouraged MPs to go even further on coverage, age verification, and website blocking. For example, the bill includes an exclusion for services that only incidentally help users search for or access content. After six hearings, MPs still cannot agree on what that means, with Liberal MP Leslie Church suggesting that Reddit, Facebook and search engines are excluded, the Canadian Centre for Child Protection agreeing and calling that “a gap,” and Conservative MP Garnett Genuis insisting that the bill “covers every instance where commercial pornography is available.” There is some momentum toward expanding the bill, as Genuis told the committee he was “certainly happy to discuss an amendment” on search engines, and witnesses urged MPs to narrow the exclusion or otherwise address search engines. Given that Miville-Dechêne says the aim is to cover as many sites as possible, the result could be search engines, Reddit, X, AI chatbots, and other mainstream services facing the same age verification obligations and blocking threat as obvious pornographic sites. The hearings also highlighted how the bill would create an age verification system that is inconsistent with the one the government plans to establish in Bill C-34. That bill has its own age verification requirements for services that provide access to pornographic content, overseen by a new Digital Safety Commission with the power to levy administrative penalties. On the other hand, Bill S-209 relies on an offence, an enforcement agency that has yet to be named (though presumably also the Digital Safety Commission), the Federal Court, and a different standard for what counts as an acceptable age check. An age check could satisfy the Digital Safety Commission under Bill C-34 and still not count under Bill S-209 because cabinet had not prescribed it. The Privacy Commissioner of Canada told the committee the two bills would need to be coordinated to avoid duplication and overlap, yet many witnesses urged Parliament to pass both, leaving Canadians and the services they use subject to two sets of rules and penalties for the same content. Most troubling was the enthusiasm for facilitating website blocking of lawful content. In fact, several witnesses endorsed website blocking, with the Canadian Centre for Child Protection describing the Federal Court process as unworkable and calling for a “lighter-weight process” and the head of a German media regulator urging MPs to “block the content over the ISPs.” Another witness described blocking as “really powerful” and wondered how it could be added to Bill C-34, a suggestion that should set off alarm bells given the possibility that a service caught by the under-16 social media ban could end up blocked for all Canadians. Conservative MPs have spent the Heritage committee hearings on Bill C-34 warning about censorship and the risks to freedom of expression, yet the party is championing mandated age verification and court-ordered website blocking in Bill S-209. Meanwhile, most Liberal MPs voted against the previous version of the bill in 2023, but their MPs on the committee now appear focused on how to fit it within Bill C-34. Briefing materials prepared for Canadian Heritage Minister Marc Miller and released this week acknowledge continuing concerns with the bill’s implementation costs and website blocking provisions and describe the difference in the services covered by the two bills as “the key challenge in opposing Bill S-209,” before suggesting that the answer is to emphasize that more services could be brought into Bill C-34. In other words, the government may be preparing to oppose the bill, but its plan appears to involve expanding its social media regulation bill. The committee seems largely uninterested in hearing the concerns, but it is accepting written briefs until January 8th. The bottom line is that MPs should reject calls to expand Bill S-209, keep website blocking out of Bill C-34, and defeat the bill.",
@@ -1725,11 +1727,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-9286ea9a800461f0",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "canadian-internet-bill-s-209-raises-alarms-over-mandatory-age-verifica-0f829a2c1acd",
+      "image": "https://revenueinfotech.com/country/canada/images/0f829a2c1acdef548b0e1ecc.svg"
     },
     {
       "creator": "Knowlton Thomas",
@@ -1766,7 +1770,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "AI in 2027: A Career Killer or Job Creator in Canada? Canada Canadian technology news",
       "researchContent": "Staffing firm Randstad Canada has published five labour-market predictions for the year ahead. Unsurprisingly, much of the content oriented around the white-hot technology everyone now knows as AI. During 2026, Randstad says, AI mainly altered the tasks inside existing jobs rather than eliminating those jobs outright. Next year, the company expects the technology to reshape the structures around the work as well, from team design and management layers to how professionals assemble a career. That is a more optimistic read than the anxiety that has followed many recent AI announcements. Statistics Canada research covered by TechTalent.ca found young tech workers facing a hiring slowdown, but AI was not the whole story. Randstad’s prediction is that AI will generate fresh demand, and with it, fresh employment. For example, the company reports that 86% of employers are enlarging technology teams. Second, Randstad expects delivery models to be rebuilt and corporate hierarchies to flatten. When routine work is automated, organizations don’t need to go lean on labour—instead they can invest in teams with human-centric skills. Those human skills, Randstad says, become more valuable as the administrative load shrinks, a theme TechTalent has also heard from AI leaders telling workers to adapt as agents enter the enterprise. Third, specialists are expected to broaden beyond their traditional lanes. As AI takes on more analysis and information handling, experts will be pulled into projects sooner and asked to work directly with business teams. Their value will lie less in producing a narrow technical answer and more in applying judgment where commercial decisions are being made. Fourth, flexibility will take a larger place in hiring strategy. With skill requirements changing quickly, employers are mixing permanent staff, contract talent, and internal training rather than relying on a single route to fill every gap. Randstad says 63% of employers already favour flexible talent for AI-related needs, while 92% recruit through digital platforms. Finally, Randstad expects professionals to build more independent and diversified careers. AI tools lower the cost of working independently, making it easier for people to combine assignments and develop multiple income streams. The firm’s numbers suggest workers are already moving that way: 73% of AI and technology job advertisements prioritize practical skills and certifications over degrees, and 50% of workers would rather diversify their income than rely on one employer. Employers remain careful, some sectors still face urgent shortages, and AI is altering employer requirements, team structures, and day-to-day workflows, according to Randstad Canada.",
@@ -1785,11 +1789,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-6b9586d3a93a598d",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "randstad-canada-predicts-ai-will-reshape-labour-market-and-create-new-a3580ee87e12",
+      "image": "https://revenueinfotech.com/country/canada/images/a3580ee87e12a04b8d9da358.svg"
     },
     {
       "creator": "Trevor Nichols",
@@ -1829,7 +1835,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Agentic AI is exposing the cost of Canada’s open banking delays Canada Canadian technology news",
       "researchContent": "In recent weeks, many of the largest financial institutions in Canada and the US have begun to block AI agents that are seeking to access consumer accounts, citing security, authorization, and liability concerns. TD Bank, for instance, stated that it would block all third-party personal AI agents from direct access to customer banking information in cases where authentication is required, while CIBC has also expressed opposition to allowing AI agents to access customer information. “The risks posed by agents should not be used to reopen questions that policymakers have already spent years answering.” Rebecca Mulholland, Allon Advisors TD’s position is narrower than it may first appear. It applies where authentication is required, which in practice means agents logging in with a customer’s username and password. This is essentially screen scraping, and banks are right to resist it. But the fix is secure, standardized access, not a blanket block. More broadly, these concerns risk conflating two different things: allowing a consumer-authorized service to securely access financial data, and allowing an AI agent to take actions with a consumer’s money. That distinction should become the foundation of the policy response to agentic AI. Banks should be cautious about write access, but restricting read access or delaying the open banking infrastructure needed to provide it securely would take financial services in the wrong direction. Here, the distinction between access and action matters. Questions about whether AI agents should be able to initiate payments, transfer funds, or make financial decisions on a customer’s behalf are fundamentally different from questions about whether consumers should be able to safely share their financial information with a service they choose to use. The risks posed by agents should not be used to reopen questions that policymakers have already spent years answering about consumer-permissioned data access. Canada has already committed to a consumer-driven banking framework built around secure, permissioned access to financial data. With implementation underway, the focus should be on completing that framework, not revisiting its underlying principles. The arrival of agentic AI doesn’t weaken the case for consumer-driven banking; if anything, it reinforces it. Policymakers do not need to regulate “AI agents” as a single new category. They should regulate what those agents are actually authorized to do. The Financial Data and Technology Association (FDATA), where I am a senior policy advisor, has proposed a framework that separates agentic activity into three categories: read, instruct, and transact. For read access, the policy path is already clear: Canada should complete implementation of consumer-driven banking. For instruct and transact activities, policymakers should start with the laws and regulatory obligations that already apply to the underlying activity. An AI agent initiating a payment should not escape payments regulation simply because AI is involved. Nor should an agent providing regulated financial advice operate outside rules that would apply if the same activity were carried out through another channel. Regulate the activity, not the technology. What cannot happen is for legitimate concerns about transactional AI agents to become a rationale for restricting consumer-permissioned data access altogether. Read access and transactional authority are not the same thing. Treating them as though they carry equivalent risks would entrench screen scraping and credential sharing while slowing the adoption of the standardized interfaces that can make financial data access safer. The immediate priority should be straightforward: banks and policymakers need to finish the work already underway on standardized API-based read access. Agentic AI is not a reason to pause that work; it is a reason to accelerate it. Every month of delay is another month in which Canadians who want these tools have little choice but to hand over their banking credentials, and in which Canadian fintech companies look to markets like the United Kingdom and Australia, where secure access is already in place. Secure APIs create a much stronger foundation for determining what a third party is authorized to access, how long that permission lasts, and how it can be revoked than the credential-sharing practices they are intended to replace. “Regulate the activity, not the technology.” Rebecca Mulholland, Allon Advisors Other jurisdictions, including Australia, Brazil, the European Union, and the United Kingdom, have already demonstrated that delegated financial actions can be built on top of secure financial infrastructure. Canada does not need to start from scratch. Its own second phase of consumer-driven banking, covering payment initiation, is tied to the Real-Time Rail, which the Bank of Canada designated as a prominent payment system effective on Nov. 9. That is the natural home for agentic payments. Banks are right to demand stronger protections before AI agents are given authority to move money or alter customer accounts. They are not right to use those risks as a reason to restrict consumers’ ability to securely share their financial data. Agentic AI has arrived before Canada’s open banking framework is fully ready for it.The answer isn’t to close the door; it’s to finish building the rules and infrastructure that determine who can walk through it, what they are allowed to do, and who is responsible when something goes wrong.",
@@ -1848,11 +1854,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-ab4aa38fc73576a5",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "agentic-ai-highlights-urgent-need-to-accelerate-canada-s-open-banking-122904c73c1a",
+      "image": "https://revenueinfotech.com/country/canada/images/122904c73c1ac3f8c7bbdfd7.svg"
     },
     {
       "creator": "Bradly Shankar",
@@ -1892,7 +1900,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Canada has discussed AI regulations with OpenAI and Anthropic: Carney Canada Canadian technology news",
       "researchContent": "Prime Minister Mark Carney says he recently met with tech companies to discuss AI regulations. Speaking to reporters yesterday in Ottawa, Carney confirmed talks had been held with tech giants OpenAI and Anthropic in regards to AI safety and cybersecurity. According to Carney, they talked about how AI models can improve “at an exponential rate,” leading these companies to call for “regulation and control of the speed with which AI is developed.” However, he didn’t mention what, if anything, may actually come from those talks, including what, exactly, regulation would even look like. In September, Canada outlined guidelines that AI companies should follow when creating data centres in Canada, but it didn’t include any actual legislation. And frankly, it’s a little hard to believe that tech companies would call for greater regulation of their big AI cash cow. After all, we continue to hear new reports of the extent of OpenAI’s negligence regarding how ChatGPT aided the perpetrator of the Feb. 2026 mass shooting in Tumbler Ridge, B.C. Or take Microsoft, whose president Brad Smith has very publicly urged governments to better regulate AI, even after the company has been happily investing tens of billions into the technology without issue. Carney’s comments also come the same week his government issued guidelines for Canadians to follow in the event that cyberattacks cause digital disruptions. This includes tips like saving emergency cash, keeping printed records of important documents and maintaining multi-factor authentication (MFA) on your devices. Of course, this sort of thing is just good practice in general considering disruptions can be caused for other, non-malicious reasons, like the infamous Rogers outage in 2022 that effectively crippled a huge part of Canada. In related news, Carney was recently fined a whopping $100 by Canada’s ethics watchdog for not disclosing his friendship with Daniel Goldberg, the CEO of Ottawa-based satellite company Telesat. The operator is particularly noteworthy because it’s one of a few Canadian companies that offer alternatives to Texas-based Starlink, which is prominently used across the country. Carney has previously talked about the importance of Canada diversifying from U.S. companies like Starlink as part of a larger push to attain digital sovereignty. Image credit: Shutterstock Via: Global News",
@@ -1911,11 +1919,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-572da4eaa90c3594",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "prime-minister-mark-carney-confirms-ai-regulation-talks-with-openai-an-bef3aa2255c5",
+      "image": "https://revenueinfotech.com/country/canada/images/bef3aa2255c54c13bc801f2a.svg"
     },
     {
       "creator": "Matthew Mountjoy",
@@ -1956,7 +1966,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Canadian VPN company Windscribe to leave Canada over Bill C-22 Canada Canadian technology news",
       "researchContent": "The first domino has fallen; Canadian VPN company Windscribe announced it will move its operations out of Canada after Bill C-22 became law. For context, Bill C-22 would require tech companies to add backdoors to encryption as well as secretly order companies to store up to six months of user metadata. The government positioned the law as giving law enforcement the tools to investigate and respond to more modern criminal cases. However, opponents say it not only expands police and intelligence powers but also adds a major security risk that could be exploited to expose valuable data. The company stated in its press release that “Unfortunately, because of a new law passed by the Canadian government, Bill C-22, the Lawful Access Act, we are forced to make a difficult decision: stay in Canada while weakening our privacy protections under the new law, or leave this country to continue protecting our users. We have chosen to leave.” The company went on to say that it initially chose Canada back when it started in 2016 due to its privacy laws, which “offered some of the best protections in the world when it came to operating a no-logs VPN,” but then went on to say that now it “looks much different.” Windscribe isn’t the first company to consider leaving Canada over this; private messaging app Signal threatened a complete departure over the bill, while companies like Apple, Google, and Meta have all been outspoken against the issue, with Apple saying that it “will never” add a backdoor to its end-to-end encryption. Source: Windscribe Header image credit: Windscribe",
@@ -1975,11 +1985,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-d044940453d75fc2",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "canadian-vpn-provider-windscribe-relocating-operations-following-passa-39c394355073",
+      "image": "https://revenueinfotech.com/country/canada/images/39c39435507382e01516d3e4.svg"
     },
     {
       "creator": "Jonathan Lamont",
@@ -2018,7 +2030,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "CRTC says credit card fees don’t ‘fall within its mandate’ Canada Canadian technology news",
       "researchContent": "The Canadian Radio-television and Telecommunications Commission (CRTC) won’t be taking action on credit card fees charged by carriers. In a letter shared with MobileSyrup on Dec. 17, 2026, Scott Hutton, the commission’s Secretary General and Executive Vice-President, responded to an application filed earlier this year over credit card fees carriers charge to customers. Hutton wrote that the CRTC recognizes the concerns, but suggested other organizations would be better at tackling the issue. “The Commission recognizes your concerns related to credit card surcharges, including their impact on consumers. The Commission considers that this matter does not fall within its mandate and may more appropriately be addressed by the Financial Consumer Agency of Canada (FCAC) as the organization responsible for regulating these surcharges.” Hutton goes on to say that the FCAC is responsible for oversight of Canada’s Code of Conduct for the Payment Card Industry. As such, the CRTC dismissed the application. The issue stems from the recent Rogers decision to apply a credit card processing fee starting Jan. 17, 2027. The carrier said it would apply the fee when customers use a credit card to pay for their phone or internet bill and that it would cover the fees that credit card companies charge Rogers. In a statement to MobileSyrup at the time, Rogers said credit card fees amount to roughly $150 million per year — frankly, a drop in the bucket considering how much revenue the company rakes in. Notably, Telus tried to charge a credit card processing fee back in 2022. At the time, the CRTC expressed concern over the fee but admitted carriers didn’t need the commission’s permission to charge those fees. Then-CRTC chair Ian Scott said the telecom industry should “treat Canadians with respect and do better.” About a year later, Telus reversed course, telling CBC News that it heard customers’ concerns about the processing fee. This CRTC decision comes weeks after the commission determined Rogers, Bell, and Telus violated its new junk fee rules with their device setup and SIM card charges. The carriers have until Dec. 27, 2026, to stop charging the prohibited fees. Unfortunately, it seems the credit card charges don’t count as ‘junk’ fees.",
@@ -2037,11 +2049,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-5e24c47f6ea6bccb",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "crtc-declines-jurisdiction-over-telecom-credit-card-surcharges-4aa3182065c7",
+      "image": "https://revenueinfotech.com/country/canada/images/4aa3182065c785b714ca671d.svg"
     },
     {
       "creator": "Irish Mae Silvestre",
@@ -2079,7 +2093,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Staples Canada faces class action lawsuit after two data breaches Canada Canadian technology news",
       "researchContent": "Canadians could be part of a brand-new class-action lawsuit against Staples Canada, known for office supplies, furniture, technology, and business services. On Dec. 15, Consumer Law Group (CLG) announced that it filed a national class-action lawsuit at the Ontario Superior Court of Justice against Staples Canada and Bureau en Gros, the French retail banner for Staples. The lawsuit centres on two data breaches that allegedly “exposed and compromised the private and confidential information of numerous Canadian consumers.” According to the lawsuit, Staples customers received notification from the company on Nov. 20, 2026, informing them that a “security incident” occurred between Nov. 1 and 5, 2026. The notice stated that customers’ confidential and personal information had been compromised and stolen. This included contact details, order summaries, and encrypted passwords for accounts containing additional personal information. The lawsuit states that Staples didn’t disclose how many Canadians were affected by the data breach or provide monitoring or identity protection services to “mitigate the significant risks posed by the theft of their personal and confidential information.” Then, on Dec. 7, 2026, Staples customers received another email stating that a second data breach had occurred on or about Nov. 7, 2026. According to the notice, an unauthorized third party managed to access customers’ personal details, contact details, addresses, payment methods, partial payment card numbers and expiry dates. However, it added that full payment card numbers and security codes or passwords were not exposed. Similar to the first data breach, the lawsuit states that customers weren’t offered credit monitoring or identity theft protection services. “As of Dec. 8, 2026, it does not appear that Staples informed the Office of the Privacy Commissioner of Canada or provincial privacy commissioners of either of the data breaches, despite their legal obligations to do so,” reads the online notice. “Consumer Law Group believes action must be taken for all individuals who provided personal or otherwise confidential information to Staples.” The lawsuit alleges that the company failed to take adequate steps to protect customers’ sensitive personal information, describing its actions as “grossly negligent.” It further alleges that Staples breached the Consumer Protection Act and other provincial and territorial consumer protection acts. Daily Hive has reached out to Staples for a comment regarding these allegations. Are you eligible? You could be part of the lawsuit if you live in Canada and your personal information was compromised in the data breach incidents. How much could you get? The lawsuit has yet to be certified, and the amount of damages being sought on behalf of affected Canadians has not yet been determined. This article was originally published by Daily Hive on Dec. 17, 2026 Image Credit: Shutterstock",
@@ -2098,11 +2112,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-26e9edc6a67cf968",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "staples-canada-faces-national-class-action-lawsuit-following-two-data-b3346cb3d2bf",
+      "image": "https://revenueinfotech.com/country/canada/images/b3346cb3d2bfab5dbbad8ab8.svg"
     },
     {
       "creator": "Josh Scott",
@@ -2144,7 +2160,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Arca secures $84-million USD carbon removal deal for its first Québec project Canada Canadian technology news",
       "researchContent": "Shopify-backed carbon removal credit buyer Frontier Climate has agreed to its largest purchase from a single company, Arca Climate Technologies. The news: The $84-million USD ($121-million CAD) agreement will support Vancouver cleantech startup Arca’s first commercial project in Canada, Project AMI, the company announced Thursday. With Project AMI, Arca plans to establish a plant at the former Bell asbestos mine in Thetford Mines, Québec, designed to remove 24,000 tonnes of carbon dioxide (CO₂) annually using its technology. US-based Frontier is a coalition of tech companies built to accelerate carbon removal efforts. Members like Ottawa-based e-commerce giant Shopify, Silicon Valley payments provider Stripe, and frontier AI model maker Anthropic have agreed to buy nearly 171,000 tonnes worth of permanent carbon dioxide removal from Arca between 2031 and 2039. Fellow Frontier member Google will also provide upfront capital. From the source: “Frontier’s buyers have looked at every carbon removal pathway in the world, and they have made their largest purchase on mine tailings in Québec,” Arca CEO Paul Needham said in a statement. “Canada has the right geology, mining capacity, and intellectual property. Permanent carbon removal paired with the remediation of hazardous mining materials is a win for the climate and for the community.” The context: Arca is a University of British Columbia spinout developing tech, including a reactor that uses microwave energy and thermal heating, designed to remove atmospheric CO₂ from alkaline mining waste and lock it into rock for 10,000 years. The startup aims to generate credits it can market to companies with climate impact reduction commitments, while also recovering critical metals to sell. Frontier deal lead and head of deployment strategy Judy Savitskaya singled out surficial mineralization—the carbon-capture approach to accelerate the natural process of carbon mineralization—as having the potential to become “carbon removal’s highest-volume, lowest-cost pathway.” Savitskaya expects Arca’s project to answer lingering questions necessary to make this nascent approach commercially viable, including how these materials react with CO₂ over time in real-world settings. Frontier also struck a more than $31-million USD deal to buy carbon removal credits from Dartmouth, Nova Scotia’s Planetary Technologies last year. Final thought: For Arca, this deal and broader initiative build on its 2025 demonstration down under with Australian mining firm BHP. Arca holds more than $300 million CAD in signed offtake and prepurchase agreements, including Microsoft’s largest mineralization purchase to date for nearly 300,000 tonnes over 10 years, as well as a Government of Canada national standing offer for carbon removal credits.",
@@ -2163,11 +2179,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-1b486e5ed74f4918",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "vancouver-cleantech-startup-arca-secures-84-million-usd-carbon-removal-20bc27debe4f",
+      "image": "https://revenueinfotech.com/country/canada/images/20bc27debe4fbd13d52cefcf.svg"
     },
     {
       "creator": "Laine Mitchell",
@@ -2206,7 +2224,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Alberta says attackers accessed ‘some’ personal data in recent breach Canada Canadian technology news",
       "researchContent": "The Alberta government revealed on Wednesday that it is investigating and responding to a cybersecurity incident involving the Province’s information technology systems. In a Facebook post, MLA for Strathcona-Sherwood Park and Minister of Technology and Innovation Nate Glubish stated that the Province is “working to assess the full scope and impact of this incident and are aware that, unfortunately, some personal information of Albertans was accessed.” Glubish went on to say that protecting Albertans’ personal information and ensuring the security of government systems and services are of “the utmost importance to the Government of Alberta,” and any of the impacted individuals will be notified and given guidance on how they can protect themselves. “Since becoming aware of this incident, we have taken proactive steps to protect privacy and secure government systems. Governments around the world are facing increasingly sophisticated cyberattacks. We know that no organization is immune to cyber threats, which is why Alberta continues to invest in modernizing our systems, enhancing our cybersecurity controls, and supporting the strongest privacy protections in Canada,” the post stated. Glubish added that further updates on the cybersecurity breach will be provided as appropriate. The post did not say when the breach occurred. Daily Hive reached out to the Province for more information regarding this breach, but as of writing, has not heard back. The news of the incident impacting an unknown number of Albertans comes on the heels of the federal government announcing on Tuesday that Canadians should prepare for the risk of a digital disruption in the country that could disrupt everyday life, even sharing a checklist of what Canadians can do to better protect themselves.",
@@ -2225,11 +2243,13 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-20T07:07:50.089760+00:00",
       "id": "ca-1104749716467f19",
       "createdAt": "2026-12-20T07:06:47.648Z",
       "approvedAt": "2026-12-20T07:07:47.157590+00:00",
-      "publishAt": "2026-12-20T07:07:47.157590+00:00"
+      "publishAt": "2026-12-20T07:07:47.157590+00:00",
+      "slug": "alberta-government-investigates-cybersecurity-incident-involving-perso-528cdec8c383",
+      "image": "https://revenueinfotech.com/country/canada/images/528cdec8c383aa4233f1149c.svg"
     }
   ],
   "updated": "2026-12-20T07:06:47.648Z",
