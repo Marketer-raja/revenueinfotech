@@ -4941,7 +4941,7 @@
       "researchAvailable": true,
       "contentLength": 1459,
       "finalUrl": "https://stadt-bremerhaven.de/proton-translate-kostenloser-uebersetzer-setzt-auf-privatsphaere/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 227,
       "extractionValidated": true,
@@ -4950,10 +4950,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:34:01.844Z"
+      "createdAt": "2026-12-21T14:34:01.844Z",
+      "approvedAt": "2026-12-21T14:35:00.201860+00:00",
+      "publishAt": "2026-12-21T14:35:00.201860+00:00"
     },
     {
       "title": "German Civil Protection Agency Advises Citizens to Stockpile Supplies Amid Rising AI‑Related Cyber‑Attack Concerns",
@@ -4984,7 +4986,7 @@
       "researchAvailable": true,
       "contentLength": 1945,
       "finalUrl": "https://www.heise.de/news/KI-Update-kompakt-Mistral-Datenschutz-Claude-Conjectures-PIN-Diebstahl-11566133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 279,
       "extractionValidated": true,
@@ -4993,10 +4995,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:34:01.845Z"
+      "createdAt": "2026-12-21T14:34:01.845Z",
+      "approvedAt": "2026-12-21T14:35:00.201860+00:00",
+      "publishAt": "2026-12-21T14:35:00.201860+00:00"
     },
     {
       "title": "Apple Secures $8.5 Billion Micron Deal for US‑Made Modem RAM",
@@ -5027,7 +5031,7 @@
       "researchAvailable": true,
       "contentLength": 1703,
       "finalUrl": "https://www.heise.de/news/Deal-mit-Micron-Apple-kauft-Modemspeicher-fuer-Milliarden-made-in-USA-11568223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 258,
       "extractionValidated": true,
@@ -5036,10 +5040,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:34:01.845Z"
+      "createdAt": "2026-12-21T14:34:01.845Z",
+      "approvedAt": "2026-12-21T14:35:00.201860+00:00",
+      "publishAt": "2026-12-21T14:35:00.201860+00:00"
     },
     {
       "title": "Palit Launches AI‑Focused Mini PCs with Nvidia RTX Spark and AMD Strix Halo",
@@ -5070,7 +5076,7 @@
       "researchAvailable": true,
       "contentLength": 1612,
       "finalUrl": "https://www.computerbase.de/news/pc-systeme/mini-pcs-statt-grafikkarten-palit-bringt-kleine-pcs-mit-nvidia-rtx-spark-und-amd-chips.100935/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 255,
       "extractionValidated": true,
@@ -5079,10 +5085,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:34:01.846Z"
+      "createdAt": "2026-12-21T14:34:01.846Z",
+      "approvedAt": "2026-12-21T14:35:00.201860+00:00",
+      "publishAt": "2026-12-21T14:35:00.201860+00:00"
     },
     {
       "title": "Germany Surpasses Three-Million Stationary Battery Storage Units",
@@ -5113,7 +5121,7 @@
       "researchAvailable": true,
       "contentLength": 1343,
       "finalUrl": "https://stadt-bremerhaven.de/batteriespeicher-deutschland-knackt-die-marke-von-drei-millionen/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 203,
       "extractionValidated": true,
@@ -5122,10 +5130,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:34:01.852Z"
+      "createdAt": "2026-12-21T14:34:01.852Z",
+      "approvedAt": "2026-12-21T14:35:00.201860+00:00",
+      "publishAt": "2026-12-21T14:35:00.201860+00:00"
     },
     {
       "title": "Apple Releases iOS 27.3 with New Health App and Security Fixes, but Some Features Still Unavailable in Germany",
@@ -5156,7 +5166,7 @@
       "researchAvailable": true,
       "contentLength": 1627,
       "finalUrl": "https://t3n.de/news/ios-27-3-iphone-update-funktionen-health-siri-exploits-1771753/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 256,
       "extractionValidated": true,
@@ -5165,10 +5175,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:34:01.852Z"
+      "createdAt": "2026-12-21T14:34:01.852Z",
+      "approvedAt": "2026-12-21T14:35:00.201860+00:00",
+      "publishAt": "2026-12-21T14:35:00.201860+00:00"
     },
     {
       "title": "Berlin TV Group Expands HD Offerings on Astra 19.2°E Satellite",
@@ -5199,7 +5211,7 @@
       "researchAvailable": true,
       "contentLength": 1559,
       "finalUrl": "https://stadt-bremerhaven.de/berliner-fernseh-gruppe-drei-neue-hd-sender-ueber-astra-192-ost/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 215,
       "extractionValidated": true,
@@ -5208,10 +5220,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:34:01.853Z"
+      "createdAt": "2026-12-21T14:34:01.853Z",
+      "approvedAt": "2026-12-21T14:35:00.201860+00:00",
+      "publishAt": "2026-12-21T14:35:00.201860+00:00"
     }
   ],
   "updated": "2026-12-21T14:34:01.853Z",
