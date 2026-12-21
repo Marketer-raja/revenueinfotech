@@ -5505,7 +5505,7 @@
       "researchAvailable": true,
       "contentLength": 1227,
       "finalUrl": "https://stadt-bremerhaven.de/firefox-162-0-2-fixes-fuer-webrtc-und-abstuerze/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 187,
       "extractionValidated": true,
@@ -5514,10 +5514,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T15:14:03.570Z"
+      "createdAt": "2026-12-21T15:14:03.570Z",
+      "approvedAt": "2026-12-21T15:15:02.071623+00:00",
+      "publishAt": "2026-12-21T15:15:02.071623+00:00"
     },
     {
       "title": "Finnish Jolla Unveils Google‑Free Sailfish OS Tablet with Optional E‑Ink Cover",
@@ -5548,7 +5550,7 @@
       "researchAvailable": true,
       "contentLength": 1702,
       "finalUrl": "https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 281,
       "extractionValidated": true,
@@ -5557,10 +5559,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T15:14:03.570Z"
+      "createdAt": "2026-12-21T15:14:03.570Z",
+      "approvedAt": "2026-12-21T15:15:02.071623+00:00",
+      "publishAt": "2026-12-21T15:15:02.071623+00:00"
     }
   ],
   "updated": "2026-12-21T15:14:03.570Z",
