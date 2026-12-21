@@ -5270,7 +5270,7 @@
       "researchAvailable": true,
       "contentLength": 1600,
       "finalUrl": "https://stadt-bremerhaven.de/wero-126-millionen-anmeldungen-in-deutschland/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 247,
       "extractionValidated": true,
@@ -5279,10 +5279,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:44:32.190Z"
+      "createdAt": "2026-12-21T14:44:32.190Z",
+      "approvedAt": "2026-12-21T14:45:41.772594+00:00",
+      "publishAt": "2026-12-21T14:45:41.772594+00:00"
     },
     {
       "title": "Mozilla Firefox 162.0.2 Adds Arc Browser Import and New Command‑Line Option",
@@ -5313,7 +5315,7 @@
       "researchAvailable": true,
       "contentLength": 1724,
       "finalUrl": "https://winfuture.de/downloadvorschalt,2937.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 254,
       "extractionValidated": true,
@@ -5322,10 +5324,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:44:32.191Z"
+      "createdAt": "2026-12-21T14:44:32.191Z",
+      "approvedAt": "2026-12-21T14:45:41.772594+00:00",
+      "publishAt": "2026-12-21T14:45:41.772594+00:00"
     },
     {
       "title": "Microsoft Refines Windows 11 File Explorer with 2026 Enhancements",
@@ -5356,7 +5360,7 @@
       "researchAvailable": true,
       "contentLength": 1872,
       "finalUrl": "https://winfuture.de/news,163461.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 284,
       "extractionValidated": true,
@@ -5365,10 +5369,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:44:32.191Z"
+      "createdAt": "2026-12-21T14:44:32.191Z",
+      "approvedAt": "2026-12-21T14:45:41.772594+00:00",
+      "publishAt": "2026-12-21T14:45:41.772594+00:00"
     }
   ],
   "updated": "2026-12-21T14:44:32.191Z",
