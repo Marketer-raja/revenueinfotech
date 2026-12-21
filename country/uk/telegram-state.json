@@ -1,7 +1,7 @@
 {
   "country": "United Kingdom",
   "countryCode": "GB",
-  "offset": 370707186,
+  "offset": 370707187,
   "notifiedIds": [
     "28e14d5a0499e4feecf1efec",
     "ddd632ce3682decdf064b38f",
@@ -95,18 +95,9 @@
     "427ff72c89e84cc5607be7b6",
     "c6370a0f25cbc435aba8b781",
     "0949ea9f51909ebe28942e32",
-    "168cbf73374fc6384ffa0cc8"
+    "168cbf73374fc6384ffa0cc8",
+    "578b376c989f13807aafc9df"
   ],
   "rejectedIds": [],
-  "activeBatch": {
-    "id": "ad3eedb674d054c6216ff81e",
-    "ids": [
-      "578b376c989f13807aafc9df"
-    ],
-    "fingerprints": {
-      "578b376c989f13807aafc9df": "490d4f4d3f6821ef45952e77600995469c5a9311d65e41d9bcfe1f4d23db6470"
-    },
-    "sent": 1,
-    "ready": true
-  }
+  "activeBatch": null
 }
