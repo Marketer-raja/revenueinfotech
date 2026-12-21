@@ -1,4 +1,37 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "295a25a62ac8a25985c8c870",
+      "title": "Cybersecurity Researchers Uncover Malware Families Targeting Mobile Devices through Fraudulent Investment Platform",
+      "summary": "ESET researchers have disclosed two new mobile malware families—GhostBroker for Android and DarkSwordBroker for iOS—that are distributed via the fraudulent online investment platform AuroraEx. These threats exploit vulnerabilities to gain root access on devices and steal cryptocurrency wallet data.",
+      "articleBody": "In a recent development, cybersecurity experts from ESET revealed that fraudsters operating under the guise of an alleged investment opportunity called AuroraEx are distributing malicious software targeting both Android and iPhone users. The threat actors behind this scheme deploy GhostBroker on Android phones and DarkSwordBroker on iPhones.\n\nAccording to ESET's research team Lukáš Štefanko and Lukáš Kolaja, GhostBroker is equipped with 133 exploit profiles designed to target various device models and firmware versions. Once successfully exploited, it gains root privileges enabling unauthorized activities without user interaction. Similarly, DarkSwordBroker masquerades as a free VPN app named AuraTunnel but aims at collecting keychain data from more than 150 cryptocurrency wallet applications including Trust Wallet, MetaMask, Coinbase, Phantom, Rabby, Cake Wallet, and imToken.\n\nAuroraEx was initially launched in May 2025 on the web before transitioning into an operating system-specific application on October 29, 2026. The platform is part of what ESET describes as a romance baiting scam designed to trick investors by offering lucrative opportunities in cryptocurrencies, foreign exchange, commodities, and precious metals. Users are directed towards downloading apps when logging onto their accounts through mobile browsers, which then triggers malicious behavior.",
+      "author": "RevenueInfoTech Editorial Desk",
+      "source": "thehackernews.com",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "category": "Security",
+      "sources": [],
+      "section": "latest",
+      "status": "scheduled",
+      "editorApproved": true,
+      "publishAt": "2026-12-21T14:53:46.576294+00:00"
+    },
+    {
+      "id": "6055157d4cefa543bd6b4f30",
+      "title": "US-China Tech Tensions Escalate as New Chip Controls Pass Senate",
+      "summary": "The US Congress is set to vote on new laws aimed at restricting China’s access to advanced AI chips. The move follows a scandal involving Nvidia's CEO and accusations that his company was smuggling chips into the country.",
+      "articleBody": "In an escalating tech rivalry between the United States and China, U.S. lawmakers are poised to pass legislation designed to curb Beijing’s access to cutting-edge artificial intelligence (AI) technology. This comes after revelations about Nvidia CEO Jensen Huang's affair with a suspected Chinese spy raised concerns over potential illegal diversion of high-tech components.\n\nOn Monday, the House of Representatives will consider these measures following their unanimous Senate approval earlier this week. These new controls would impose restrictions on countries building equipment containing US-made AI chips and require firms like Nvidia to track semiconductors more rigorously to prevent unauthorized transfers to restricted nations. The move is seen as critical for maintaining America's lead in AI technologies deemed vital for both economic competitiveness and military superiority.\n\nChina has reacted strongly against what it perceives as an abuse of export control powers by the U.S., warning that 'resolute' actions may follow if such laws are enacted. Last year’s tensions escalated when China banned exports of rare earths, elements essential for manufacturing smartphones among other devices; although a temporary suspension was agreed upon earlier this year, its expiration date looms on January 10th, 2027.",
+      "author": "RevenueInfoTech Editorial Desk",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "category": "Technology",
+      "sources": [],
+      "section": "latest",
+      "status": "scheduled",
+      "editorApproved": true,
+      "publishAt": "2026-12-21T14:53:46.576294+00:00"
+    }
+  ],
   "lastReleasedAt": "2026-12-21T14:45:28.741407+00:00"
 }
