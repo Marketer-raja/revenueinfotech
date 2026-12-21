@@ -2176,14 +2176,15 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "draft",
-      "editorApproved": false,
-      "approvedAt": null,
+      "status": "scheduled",
+      "editorApproved": true,
+      "approvedAt": "2026-12-21T14:36:45.339927+00:00",
       "rejectedAt": null,
       "published": false,
       "telegramNotified": false,
       "image": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "publishAt": "2026-12-21T14:36:45.339927+00:00"
     },
     {
       "id": "uk-808a2763",
@@ -2218,14 +2219,15 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "draft",
-      "editorApproved": false,
-      "approvedAt": null,
+      "status": "scheduled",
+      "editorApproved": true,
+      "approvedAt": "2026-12-21T14:36:45.339927+00:00",
       "rejectedAt": null,
       "published": false,
       "telegramNotified": false,
       "image": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "publishAt": "2026-12-21T14:36:45.339927+00:00"
     },
     {
       "id": "uk-4f9642e8",
@@ -2260,14 +2262,15 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "draft",
-      "editorApproved": false,
-      "approvedAt": null,
+      "status": "scheduled",
+      "editorApproved": true,
+      "approvedAt": "2026-12-21T14:36:45.339927+00:00",
       "rejectedAt": null,
       "published": false,
       "telegramNotified": false,
       "image": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "publishAt": "2026-12-21T14:36:45.339927+00:00"
     },
     {
       "id": "uk-be9ced41",
