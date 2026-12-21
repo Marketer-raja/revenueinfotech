@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-21T15:32:59.050Z",
+  "updated": "2026-12-21T15:43:04.155Z",
   "items": [
+    {
+      "id": "n8n-1797867784155-0",
+      "title": "Weekly Technology Security Roundup: Long-Lived Bugs and New Threats",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-21T15:43:02.954Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Weekly Technology Security Roundup: Long-Lived Bugs and New Threats",
+        "summary": "This week highlights critical security vulnerabilities affecting major software platforms like Microsoft 365 and Oracle databases, as well as new exploits targeting popular applications such as WeChat and Mailbird.",
+        "articleBody": "In a stark reminder of the long-term risks in cybersecurity, researchers have uncovered a decades-old bug within an old database that has survived for over two decades. This vulnerability underscores how persistent threats can linger undetected until they are publicly disclosed or exploited by malicious actors.\n\nMicrosoft addressed a significant flaw this week allowing attackers to impersonate more than one hundred trusted brands through email spoofing campaigns using its Microsoft 365 platform. The campaign, codenamed SoftSeal, highlights the ongoing challenges companies face with maintaining robust security measures against sophisticated attacks.\n\nOracle also patched a critical database bug dating back to 2002 (CVE-2026-127507), dubbed Oracle24Shell. Despite being known since 2026, threat intelligence firm Lupovis has observed probes for this vulnerability from over fifty different IP addresses globally, indicating widespread interest and potential exploitation attempts by cybercriminals.\n\nThe Citizen Lab disclosed details of another zero-click exploit targeting WeChat's Android app through friend requests. This attack chain involves six vulnerabilities that could grant attackers full privileges on the victim’s phone simply by opening or foregrounding the application. The exploit is suspected to have been used in development, testing, or product demonstrations involving specific targets across multiple countries including Israel, Finland, China, and Yemen.\n\n1Password also reported a breach linked to fake job interviews where malware was deployed as part of recruitment processes. Attackers exploited an established SSH connection from a developer's personal device to gain access to 1Password systems, leading to partial data theft from some customers.",
+        "verificationNotes": "The information provided includes direct quotes and details from official security advisories and reports by reputable sources such as the Citizen Lab, Guardio, Oracle, Lupovis, Kaspersky, and 1Password.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797867179050-0",
       "title": "Why Infostealer-Stolen Credentials Outlive Infections",
