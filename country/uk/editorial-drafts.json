@@ -2176,15 +2176,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-21T14:36:45.339927+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-21T14:36:49.664641+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/427ff72c89e84cc5607be7b6.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-21T14:36:45.339927+00:00"
+      "publishAt": "2026-12-21T14:36:45.339927+00:00",
+      "slug": "uk-ai-ambitions-risk-being-undermined-by-workforce-skills-gap-report-w-427ff72c89e8"
     },
     {
       "id": "uk-808a2763",
@@ -2219,15 +2220,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-21T14:36:45.339927+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-21T14:36:49.664641+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/c6370a0f25cbc435aba8b781.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-21T14:36:45.339927+00:00"
+      "publishAt": "2026-12-21T14:36:45.339927+00:00",
+      "slug": "yougov-poll-reveals-british-public-scepticism-over-national-ai-strateg-c6370a0f25cb"
     },
     {
       "id": "uk-4f9642e8",
@@ -2262,15 +2264,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-21T14:36:45.339927+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-21T14:36:49.664641+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/0949ea9f51909ebe28942e32.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-21T14:36:45.339927+00:00"
+      "publishAt": "2026-12-21T14:36:45.339927+00:00",
+      "slug": "jamo-launches-hyg-5-wireless-speaker-in-the-united-kingdom-0949ea9f5190"
     },
     {
       "id": "uk-be9ced41",
