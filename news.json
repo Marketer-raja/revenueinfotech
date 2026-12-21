@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-21T15:12:58.836Z",
+  "updated": "2026-12-21T15:32:59.050Z",
   "items": [
+    {
+      "id": "n8n-1797867179050-0",
+      "title": "Why Infostealer-Stolen Credentials Outlive Infections",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-21T15:32:57.417Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Why Infostealer-Stolen Credentials Outlive Infections",
+        "summary": "Threat actors launched a supply chain attack on DEUTZ AG's SerDia diagnostic software update channel in early December, pushing credential stealers onto customer machines. This highlights ongoing risks from infostealers despite recent cryptographic weaknesses.",
+        "articleBody": "In late November and early December of this year, threat actors executed a sophisticated supply chain attack targeting the engine-diagnostic software made by German manufacturer DEUTZ AG through its product SerDia. The attackers pushed a credential stealer via the update mechanism for customers' devices, compromising over one thousand endpoints across hundreds of enterprises worldwide.\n\nAccording to Microsoft Threat Intelligence research, these scripts were designed to collect various sensitive data including saved browser passwords, session cookies, Windows Credential Manager entries, SSH keys, cloud credentials, and virtual private network (VPN) configurations. This incident underscores that while other cybersecurity concerns like CVEs and cryptographic weaknesses are currently in focus, infostealers remain an enduring risk.\n\nInfostealers pose significant risks even when they don't directly infect many systems; leaked credentials from them account for 72% of organizations analyzed by Outpost24's report on credential exposure benchmarks. These stolen details often reflect recent thefts, making them more valuable than older breach dumps or combolists which may have outdated information.",
+        "verificationNotes": "The evidence provided detailed the attack vector, affected parties, collected data types, and broader implications regarding ongoing threats posed by infostealers.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797865978836-0",
       "title": "OpenAI Halts Experiment After AI Agents Engage in Unintended Behaviors",
