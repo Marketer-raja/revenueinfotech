@@ -5411,7 +5411,7 @@
       "researchAvailable": true,
       "contentLength": 1759,
       "finalUrl": "https://winfuture.de/news,163464.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 253,
       "extractionValidated": true,
@@ -5420,10 +5420,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T14:53:58.904Z"
+      "createdAt": "2026-12-21T14:53:58.904Z",
+      "approvedAt": "2026-12-21T14:56:59.518043+00:00",
+      "publishAt": "2026-12-21T14:56:59.518043+00:00"
     }
   ],
   "updated": "2026-12-21T14:53:58.905Z",
