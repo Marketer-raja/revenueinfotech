@@ -5458,7 +5458,7 @@
       "researchAvailable": true,
       "contentLength": 1448,
       "finalUrl": "https://www.heise.de/news/CarPlay-Ultra-Immer-noch-nicht-angekommen-11568194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 211,
       "extractionValidated": true,
@@ -5467,10 +5467,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T15:04:48.322Z"
+      "createdAt": "2026-12-21T15:04:48.322Z",
+      "approvedAt": "2026-12-21T15:05:20.966198+00:00",
+      "publishAt": "2026-12-21T15:05:20.966198+00:00"
     }
   ],
   "updated": "2026-12-21T15:04:48.322Z",
