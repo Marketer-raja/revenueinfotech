@@ -5599,7 +5599,7 @@
       "researchAvailable": true,
       "contentLength": 1786,
       "finalUrl": "https://t3n.de/news/chatgpt-bitlocker-sperre-windows-geknackt-1779541/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 274,
       "extractionValidated": true,
@@ -5608,10 +5608,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T15:44:16.212Z"
+      "createdAt": "2026-12-21T15:44:16.212Z",
+      "approvedAt": "2026-12-21T15:47:01.300665+00:00",
+      "publishAt": "2026-12-21T15:47:01.300665+00:00"
     },
     {
       "title": "IKEA Data Breach via Yotpo Exposes German Customers",
@@ -5642,7 +5644,7 @@
       "researchAvailable": true,
       "contentLength": 1401,
       "finalUrl": "https://stadt-bremerhaven.de/ikea-datenleck-bei-dienstleister-yotpo-betrifft-auch-ikea-mitglieder-in-deutschland/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 203,
       "extractionValidated": true,
@@ -5651,10 +5653,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-21T15:44:16.213Z"
+      "createdAt": "2026-12-21T15:44:16.213Z",
+      "approvedAt": "2026-12-21T15:47:01.300665+00:00",
+      "publishAt": "2026-12-21T15:47:01.300665+00:00"
     }
   ],
   "updated": "2026-12-21T15:44:16.213Z",
