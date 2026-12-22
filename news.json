@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-22T17:15:26.505Z",
+  "updated": "2026-12-22T17:24:08.547Z",
   "items": [
+    {
+      "id": "n8n-1797960248547-0",
+      "title": "Tophant Technology Unveils MopMonk-DS-1.0-Preview: A Domain-Specific Large Language Model for Offensive Security",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-22T17:24:07.242Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tophant Technology Unveils MopMonk-DS-1.0-Preview: A Domain-Specific Large Language Model for Offensive Security",
+        "summary": "Shanghai-based cybersecurity firm Tophant Technology has developed MopMonk-DS-1.0-Preview, a domain-specific large language model designed for offensive security tasks such as red-teaming and vulnerability validation.",
+        "articleBody": "In an advancement in AI-driven cybersecurity solutions, Shanghai-based company Tophant Technology unveiled its latest creation—MopMonk-DS-1.0-Preview—a specialized artificial intelligence (AI) system tailored to offensive security practices like red-teaming and automated binary/web vulnerabilities assessment.\n\nBuilt upon the DeepSeek-V4.1-Flash architecture with continuous pre-training followed by supervised fine-tuning, this model excels at resolving real-world exploit targets on platforms like ExploitGym, achieving a success rate of 24.3%, which is significantly higher than other models such as VDM-Dawn or GLM-5.3. Its performance also surpasses that of Anthropic's Claude Opus 5 in terms of both solved targets and overall capability coverage.\n\nThe technical report highlights two critical challenges for general-purpose language models when it comes to end-to-end exploitation: deep domain knowledge requirements and long-horizon iterative execution processes. To address these issues, MopMonk employed a unique training methodology focusing on curated cybersecurity content and expert-guided trajectories within isolated Docker environments.\n\nThis development underscores the growing trend towards specialized AI systems designed specifically for security research while raising concerns about dual-use governance—where such powerful tools could potentially be misused.",
+        "verificationNotes": "The information provided is directly sourced from Tophant Technology's technical report detailing their new model, supported by performance benchmarks against other models in the field.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797959726504-0",
       "title": "Vercel Removes Over 9,100 Malicious AI Skills from skills.sh Directory",
