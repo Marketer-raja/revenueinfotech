@@ -6257,7 +6257,7 @@
       "researchAvailable": true,
       "contentLength": 1582,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 221,
       "extractionValidated": true,
@@ -6266,10 +6266,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T17:04:09.824Z"
+      "createdAt": "2026-12-22T17:04:09.824Z",
+      "approvedAt": "2026-12-22T17:13:29.842480+00:00",
+      "publishAt": "2026-12-22T17:13:29.842480+00:00"
     }
   ],
   "updated": "2026-12-22T17:04:09.824Z",
