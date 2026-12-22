@@ -5787,7 +5787,7 @@
       "researchAvailable": true,
       "contentLength": 1458,
       "finalUrl": "https://stadt-bremerhaven.de/bosch-und-buderus-offizielle-apis-fuer-waermepumpen/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 225,
       "extractionValidated": true,
@@ -5796,10 +5796,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T15:45:09.536Z"
+      "createdAt": "2026-12-22T15:45:09.536Z",
+      "approvedAt": "2026-12-22T15:49:04.490041+00:00",
+      "publishAt": "2026-12-22T15:49:04.490041+00:00"
     },
     {
       "title": "Tesla Secures Assisted‑Driving Approval in Germany",
@@ -5830,7 +5832,7 @@
       "researchAvailable": true,
       "contentLength": 1452,
       "finalUrl": "https://stadt-bremerhaven.de/tesla-assisted-driving-ist-in-deutschland-zugelassen/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 222,
       "extractionValidated": true,
@@ -5839,10 +5841,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T15:45:09.537Z"
+      "createdAt": "2026-12-22T15:45:09.537Z",
+      "approvedAt": "2026-12-22T15:49:04.490041+00:00",
+      "publishAt": "2026-12-22T15:49:04.490041+00:00"
     },
     {
       "title": "EU Commission Scrutinises Nvidia’s Proposed Acquisition of Hugging Face",
@@ -5873,7 +5877,7 @@
       "researchAvailable": true,
       "contentLength": 1344,
       "finalUrl": "https://stadt-bremerhaven.de/nvidia-eu-kommission-prueft-uebernahme-von-hugging-face/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 195,
       "extractionValidated": true,
@@ -5882,10 +5886,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T15:45:09.537Z"
+      "createdAt": "2026-12-22T15:45:09.537Z",
+      "approvedAt": "2026-12-22T15:49:04.490041+00:00",
+      "publishAt": "2026-12-22T15:49:04.490041+00:00"
     },
     {
       "title": "German Retailer Caseking Suffers Customer Data Breach via Yotpo",
@@ -5916,7 +5922,7 @@
       "researchAvailable": true,
       "contentLength": 1639,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fsicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 229,
       "extractionValidated": true,
@@ -5925,10 +5931,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T15:45:09.537Z"
+      "createdAt": "2026-12-22T15:45:09.537Z",
+      "approvedAt": "2026-12-22T15:49:04.490041+00:00",
+      "publishAt": "2026-12-22T15:49:04.490041+00:00"
     },
     {
       "title": "LibreOffice 26.8.4 Fixes PDF Size and Printing Issues for German Users",
@@ -5959,7 +5967,7 @@
       "researchAvailable": true,
       "contentLength": 1797,
       "finalUrl": "https://stadt-bremerhaven.de/libreoffice-version-26-8-4-behebt-doppelt-so-grosse-pdfs-und-druckprobleme/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 284,
       "extractionValidated": true,
@@ -5968,10 +5976,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T15:45:09.538Z"
+      "createdAt": "2026-12-22T15:45:09.538Z",
+      "approvedAt": "2026-12-22T15:49:04.490041+00:00",
+      "publishAt": "2026-12-22T15:49:04.490041+00:00"
     }
   ],
   "updated": "2026-12-22T15:45:09.538Z",
