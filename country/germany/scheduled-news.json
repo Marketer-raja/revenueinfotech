@@ -1,52 +1,6 @@
 {
   "country": "Germany",
   "countryCode": "DE",
-  "lastReleasedAt": "2026-12-22T17:07:05.026420+00:00",
-  "items": [
-    {
-      "title": "German Federal Government Settles Long‑Running Facebook Fan‑Page Dispute",
-      "link": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-      "originalUrl": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-      "summary": "Berlin has reached a resolution with Facebook over the management of fan pages, ending a multi‑year conflict that raised questions about content moderation and user rights in Germany.",
-      "content": "Visit Golem.de as usual with advertising and tracking, by consenting to the use of all cookies. Details on tracking can be found in the Privacy Center. The script could not be loaded. For troubleshooting information, see here. (Reference link to the page) To consent to the use of Golem.de with cookies, cookies must be enabled in your browser. For more information, see here. Consent is not possible inside an iFrame. Open page in its own window. The consent dialog could not be loaded correctly, consent is only provisional. For troubleshooting information, see here. You can revoke your consent at any time, see our Privacy Policy or via the link Cookies & Tracking at the bottom of every page. With Golem pur, starting at 3 Euros per month, you can use Golem.de without analytics and advertising cookies; only cookies required for our service are used. Go to Golem pur Already a Pur subscriber? Log in here. No active subscription found. For use with advertising: We collect personal data and also disclose it to up to 170 partners, who help us improve and fund our website and offerings. Processing of information stored on your device - e.g. cookies or personal identifiers such as IP addresses - as well as your individual usage behaviour takes place for the following purposes: Cookies, device identifiers, or other information can be stored or accessed on your device for the processing purposes presented to you. Advertising and content can be personalised based on a profile. More data can be added to better personalise advertising and content. The performance of advertising and content can be measured. Insights about the audiences who viewed the advertising and content can be derived. Data can be used to build or improve user-friendliness, systems and software. Precise geolocation data may be processed in order to use it for one or more processing purposes.",
-      "publishedAt": "2026-12-22T16:56:01.000Z",
-      "timestamp": 1797958561000,
-      "source": "www.golem.de",
-      "country": "Germany",
-      "countryCode": "DE",
-      "sourceLanguage": "de",
-      "language": "en",
-      "originalTitle": "Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt",
-      "duplicateChecked": true,
-      "selectedUrl": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-      "url": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-      "sourceCount": 1,
-      "sources": [
-        {
-          "title": "Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt",
-          "url": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-          "publishedAt": "2026-12-22T16:56:01.000Z"
-        }
-      ],
-      "research": "Visit Golem.de as usual with advertising and tracking, by consenting to the use of all cookies. Details on tracking can be found in the Privacy Center. The script could not be loaded. For troubleshooting information, see here. (Reference link to the page) To consent to the use of Golem.de with cookies, cookies must be enabled in your browser. For more information, see here. Consent is not possible inside an iFrame. Open page in its own window. The consent dialog could not be loaded correctly, consent is only provisional. For troubleshooting information, see here. You can revoke your consent at any time, see our Privacy Policy or via the link Cookies & Tracking at the bottom of every page. With Golem pur, starting at 3 Euros per month, you can use Golem.de without analytics and advertising cookies; only cookies required for our service are used. Go to Golem pur Already a Pur subscriber? Log in here. No active subscription found. For use with advertising: We collect personal data and also disclose it to up to 170 partners, who help us improve and fund our website and offerings. Processing of information stored on your device - e.g. cookies or personal identifiers such as IP addresses - as well as your individual usage behaviour takes place for the following purposes: Cookies, device identifiers, or other information can be stored or accessed on your device for the processing purposes presented to you. Advertising and content can be personalised based on a profile. More data can be added to better personalise advertising and content. The performance of advertising and content can be measured. Insights about the audiences who viewed the advertising and content can be derived. Data can be used to build or improve user-friendliness, systems and software. Precise geolocation data may be processed in order to use it for one or more processing purposes.",
-      "researchAvailable": true,
-      "contentLength": 1582,
-      "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-      "status": "scheduled",
-      "sufficient": true,
-      "wordCount": 221,
-      "extractionValidated": true,
-      "articleBody": "The German federal government announced that it has finally resolved a protracted dispute with Facebook concerning the handling of fan pages on the social‑media platform. The disagreement, which had spanned several years, centered on Facebook’s policies for removing or restricting fan pages that were deemed to violate German laws or the platform’s own community standards.\n\nThe settlement follows extensive discussions between the Ministry of Digital Affairs and Facebook’s German legal team. While the exact terms of the agreement remain confidential, officials confirmed that the deal includes clearer guidelines for content removal, improved transparency for page administrators, and a joint monitoring mechanism to ensure compliance with German regulations.\n\nThis development is significant for the German digital landscape. It underscores the government’s commitment to balancing freedom of expression with the need to curb misinformation and extremist content. The resolution also signals a potential shift in how large tech companies engage with national regulators, setting a precedent for future collaborations.\n\nIndustry analysts note that the agreement could influence how other European Union members negotiate with global platforms. For German users, the settlement promises more predictable outcomes when their fan pages are subject to moderation actions.\n\nThe German government’s decision to settle rather than pursue legal action reflects a pragmatic approach to digital governance, aiming to foster cooperation with tech giants while safeguarding public interest.",
-      "category": "Cybersecurity",
-      "author": "RevenueInfoTech Editorial Desk",
-      "image": "https://revenueinfotech.com/logo/logo.png",
-      "section": "latest",
-      "editorApproved": true,
-      "generatedBy": "Groq",
-      "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T17:04:09.824Z",
-      "approvedAt": "2026-12-22T17:13:29.842480+00:00",
-      "publishAt": "2026-12-22T17:13:29.842480+00:00"
-    }
-  ]
+  "lastReleasedAt": "2026-12-22T17:19:03.890021+00:00",
+  "items": []
 }
