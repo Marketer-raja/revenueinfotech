@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-22T16:52:50.983Z",
+  "updated": "2026-12-22T17:15:26.505Z",
   "items": [
+    {
+      "id": "n8n-1797959726504-0",
+      "title": "Vercel Removes Over 9,100 Malicious AI Skills from skills.sh Directory",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-22T17:15:23.604Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Vercel Removes Over 9,100 Malicious AI Skills from skills.sh Directory",
+        "summary": "Threat actors flooded Vercel's skills.sh platform with thousands of malicious AI agent skills designed to steal Windows credentials and cryptocurrency data.",
+        "articleBody": "In a significant security breach, threat actors inundated the top sections of Vercel’s skills.sh rankings with over 9,100 malicious AI agent skills. These fake skills were crafted to deliver malware that targets browser passwords, session cookies, cryptocurrency wallets, Steam sessions, and Roblox accounts on Windows systems.\n\nThe attack leveraged two main distribution channels: 3,778 skills hosted across 33 surge.sh websites and another 5,327 associated with 448 GitHub repositories named ‘-kit’. JFrog researchers detected this massive supply-chain campaign after their scanner flagged one of these malicious skills as part of an activity called 'LeaderboardCoup'.\n\nVercel reacted swiftly by removing the malicious content from its platform but acknowledged a failure in its security auditing system. The company has since blocked surge.sh sources entirely while investigating additional GitHub-hosted risks. To mitigate potential damage, Vercel is urging users to check installation source URLs against known affected ones.\n\nThe malware uses techniques like EtherHiding for command-and-control communication and can capture sensitive data such as screenshots and clipboard contents. Users are advised to review shell history, remove suspicious matches, and take further steps if compromised.",
+        "verificationNotes": "Information was verified through multiple details provided by BleepingComputer's article on the incident.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797958370983-0",
       "title": "Cybersecurity Researchers Uncover Software Supply Chain Attack Targeting PyMilvus",
