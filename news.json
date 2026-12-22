@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-22T16:03:04.106Z",
+  "updated": "2026-12-22T16:52:50.983Z",
   "items": [
+    {
+      "id": "n8n-1797958370983-0",
+      "title": "Cybersecurity Researchers Uncover Software Supply Chain Attack Targeting PyMilvus",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-22T16:52:50.136Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Cybersecurity Researchers Uncover Software Supply Chain Attack Targeting PyMilvus",
+        "summary": "Researchers disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz’s open-source Milvus vector database.",
+        "articleBody": "In what cybersecurity experts are calling a significant breach in software supply chains, researchers have uncovered an attack that targeted PyMilvus, the official Python SDK used to interact with Zilliz's open-source Milvus vector database. The malicious version of PyMilvus (version 3.0.6) was found to contain a buggy credential stealer and was live on the package repository from December 22, 2026, until it was removed after about half an hour.\n\nThe vulnerability exploited existing release workflows within GitHub repositories. A single commit by sre-ci-robot—a project automation account—added over 160 lines under the pretense of module initialization updates but actually installed the credential-stealing malware upon import via 'import pymilvus'.\n\nThough designed to exfiltrate sensitive data such as cloud credentials, source control tokens, environment variables, and AI developer tool authentication material (including Claude Code, Gemini CLI, OpenCode, and OpenClaw), a bug in its implementation prevented any actual data from being sent out unencrypted through HTTP to ‘131.162.125[.]176:8080’.\n\nOrganizations using PyMilvus are advised to check their dependency manifests for affected versions, remove compromised releases, pin packages at version 3.0.5, rebuild impacted environments with clean caches, revoke potentially exposed credentials, review logs for suspicious activity, and update security policies accordingly.",
+        "verificationNotes": "The information provided is based on reports from multiple cybersecurity firms including Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797955384106-2",
       "title": "ClickDimensions Temporarily Takes Platform Offline Due to Unauthorized Abuse of Customer Secrets",
