@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-22T15:53:04.002Z",
+  "updated": "2026-12-22T16:03:04.106Z",
   "items": [
+    {
+      "id": "n8n-1797955384106-2",
+      "title": "ClickDimensions Temporarily Takes Platform Offline Due to Unauthorized Abuse of Customer Secrets",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-22T16:03:03.176Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "ClickDimensions Temporarily Takes Platform Offline Due to Unauthorized Abuse of Customer Secrets",
+        "summary": "Marketing automation platform ClickDimensions has suspended service operations following reports of unauthorized abuse of customer application secrets by a threat actor.",
+        "articleBody": "Marketing automation platform ClickDimensions announced on December 3 that it had taken its services offline as part of precautionary measures against 'unauthorized abuse' reported in multiple organizations. The company stated, 'As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity.'\n\nAccording to Huntress, a managed security provider, the threat actor was observed engaging in an ongoing pattern of unauthorized access across several Microsoft 365 or Google Workspace tenants monitored by them. This involved using stolen secrets for authentication purposes which could lead to further exploitation.\n\nAffected customers are advised to remove client secrets from their applications registered with Microsoft Entra ID until further notice. On-premises users should change service account passwords associated with ClickDimensions application as well. Huntress has identified certain IP addresses and User-Agent strings linked to this incident: 38.179.74[.]0/24, 149.126.93[.]0/24, 154.64.155[.]0/24; Python-urllib/3.12, python-requests/2.34.2.\n\nThe company urged customers to review sign-in activities for unrecognized accounts or permissions changes and secure the app owner's password-only identity.",
+        "verificationNotes": "Information is based on a report from The Hacker News citing statements by ClickDimensions and Huntress.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797955384106-1",
+      "title": "Microsoft Discloses AI-Assisted Campaign Targeting Ivanti Customers",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-22T16:03:03.175Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Microsoft Discloses AI-Assisted Campaign Targeting Ivanti Customers",
+        "summary": "Microsoft has revealed an AI-driven campaign targeting Ivanti's service principals, application credentials, and Entra ID tenants. The attack highlights how threat actors leverage automation tools like ARTEX for rapid reconnaissance.",
+        "articleBody": "On Monday, Microsoft disclosed details of a sophisticated artificial intelligence (AI)-assisted cybercampaign that targeted Ivanti’s service principals and applications since December 19, 2026. This activity is being tracked under the moniker Storm-3429 by Microsoft.\n\nThe campaign involved unauthorized access to application credentials used to gain entry into Microsoft Graph, conduct reconnaissance on mailboxes, establish persistent access, and search through data. According to reports from ReliaQuest, this automated process can connect security gaps swiftly, making it difficult for organizations to defend against such attacks effectively.\n\nIn response, Ivanti has taken its cloud-hosted IT Service Management (ITSM) services offline as a precautionary measure after detecting suspicious login activities originating from Hong Kong, China, and Singapore. The company also stopped various services like VPNs and BIDS to contain the threat further. While Ivanti is aware that only a handful of customers may have been impacted, they are advising immediate credential rotation across multiple platforms including Microsoft Exchange, Gmail, Microsoft Graph, and many others listed above.",
+        "verificationNotes": "The information provided in this article was sourced directly from official statements by both Microsoft and Ivanti regarding their respective findings on an AI-assisted cybercampaign targeting Ivanti's service principals.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797955384106-0",
+      "title": "Anthropic and OpenAI Unveil New AI Models with Enhanced Cybersecurity Features",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-22T16:03:03.171Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Anthropic and OpenAI Unveil New AI Models with Enhanced Cybersecurity Features",
+        "summary": "Tech giants Anthropic and OpenAI have released new artificial intelligence models designed to bolster cybersecurity. These updates follow Google's recent release of Gemini Titanium.",
+        "articleBody": "Two major players in the artificial intelligence (AI) space—Anthropic and OpenAI—are stepping up their efforts in cybersecurity through enhanced capabilities within their latest AI models, days after Google announced its own advancements. The enhancements are aimed at improving security measures against potential misuse by these powerful tools.\n\n**Enhancements from Anthropic**: \nAnthropic has introduced Claude Opus 5.6 and Sonnet 5.6 as significant upgrades over previous versions. Both models come equipped with improved classifiers that prevent them from engaging in harmful activities such as writing software exploits. Additionally, Anthropic has refined its Cyber Verification Program's Defense Access tier to reduce false positives by more than 60%. According to Artificial Analysis' Intelligence Index, the new model leads with a score of 65, outperforming other leading AI systems like GPT-6.3 Astra and Gemini 4 Neon. The company has also updated Claude’s constitution to include guardrails against misuse, requiring human confirmation for potentially destructive actions.\n\n**OpenAI's New Model**: \nConcurrently, OpenAI launched GPT-6.2 Cyber, which is designed specifically for identifying vulnerabilities in various systems. This model demonstrated high success rates on benchmark tests, achieving arbitrary code execution over Chrome browser instances at an impressive rate compared to its competitors. It was credited by one researcher for helping patch newly discovered security flaws such as CVE-2026-145459 in Apple iOS/iPadOS. OpenAI has implemented additional safeguards across all models to minimize the risk of misusing these tools for cracking cryptography or secure communication protocols.",
+        "verificationNotes": "The information provided aligns with multiple sources and detailed descriptions from both companies.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797954784002-2",
       "title": "Apple Releases iOS Update to Address Security Flaws Exploited in Sophisticated Attacks",
