@@ -2440,15 +2440,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-22T15:55:12.640649+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-22T15:55:15.672416+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/a073b445b651126b474132da.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-22T15:55:12.640649+00:00"
+      "publishAt": "2026-12-22T15:55:12.640649+00:00",
+      "slug": "eurostar-confirms-pre-christmas-cyberattack-and-passenger-data-breach-a073b445b651"
     },
     {
       "id": "uk-574fed20",
@@ -2483,15 +2484,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-22T15:55:12.640649+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-22T15:55:15.672416+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/6e4d40660c0443450d0133ec.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-22T15:55:12.640649+00:00"
+      "publishAt": "2026-12-22T15:55:12.640649+00:00",
+      "slug": "nearly-a-quarter-of-uk-senior-leaders-bluff-about-artificial-intellige-6e4d40660c04"
     },
     {
       "id": "uk-abe3327b",
@@ -2526,15 +2528,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-22T15:55:12.640649+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-22T15:55:15.672416+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/faa23ca4f3d9d41bcacfda23.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-22T15:55:12.640649+00:00"
+      "publishAt": "2026-12-22T15:55:12.640649+00:00",
+      "slug": "vodafone-launches-dedicated-5g-network-slice-for-uk-businesses-to-comb-faa23ca4f3d9"
     },
     {
       "id": "uk-16b277d7",
@@ -2569,15 +2572,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-22T15:55:12.640649+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-22T15:55:15.672416+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/18003f06e9fd7ae10496bc1d.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-22T15:55:12.640649+00:00"
+      "publishAt": "2026-12-22T15:55:12.640649+00:00",
+      "slug": "uk-homeowners-turn-to-smart-energy-storage-amid-rising-bills-and-solar-18003f06e9fd"
     },
     {
       "id": "uk-b6e6aa72",
@@ -2612,15 +2616,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-22T15:55:12.640649+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-22T15:55:15.672416+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/bf8f9123e0fa6614bdc9dd4e.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-22T15:55:12.640649+00:00"
+      "publishAt": "2026-12-22T15:55:12.640649+00:00",
+      "slug": "amazon-uk-launches-last-minute-festive-tech-deals-with-guaranteed-chri-bf8f9123e0fa"
     }
   ]
 }
