@@ -79,5 +79,11 @@
     "38179836edd6e28ab1caf2d7dc8a5a309bba6ad3d855c3ab7ca5125c90bbc703",
     "de3bb80aa924967e1a087a2bbba5c51a94b8bd16150cb0f3e5793b910fab7ca2"
   ],
-  "active": null
+  "active": {
+    "id": "4eb3abb3c802c44e2b0db4d4",
+    "keys": [
+      "cfbd0fc040052afb01b11a28c8cd8543d9645e47057cd9ae302b90bee6157e4e",
+      "34ed203fac6db16d79906481714e647e77713517b718e3bf8e685038a04a1110"
+    ]
+  }
 }
