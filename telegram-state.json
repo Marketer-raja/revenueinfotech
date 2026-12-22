@@ -1,5 +1,5 @@
 {
-  "offset": 677418636,
+  "offset": 677418637,
   "handled": [
     "042ed3ff75def5a79e993b50b4e80e418cf19bb0809d3d714ad61e6d44ee5bcb",
     "632ff08dbf1887fee230113e36edd154e9d8fca8341a41d3ec14fcc012629a62",
@@ -76,12 +76,8 @@
     "2eaff02c9f370ecd53002ae9e60230527834f264709dfbee72ac52d930816fe8",
     "6181b0d93b678a8fbc7ab7c03790ed555af3276a9d6a7749dec8f19d0f2c8c54",
     "dcb0e808acecf9dda0f624c8fe6a322b937904a425ec40d7e2066d626e41ae72",
-    "38179836edd6e28ab1caf2d7dc8a5a309bba6ad3d855c3ab7ca5125c90bbc703"
+    "38179836edd6e28ab1caf2d7dc8a5a309bba6ad3d855c3ab7ca5125c90bbc703",
+    "de3bb80aa924967e1a087a2bbba5c51a94b8bd16150cb0f3e5793b910fab7ca2"
   ],
-  "active": {
-    "id": "d121cbf63a019bbc742b9063",
-    "keys": [
-      "de3bb80aa924967e1a087a2bbba5c51a94b8bd16150cb0f3e5793b910fab7ca2"
-    ]
-  }
+  "active": null
 }
