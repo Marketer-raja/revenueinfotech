@@ -6022,7 +6022,7 @@
       "researchAvailable": true,
       "contentLength": 1134,
       "finalUrl": "https://stadt-bremerhaven.de/things-3-26-bringt-mcp-unterstuetzung/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 178,
       "extractionValidated": true,
@@ -6031,10 +6031,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T16:13:54.408Z"
+      "createdAt": "2026-12-22T16:13:54.408Z",
+      "approvedAt": "2026-12-22T16:25:01.452295+00:00",
+      "publishAt": "2026-12-22T16:25:01.452295+00:00"
     },
     {
       "title": "AVM’s Fritz!Fon C6 Black Drops Below €70 in 90‑Day Amazon Promotion",
@@ -6065,7 +6067,7 @@
       "researchAvailable": true,
       "contentLength": 1675,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-dect-fritz-fon-c6-black-zum-90-tage-tiefpreis-unter-70-euro-bei-amazon-2612-216667.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 247,
       "extractionValidated": true,
@@ -6074,10 +6076,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T16:13:54.409Z"
+      "createdAt": "2026-12-22T16:13:54.409Z",
+      "approvedAt": "2026-12-22T16:25:01.452295+00:00",
+      "publishAt": "2026-12-22T16:25:01.452295+00:00"
     },
     {
       "title": "Windows 11 26H1 Insider Preview Brings Stereo Bluetooth Audio and Enhanced Search to German Users",
@@ -6108,7 +6112,7 @@
       "researchAvailable": true,
       "contentLength": 1623,
       "finalUrl": "https://winfuture.de/news,163485.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 237,
       "extractionValidated": true,
@@ -6117,10 +6121,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T16:13:54.410Z"
+      "createdAt": "2026-12-22T16:13:54.410Z",
+      "approvedAt": "2026-12-22T16:25:01.452295+00:00",
+      "publishAt": "2026-12-22T16:25:01.452295+00:00"
     },
     {
       "title": "German Data Centers on the Rise: CloudHQ’s €10 billion Frankfurt Hub Signals a New Era",
@@ -6151,7 +6157,7 @@
       "researchAvailable": true,
       "contentLength": 2046,
       "finalUrl": "https://www.netzwelt.de/news/262489-grau-fensterlos-endlos-fotograf-zeigt-wahre-gesicht-ki-aussieht.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 294,
       "extractionValidated": true,
@@ -6160,10 +6166,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T16:13:54.411Z"
+      "createdAt": "2026-12-22T16:13:54.411Z",
+      "approvedAt": "2026-12-22T16:25:01.452295+00:00",
+      "publishAt": "2026-12-22T16:25:01.452295+00:00"
     }
   ],
   "updated": "2026-12-22T16:13:54.411Z",
