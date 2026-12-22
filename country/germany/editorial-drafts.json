@@ -6210,7 +6210,7 @@
       "researchAvailable": true,
       "contentLength": 1456,
       "finalUrl": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 217,
       "extractionValidated": true,
@@ -6219,10 +6219,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-22T16:43:44.458Z"
+      "createdAt": "2026-12-22T16:43:44.458Z",
+      "approvedAt": "2026-12-22T17:07:02.016601+00:00",
+      "publishAt": "2026-12-22T17:07:02.016601+00:00"
     },
     {
       "title": "German Federal Government Settles Long‑Running Facebook Fan‑Page Dispute",
