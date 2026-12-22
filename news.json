@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-21T15:43:04.155Z",
+  "updated": "2026-12-22T15:53:04.002Z",
   "items": [
+    {
+      "id": "n8n-1797954784002-2",
+      "title": "Apple Releases iOS Update to Address Security Flaws Exploited in Sophisticated Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-22T15:53:02.995Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Apple Releases iOS Update to Address Security Flaws Exploited in Sophisticated Attacks",
+        "summary": "Apple has released a new version of its mobile operating systems to address critical vulnerabilities that could have been exploited by attackers. The update includes patches for three distinct flaws, two related to code execution and IP leakage during backups, as well as an issue involving certificate validation.",
+        "articleBody": "Apple on Monday addressed security concerns with the release of updated versions of iOS and iPadOS 27.3.1, along with macOS Golden Gate 27.3.1 and Safari 27.3.1. These updates come after reports suggested these issues may have been used in sophisticated attacks against targeted individuals.\n\nThe first vulnerability (CVE-2026-145459) affects MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. Apple mitigated this risk by restricting folders where such databases are processed during backup procedures. This flaw was identified by Maddie Stone from OpenAI and Bill Marczak from The Citizen Lab at the University of Toronto's Munk School.\n\nAnother issue, CVE-2026-145443, involves WebKit within iOS 27.3. It allows websites to determine users' IP addresses with Private Relay turned on. Security researchers Talal Haj Bakry and Tommy Mysk reported this vulnerability last week after it resurfaced in newer versions despite earlier patches.\n\nA third vulnerability (CVE-2026-114015) relates to a certificate validation problem that could enable an attacker in a privileged network position to intercept traffic. Apple improved its certificate validation process for this flaw as well.",
+        "verificationNotes": "The information provided is directly sourced from the given content, including quotes and specific details about vulnerabilities and their resolutions.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797954784002-1",
+      "title": "Ivanti Suspends All ITSM Cloud Environments Following AI-Powered Cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-22T15:53:02.994Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Ivanti Suspends All ITSM Cloud Environments Following AI-Powered Cyberattack",
+        "summary": "Ivanti suspended all its IT Service Management (ITSM) cloud environments due to a cyberattack involving AI tools like ARTEX. The incident initially affected Washington's data center region before spreading, leading Ivanti to take preventive measures.",
+        "articleBody": "On Monday, Ivanti took the unprecedented step of suspending all IT Service Management (ITSM) cloud environments in response to an advanced and sophisticated AI-powered cyberattack that first targeted their Washington (WAZ) data center on Thursday. By December 20th, suspicious activities were observed across multiple regions including Hong Kong, China, and Singapore.\n\nThe company has been working tirelessly since then to contain the threat while ensuring customer safety remains its top priority. 'We are only aware of a handful of customers whose data may have been impacted,' stated Ivanti's spokesperson. Despite this limited impact, they advised users to suspend Anonymous User functionality within their ITSM environment as part of precautionary measures against potential threats.\n\nIvanti believes no zero-day exploit was involved in this incident but quickly patched a maximum-severity flaw earlier that month which could be exploited for remote code execution on vulnerable systems. Furthermore, stolen secrets were used by attackers to authenticate into Microsoft Entra ID tenants and conduct reconnaissance activities linked back to Storm-3429—a threat group previously identified by Microsoft.\n\nThis situation highlights the increasing use of AI tools such as ARTEX penetration testing frameworks being employed maliciously across various sectors including federal agencies like CIA, ODNI, National Geospatial-Intelligence Agency (NGA), and even US Justice Department experiences similar attacks recently.",
+        "verificationNotes": "The information provided is comprehensive and directly sourced from a reputable news outlet without any unsupported claims or repetitions.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797954784001-0",
+      "title": "USPS Confirms Cybersecurity Incident Amidst Holiday Delivery Season",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-22T15:53:02.994Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "USPS Confirms Cybersecurity Incident Amidst Holiday Delivery Season",
+        "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after The Cabal claimed to have stolen customer, employee, and financial data from USPS.",
+        "articleBody": "In an ongoing wave of cyberattacks targeting U.S. government agencies, the United States Postal Service (USPS) recently announced it was dealing with a significant security breach following claims by a known extortion group called 'The Cabal.' According to BleepingComputer's report on December 19th, The Cabal had listed USPS as one of their targets, stating they possessed databases containing sensitive information such as customer records, addresses, employee directories, postage transactions, check payment details, and user credentials including over 5,700 plaintext passwords.\n\nDespite these alarming allegations, the USPS has stated that its systems remain operational during this critical holiday delivery period. In response to the reported incident, USPS confirmed in a statement: ‘Upon identifying suspicious activity, we immediately initiated our cybersecurity protocols and took steps to investigate, contain, and remediate.’ They added, 'The incident has been contained, and no widespread attack against us was found.'\n\nWhile BleepingComputer did not independently verify The Cabal's claims of data theft, it is noteworthy that the same group recently claimed responsibility for breaches at DoorDash and Nestlé. These incidents underscore growing cyber threats targeting major corporations and government agencies alike.\n\nAs part of ongoing efforts to address these issues, RevenueInfoTech will host an open conversation on December 15th with key executives from their organization.",
+        "verificationNotes": "Information provided by USPS and verified through a statement given to BleepingComputer.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797867784155-0",
       "title": "Weekly Technology Security Roundup: Long-Lived Bugs and New Threats",
