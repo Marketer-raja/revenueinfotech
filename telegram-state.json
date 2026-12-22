@@ -77,5 +77,10 @@
     "6181b0d93b678a8fbc7ab7c03790ed555af3276a9d6a7749dec8f19d0f2c8c54",
     "dcb0e808acecf9dda0f624c8fe6a322b937904a425ec40d7e2066d626e41ae72"
   ],
-  "active": null
+  "active": {
+    "id": "17e9940af476f89a58765712",
+    "keys": [
+      "38179836edd6e28ab1caf2d7dc8a5a309bba6ad3d855c3ab7ca5125c90bbc703"
+    ]
+  }
 }
