@@ -2660,14 +2660,15 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "draft",
-      "editorApproved": false,
-      "approvedAt": null,
+      "status": "scheduled",
+      "editorApproved": true,
+      "approvedAt": "2026-12-22T16:14:28.181192+00:00",
       "rejectedAt": null,
       "published": false,
       "telegramNotified": false,
       "image": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "publishAt": "2026-12-22T16:14:28.181192+00:00"
     }
   ]
 }
