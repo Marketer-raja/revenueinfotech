@@ -2660,15 +2660,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-22T16:14:28.181192+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-22T16:14:31.496315+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/6771c4018ca423182b04f763.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-22T16:14:28.181192+00:00"
+      "publishAt": "2026-12-22T16:14:28.181192+00:00",
+      "slug": "hm-revenue-and-customs-reprimanded-by-ico-after-failing-to-notify-8-5-6771c4018ca4"
     }
   ]
 }
