@@ -1,21 +1,4 @@
 {
-  "items": [
-    {
-      "id": "02c455e249e08c9af7aa025b",
-      "title": "Tophant Technology Unveils MopMonk-DS-1.0-Preview: A Domain-Specific Large Language Model for Offensive Security",
-      "summary": "Shanghai-based cybersecurity firm Tophant Technology has developed MopMonk-DS-1.0-Preview, a domain-specific large language model designed for offensive security tasks such as red-teaming and vulnerability validation.",
-      "articleBody": "In an advancement in AI-driven cybersecurity solutions, Shanghai-based company Tophant Technology unveiled its latest creation—MopMonk-DS-1.0-Preview—a specialized artificial intelligence (AI) system tailored to offensive security practices like red-teaming and automated binary/web vulnerabilities assessment.\n\nBuilt upon the DeepSeek-V4.1-Flash architecture with continuous pre-training followed by supervised fine-tuning, this model excels at resolving real-world exploit targets on platforms like ExploitGym, achieving a success rate of 24.3%, which is significantly higher than other models such as VDM-Dawn or GLM-5.3. Its performance also surpasses that of Anthropic's Claude Opus 5 in terms of both solved targets and overall capability coverage.\n\nThe technical report highlights two critical challenges for general-purpose language models when it comes to end-to-end exploitation: deep domain knowledge requirements and long-horizon iterative execution processes. To address these issues, MopMonk employed a unique training methodology focusing on curated cybersecurity content and expert-guided trajectories within isolated Docker environments.\n\nThis development underscores the growing trend towards specialized AI systems designed specifically for security research while raising concerns about dual-use governance—where such powerful tools could potentially be misused.",
-      "author": "RevenueInfoTech Editorial Desk",
-      "source": "thehackernews.com",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "image": "https://revenueinfotech.com/logo/logo.png",
-      "category": "Cybersecurity",
-      "sources": [],
-      "section": "latest",
-      "status": "scheduled",
-      "editorApproved": true,
-      "publishAt": "2026-12-22T17:25:32.146184+00:00"
-    }
-  ],
-  "lastReleasedAt": "2026-12-22T17:17:28.883144+00:00"
+  "items": [],
+  "lastReleasedAt": "2026-12-22T17:29:28.682981+00:00"
 }
