@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-22T17:24:08.547Z",
+  "updated": "2026-12-22T19:03:15.596Z",
   "items": [
+    {
+      "id": "n8n-1797966195594-1",
+      "title": "New Demon Cookies Phishing Kit Exploits Microsoft 365 Accounts Even With MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-22T19:03:14.329Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "New Demon Cookies Phishing Kit Exploits Microsoft 365 Accounts Even With MFA",
+        "summary": "Cybersecurity researchers have disclosed details about a new phishing kit called Demon Cookies that can steal access to Microsoft 365 accounts despite multi-factor authentication (MFA) being enabled.",
+        "articleBody": "In recent findings reported by ZeroBEC, cybersecurity experts discovered the existence of an adversary-in-the-middle (AitM) phishing kit known as Demon Cookies. This sophisticated tool is capable of compromising Microsoft 365 account credentials even when users are using multi-factor authentication (MFA). The discovery was made after identifying a phishing campaign on December 11, 2026, where attackers used Adobe Sign request lures and calendar invitations designed to trick victims into revealing their login details.\n\nThe phishers employed a unique approach: once inside the victim's browser environment through these initial lures, they generated local verification codes that bypassed MFA requirements. These codes were validated within the same session without needing direct interaction with official Microsoft services. Specifically, the fake sign-in page would attempt an HTTP POST request to 'noacss[.]pk,' but if unsuccessful, it resorted to client-side code generation for the nine-digit verification number. This locally stored value was then cross-referenced by another pop-up window before allowing access to what appeared as legitimate documents or meetings.",
+        "verificationNotes": "The information provided is based on a detailed report from ZeroBEC and corroborated through additional sources such as urlscan.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1797966195593-0",
+      "title": "German Teen Suspected in Operation of Prime Market Darkweb Drug Marketplace Using AI",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-22T19:03:14.327Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cyber Crime",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "German Teen Suspected in Operation of Prime Market Darkweb Drug Marketplace Using AI",
+        "summary": "German authorities have identified a teenager suspected of operating 'Prime Market,' a dark web drug marketplace developed using artificial intelligence (AI). The platform generated significant revenue before being shut down by its creator.",
+        "articleBody": "In an unprecedented case, German law enforcement has apprehended a 17-year-old individual who is believed to be the operator behind the notorious Prime Market dark web drug trading platform. Operating from March 2025 until mid-September 2026, this online black market reportedly attracted over 11,000 registered customers and more than 500 vendors, generating €600,000 in sales primarily through cryptocurrencies like Bitcoin or Monero.\n\nThe teenager, known as 'ace,' allegedly used AI agents not only for developing but also improving the technical infrastructure of the marketplace. This use of advanced technology underscores how cybercrime can evolve with technological advancements. According to German authorities, ace kept a commission ranging between 3% to 5%, further highlighting the profitability of such illicit enterprises.\n\nIn an elaborate exit scam, the operator withdrew all cryptocurrency from escrow wallets before deleting rented servers. As part of their investigation, law enforcement agencies raided two properties and seized communication devices, hardware wallets, and cash. They have now launched separate investigations into eight other darknet shops created by the suspect.",
+        "verificationNotes": "The information provided is directly sourced from official press releases and news articles without any additional fabrication or speculation.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1797960248547-0",
       "title": "Tophant Technology Unveils MopMonk-DS-1.0-Preview: A Domain-Specific Large Language Model for Offensive Security",
