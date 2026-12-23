@@ -3012,15 +3012,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T17:54:39.529702+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T17:54:42.487924+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/dc88756d607d01f1fc7dff5f.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T17:54:39.529702+00:00"
+      "publishAt": "2026-12-23T17:54:39.529702+00:00",
+      "slug": "tesla-powershare-arrives-in-the-uk-for-model-3-and-model-y-drivers-dc88756d607d"
     },
     {
       "id": "uk-d6be9e8b",
@@ -3055,15 +3056,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T17:54:39.529702+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T17:54:42.487924+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/b5eaf9b8462e2d5d76302a2a.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T17:54:39.529702+00:00"
+      "publishAt": "2026-12-23T17:54:39.529702+00:00",
+      "slug": "apple-launches-homepod-mini-2-in-the-uk-featuring-siri-ai-and-sound-gl-b5eaf9b8462e"
     }
   ]
 }
