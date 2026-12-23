@@ -2880,15 +2880,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T14:34:28.969933+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T14:46:27.754963+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/30051bc6b9eacdc3e7287e4a.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T14:34:28.969933+00:00"
+      "publishAt": "2026-12-23T14:34:28.969933+00:00",
+      "slug": "lenovo-uk-urges-workload-led-strategy-for-business-ai-infrastructure-30051bc6b9ea"
     }
   ]
 }
