@@ -1,7 +1,7 @@
 {
   "country": "United Kingdom",
   "countryCode": "GB",
-  "updated": "2026-12-23T14:24:55.546Z",
+  "updated": "2026-12-23T14:33:10.183Z",
   "items": [
     {
       "id": "uk-6a5f8702",
@@ -2846,6 +2846,48 @@
       "imageUrl": "",
       "publishAt": "2026-12-23T14:32:31.701514+00:00",
       "slug": "ippr-warns-ai-driven-layoffs-could-cripple-uk-public-finances-and-tax-02f2db54192d"
+    },
+    {
+      "id": "uk-47a2cbf8",
+      "title": "Lenovo UK Urges Workload-Led Strategy for Business AI Infrastructure",
+      "originalTitle": "There's no one-size-fits-all approach to AI infrastructure",
+      "summary": "As Office for National Statistics data shows 60% of UK businesses using AI to improve operations, Lenovo UK & Ireland advises organisations to adopt flexible, hybrid infrastructure approaches rather than blanket upgrades.",
+      "articleBody": "As British businesses increasingly look to turn artificial intelligence investments into operational results, industry experts emphasize that a flexible, workload-led approach to infrastructure is essential. According to data from the Office for National Statistics (ONS), 60% of UK businesses currently using AI are doing so to streamline and improve operations.\n\nSpeaking on the subject, the General Manager of Lenovo UK & Ireland highlighted that AI workloads vary significantly. While training large-scale models demands specialist high-performance infrastructure such as powerful GPU clusters and high-throughput storage, other applications like AI-powered knowledge assistants rely more heavily on secure data access and integration with existing corporate systems. Consequently, treating all AI applications as having identical requirements risks overlooking the capabilities organisations already possess.\n\nTo avoid unnecessary capital expenditure, businesses are advised to conduct AI readiness assessments to establish what their current systems can handle. A hybrid approach to AI infrastructure can offer greater flexibility, allowing companies to run data-sensitive applications on-premises, utilise cloud infrastructure for fluctuating demands, or process information locally where speed is critical. This strategy also aids UK businesses in meeting strict data protection and governance requirements, ensuring that AI tools only surface information that users are authorised to access.\n\nFurthermore, research from Lenovo reveals that 90% of IT decision-makers across EMEA expect AI to drive massive data growth. However, experts note that preparing for this growth requires looking beyond simple storage capacity additions. Businesses must evaluate performance, accessibility, security, and scalability to prevent bottlenecks where expensive compute resources are left waiting for data. By carefully matching infrastructure to specific application needs and considering adaptable funding models, organisations can successfully scale their AI initiatives while optimising costs.",
+      "content": "As British businesses increasingly look to turn artificial intelligence investments into operational results, industry experts emphasize that a flexible, workload-led approach to infrastructure is essential. According to data from the Office for National Statistics (ONS), 60% of UK businesses currently using AI are doing so to streamline and improve operations.\n\nSpeaking on the subject, the General Manager of Lenovo UK & Ireland highlighted that AI workloads vary significantly. While training large-scale models demands specialist high-performance infrastructure such as powerful GPU clusters and high-throughput storage, other applications like AI-powered knowledge assistants rely more heavily on secure data access and integration with existing corporate systems. Consequently, treating all AI applications as having identical requirements risks overlooking the capabilities organisations already possess.\n\nTo avoid unnecessary capital expenditure, businesses are advised to conduct AI readiness assessments to establish what their current systems can handle. A hybrid approach to AI infrastructure can offer greater flexibility, allowing companies to run data-sensitive applications on-premises, utilise cloud infrastructure for fluctuating demands, or process information locally where speed is critical. This strategy also aids UK businesses in meeting strict data protection and governance requirements, ensuring that AI tools only surface information that users are authorised to access.\n\nFurthermore, research from Lenovo reveals that 90% of IT decision-makers across EMEA expect AI to drive massive data growth. However, experts note that preparing for this growth requires looking beyond simple storage capacity additions. Businesses must evaluate performance, accessibility, security, and scalability to prevent bottlenecks where expensive compute resources are left waiting for data. By carefully matching infrastructure to specific application needs and considering adaptable funding models, organisations can successfully scale their AI initiatives while optimising costs.",
+      "category": "Enterprise Technology",
+      "source": "techradar.com",
+      "sourceUrl": "https://www.techradar.com/pro/theres-no-one-size-fits-all-approach-to-ai-infrastructure",
+      "originalUrl": "https://www.techradar.com/pro/theres-no-one-size-fits-all-approach-to-ai-infrastructure",
+      "selectedUrl": "https://www.techradar.com/pro/theres-no-one-size-fits-all-approach-to-ai-infrastructure",
+      "link": "https://www.techradar.com/pro/theres-no-one-size-fits-all-approach-to-ai-infrastructure",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "language": "en",
+      "publishedAt": "2026-12-23T11:06:31.000Z",
+      "generatedAt": "2026-12-23T14:33:07.825Z",
+      "createdAt": "2026-12-23T14:33:10.183Z",
+      "updatedAt": "2026-12-23T14:33:10.183Z",
+      "generatedBy": "Gemini",
+      "aiModel": "gemini-3.5-flash-lite",
+      "finishReason": "stop",
+      "wordCount": 275,
+      "contentLength": 2092,
+      "researchValid": true,
+      "technologyRelevant": true,
+      "ukRelevant": true,
+      "duplicateChecked": true,
+      "sufficient": true,
+      "qualityPassed": true,
+      "qualityStatus": "passed",
+      "readyForEditorialReview": true,
+      "status": "draft",
+      "editorApproved": false,
+      "approvedAt": null,
+      "rejectedAt": null,
+      "published": false,
+      "telegramNotified": false,
+      "image": "",
+      "imageUrl": ""
     }
   ]
 }
