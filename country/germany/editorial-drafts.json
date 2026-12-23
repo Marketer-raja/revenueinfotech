@@ -7338,7 +7338,7 @@
       "researchAvailable": true,
       "contentLength": 1175,
       "finalUrl": "https://stadt-bremerhaven.de/linkwarden-2-18-bessere-suche-und-weg-mit-den-cookie-bannern/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 172,
       "extractionValidated": true,
@@ -7347,10 +7347,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:43:26.164Z"
+      "createdAt": "2026-12-23T17:43:26.164Z",
+      "approvedAt": "2026-12-23T17:45:01.170623+00:00",
+      "publishAt": "2026-12-23T17:45:01.170623+00:00"
     }
   ],
   "updated": "2026-12-23T17:43:26.165Z",

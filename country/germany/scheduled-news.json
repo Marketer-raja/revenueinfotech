@@ -2,5 +2,51 @@
   "country": "Germany",
   "countryCode": "DE",
   "lastReleasedAt": "2026-12-23T17:39:02.950754+00:00",
-  "items": []
+  "items": [
+    {
+      "title": "Linkwarden 2.18 Enhances Search and Removes Cookie Banners",
+      "link": "https://stadt-bremerhaven.de/linkwarden-2-18-bessere-suche-und-weg-mit-den-cookie-bannern/",
+      "originalUrl": "https://stadt-bremerhaven.de/linkwarden-2-18-bessere-suche-und-weg-mit-den-cookie-bannern/",
+      "summary": "The open‑source link‑management tool Linkwarden has released version 2.18, adding advanced search capabilities, automatic cookie‑banner removal during archiving, and new upload options. The update also improves the mobile dashboard and introduces server‑side rate limiting.",
+      "content": "Linkwarden 2.18: Bessere Suche und weg mit den Cookie-Bannern Linkwarden ist in Version 2.18 erschienen. Wer das Tool nicht kennt: Damit lassen sich Webseiten, Artikel und Dokumente sammeln, sortieren, lesen und dauerhaft archivieren. Das Ganze ist Open Source und läuft auf dem eigenen Server, alternativ gibt es eine Cloud-Variante. Diesmal haben sich die Macher vorwiegend um Suche und Archivierung gekümmert, weil es da laut Nutzerfeedback noch ordentlich Luft nach oben gab (und nicht nur da). Die Suche versteht jetzt exakte Wortgruppen, AND, OR, Klammerungen und das Ausschließen von Begriffen. Wer über die Jahre ein paar tausend Links angehäuft hat (man kennt das, \"lese ich später\"), grenzt die Treffer damit wohl deutlich gezielter ein. Beim Archivieren blendet Linkwarden nun Cookie-Banner und Werbung aus, bevor die Seite gesichert wird. Die kleben dann nicht mehr mitten über dem Inhalt der gespeicherten Kopie. Wurde auch Zeit, ein für die Ewigkeit konservierter Cookie-Hinweis hat ja nun wirklich keinen Wert. Über den Upload-Dialog dürfen ab sofort auch eigenständige HTML-Seiten direkt hochgeladen werden, das ging bislang schon über die API. Links ohne Vorschaubild bekommen einen Platzhalter, was in der Übersicht schlicht ordentlicher aussieht. In der mobilen App lassen sich die Statistiken im Dashboard jetzt antippen, das hatten sich wohl einige gewünscht. Serverseitig ist ein Rate Limiting pro IP-Adresse eingebaut. Dazu kommt der übliche Kleinkram samt Fehlerbehebungen. Wer selbst hostet, findet das Release wie gewohnt auf GitHub. Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
+      "publishedAt": "2026-12-23T17:30:43.000Z",
+      "timestamp": 1798047043000,
+      "source": "stadt-bremerhaven.de",
+      "country": "Germany",
+      "countryCode": "DE",
+      "sourceLanguage": "de",
+      "language": "en",
+      "originalTitle": "Linkwarden 2.18: Bessere Suche und weg mit den Cookie-Bannern",
+      "duplicateChecked": true,
+      "selectedUrl": "https://stadt-bremerhaven.de/linkwarden-2-18-bessere-suche-und-weg-mit-den-cookie-bannern/",
+      "url": "https://stadt-bremerhaven.de/linkwarden-2-18-bessere-suche-und-weg-mit-den-cookie-bannern/",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "title": "Linkwarden 2.18: Bessere Suche und weg mit den Cookie-Bannern",
+          "url": "https://stadt-bremerhaven.de/linkwarden-2-18-bessere-suche-und-weg-mit-den-cookie-bannern/",
+          "publishedAt": "2026-12-23T17:30:43.000Z"
+        }
+      ],
+      "research": "Linkwarden 2.18: Bessere Suche und weg mit den Cookie-Bannern Linkwarden ist in Version 2.18 erschienen. Wer das Tool nicht kennt: Damit lassen sich Webseiten, Artikel und Dokumente sammeln, sortieren, lesen und dauerhaft archivieren. Das Ganze ist Open Source und läuft auf dem eigenen Server, alternativ gibt es eine Cloud-Variante. Diesmal haben sich die Macher vorwiegend um Suche und Archivierung gekümmert, weil es da laut Nutzerfeedback noch ordentlich Luft nach oben gab (und nicht nur da). Die Suche versteht jetzt exakte Wortgruppen, AND, OR, Klammerungen und das Ausschließen von Begriffen. Wer über die Jahre ein paar tausend Links angehäuft hat (man kennt das, \"lese ich später\"), grenzt die Treffer damit wohl deutlich gezielter ein. Beim Archivieren blendet Linkwarden nun Cookie-Banner und Werbung aus, bevor die Seite gesichert wird. Die kleben dann nicht mehr mitten über dem Inhalt der gespeicherten Kopie. Wurde auch Zeit, ein für die Ewigkeit konservierter Cookie-Hinweis hat ja nun wirklich keinen Wert. Über den Upload-Dialog dürfen ab sofort auch eigenständige HTML-Seiten direkt hochgeladen werden, das ging bislang schon über die API. Links ohne Vorschaubild bekommen einen Platzhalter, was in der Übersicht schlicht ordentlicher aussieht. In der mobilen App lassen sich die Statistiken im Dashboard jetzt antippen, das hatten sich wohl einige gewünscht. Serverseitig ist ein Rate Limiting pro IP-Adresse eingebaut. Dazu kommt der übliche Kleinkram samt Fehlerbehebungen. Wer selbst hostet, findet das Release wie gewohnt auf GitHub. Hinweis: Dieser Artikel enthält Affiliate-Links. Kauft ihr darüber ein, erhalten wir eine kleine Provision - ohne Aufpreis für euch und ohne Einfluss auf unsere redaktionelle Meinung.",
+      "researchAvailable": true,
+      "contentLength": 1175,
+      "finalUrl": "https://stadt-bremerhaven.de/linkwarden-2-18-bessere-suche-und-weg-mit-den-cookie-bannern/",
+      "status": "scheduled",
+      "sufficient": true,
+      "wordCount": 172,
+      "extractionValidated": true,
+      "articleBody": "Linkwarden, a self‑hosted or cloud‑based tool for collecting, organizing, reading and permanently archiving web pages, articles and documents, has launched version 2.18. The update focuses on two key areas that users had requested.\n\n**Advanced search** – The new search engine now supports exact phrase matching, Boolean operators (AND, OR), parentheses for grouping, and exclusion of terms. This allows users who have accumulated thousands of links to filter results more precisely.\n\n**Cookie‑banner removal** – When a page is archived, Linkwarden now strips out cookie banners and advertisements before saving the page. This prevents intrusive overlays from appearing in the stored copy and eliminates the need for a permanent cookie notice.\n\nOther improvements include the ability to upload standalone HTML files directly via the upload dialog (previously only available through the API), placeholder images for links lacking thumbnails, and a touch‑enabled statistics dashboard in the mobile app. Server‑side rate limiting per IP address has also been added.\n\nThe release is available on GitHub for self‑hosted users, and the tool remains open source.\n\nCategory: Software",
+      "category": "Software",
+      "author": "RevenueInfoTech Editorial Desk",
+      "image": "https://revenueinfotech.com/logo/logo.png",
+      "section": "latest",
+      "editorApproved": true,
+      "generatedBy": "Groq",
+      "aiModel": "openai/gpt-oss-20b",
+      "createdAt": "2026-12-23T17:43:26.164Z",
+      "approvedAt": "2026-12-23T17:45:01.170623+00:00",
+      "publishAt": "2026-12-23T17:45:01.170623+00:00"
+    }
+  ]
 }
