@@ -6774,7 +6774,7 @@
       "researchAvailable": true,
       "contentLength": 1703,
       "finalUrl": "https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 263,
       "extractionValidated": true,
@@ -6783,10 +6783,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:53:59.199Z"
+      "createdAt": "2026-12-23T14:53:59.199Z",
+      "approvedAt": "2026-12-23T14:55:02.968876+00:00",
+      "publishAt": "2026-12-23T14:55:02.968876+00:00"
     },
     {
       "title": "Brave Browser Offers Enhanced Privacy and Speed for German Users",
@@ -6817,7 +6819,7 @@
       "researchAvailable": true,
       "contentLength": 1824,
       "finalUrl": "https://winfuture.de/downloadvorschalt,4010.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 275,
       "extractionValidated": true,
@@ -6826,10 +6828,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:53:59.199Z"
+      "createdAt": "2026-12-23T14:53:59.199Z",
+      "approvedAt": "2026-12-23T14:55:02.968876+00:00",
+      "publishAt": "2026-12-23T14:55:02.968876+00:00"
     }
   ],
   "updated": "2026-12-23T14:53:59.199Z",
