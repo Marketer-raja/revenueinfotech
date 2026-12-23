@@ -6868,7 +6868,7 @@
       "researchAvailable": true,
       "contentLength": 1705,
       "finalUrl": "https://stadt-bremerhaven.de/freenet-und-telefonica-neuer-vertrag-ueber-zehn-jahre-steht/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 237,
       "extractionValidated": true,
@@ -6877,10 +6877,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T15:14:08.332Z"
+      "createdAt": "2026-12-23T15:14:08.332Z",
+      "approvedAt": "2026-12-23T15:18:59.959361+00:00",
+      "publishAt": "2026-12-23T15:18:59.959361+00:00"
     },
     {
       "title": "OpenAI’s ChatGPT Skydive Easter Egg Lights Up German Tech Scene",
@@ -6911,7 +6913,7 @@
       "researchAvailable": true,
       "contentLength": 1146,
       "finalUrl": "https://t3n.de/news/easter-egg-in-chatgpt-skydive-entdeckt-so-wird-es-ausgeloest-1779951/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 177,
       "extractionValidated": true,
@@ -6920,10 +6922,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T15:14:08.332Z"
+      "createdAt": "2026-12-23T15:14:08.332Z",
+      "approvedAt": "2026-12-23T15:18:59.959361+00:00",
+      "publishAt": "2026-12-23T15:18:59.959361+00:00"
     }
   ],
   "updated": "2026-12-23T15:14:08.333Z",
