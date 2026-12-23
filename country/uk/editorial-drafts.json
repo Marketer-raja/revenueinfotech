@@ -2704,15 +2704,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T14:32:31.701514+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T14:32:34.585569+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/b1e8885891fa2371931348b0.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T14:32:31.701514+00:00"
+      "publishAt": "2026-12-23T14:32:31.701514+00:00",
+      "slug": "coros-launches-vertix-4-expedition-smartwatch-in-the-uk-with-integrate-b1e8885891fa"
     },
     {
       "id": "uk-7fbb5d27",
@@ -2747,15 +2748,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T14:32:31.701514+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T14:32:34.585569+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/fea429e6a02f1c674698be8b.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T14:32:31.701514+00:00"
+      "publishAt": "2026-12-23T14:32:31.701514+00:00",
+      "slug": "spotify-rolls-out-new-ai-powered-actions-beta-feature-for-uk-users-fea429e6a02f"
     },
     {
       "id": "uk-a4e9a305",
@@ -2790,15 +2792,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T14:32:31.701514+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T14:32:34.585569+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/0bc19ec2e81a0db902e3a898.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T14:32:31.701514+00:00"
+      "publishAt": "2026-12-23T14:32:31.701514+00:00",
+      "slug": "uk-and-global-enterprises-face-the-economic-diffusion-ai-challenge-0bc19ec2e81a"
     },
     {
       "id": "uk-46abbacd",
@@ -2833,15 +2836,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T14:32:31.701514+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T14:32:34.585569+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/02f2db54192dc9b68fb4d313.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T14:32:31.701514+00:00"
+      "publishAt": "2026-12-23T14:32:31.701514+00:00",
+      "slug": "ippr-warns-ai-driven-layoffs-could-cripple-uk-public-finances-and-tax-02f2db54192d"
     }
   ]
 }
