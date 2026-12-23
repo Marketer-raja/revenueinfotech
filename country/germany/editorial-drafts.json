@@ -6304,7 +6304,7 @@
       "researchAvailable": true,
       "contentLength": 1734,
       "finalUrl": "https://stadt-bremerhaven.de/yuvomi-familienplaner-zum-selbsthosten-stopft-luecken-bei-api-tokens/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 248,
       "extractionValidated": true,
@@ -6313,10 +6313,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.841Z"
+      "createdAt": "2026-12-23T14:34:50.841Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     },
     {
       "title": "Heise Media Battles AI Crawler Bots While Integrating AI into Editorial Workflow",
@@ -6347,7 +6349,7 @@
       "researchAvailable": true,
       "contentLength": 1956,
       "finalUrl": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 299,
       "extractionValidated": true,
@@ -6356,10 +6358,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.841Z"
+      "createdAt": "2026-12-23T14:34:50.841Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     },
     {
       "title": "Google Creative Lab Releases Open‑Source AI Skills for Browser‑Based Music Apps",
@@ -6390,7 +6394,7 @@
       "researchAvailable": true,
       "contentLength": 1410,
       "finalUrl": "https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 207,
       "extractionValidated": true,
@@ -6399,10 +6403,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.841Z"
+      "createdAt": "2026-12-23T14:34:50.841Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     },
     {
       "title": "AI Dominates Digital Discourse on German Tech Site in 2026",
@@ -6433,7 +6439,7 @@
       "researchAvailable": true,
       "contentLength": 1724,
       "finalUrl": "https://netzpolitik.org/2026/2026-das-jahr-in-zahlen/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 245,
       "extractionValidated": true,
@@ -6442,10 +6448,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.842Z"
+      "createdAt": "2026-12-23T14:34:50.842Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     },
     {
       "title": "Google’s New AI Search Features Threaten Germany’s Advertising Landscape",
@@ -6476,7 +6484,7 @@
       "researchAvailable": true,
       "contentLength": 1833,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 276,
       "extractionValidated": true,
@@ -6485,10 +6493,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.842Z"
+      "createdAt": "2026-12-23T14:34:50.842Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     },
     {
       "title": "Logitech Launches Options+ 3.10 with Unified Action Picker and Expanded Easy‑Switch",
@@ -6519,7 +6529,7 @@
       "researchAvailable": true,
       "contentLength": 1114,
       "finalUrl": "https://stadt-bremerhaven.de/logitech-options-3-10-bringt-neuen-action-picker-und-mehr-easy-switch/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 168,
       "extractionValidated": true,
@@ -6528,10 +6538,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.842Z"
+      "createdAt": "2026-12-23T14:34:50.842Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     },
     {
       "title": "120 Hz Display Issues Persist on M5‑Macs, German Users Report",
@@ -6562,7 +6574,7 @@
       "researchAvailable": true,
       "contentLength": 1711,
       "finalUrl": "https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 261,
       "extractionValidated": true,
@@ -6571,10 +6583,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.843Z"
+      "createdAt": "2026-12-23T14:34:50.843Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     },
     {
       "title": "Verne Maps Berlin for 2027 Robotaxi Rollout, Tesla Eyes Hamburg",
@@ -6605,7 +6619,7 @@
       "researchAvailable": true,
       "contentLength": 1529,
       "finalUrl": "https://stadt-bremerhaven.de/robotaxis-verne-kartiert-berlin-tesla-schielt-auf-hamburg/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 232,
       "extractionValidated": true,
@@ -6614,10 +6628,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:34:50.843Z"
+      "createdAt": "2026-12-23T14:34:50.843Z",
+      "approvedAt": "2026-12-23T14:35:47.605409+00:00",
+      "publishAt": "2026-12-23T14:35:47.605409+00:00"
     }
   ],
   "updated": "2026-12-23T14:34:50.843Z",
