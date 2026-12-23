@@ -6962,7 +6962,7 @@
       "researchAvailable": true,
       "contentLength": 1649,
       "finalUrl": "https://stadt-bremerhaven.de/android-auto-videostreaming-im-fahrzeug-diese-automarken-sind-bald-dabei/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 264,
       "extractionValidated": true,
@@ -6971,10 +6971,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.745Z"
+      "createdAt": "2026-12-23T17:33:58.745Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     },
     {
       "title": "Deutsche Telekom Temporarily Blocks External Email Access for t‑Online Accounts Amid Attack Wave",
@@ -7005,7 +7007,7 @@
       "researchAvailable": true,
       "contentLength": 1588,
       "finalUrl": "https://winfuture.de/news,163510.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 243,
       "extractionValidated": true,
@@ -7014,10 +7016,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.745Z"
+      "createdAt": "2026-12-23T17:33:58.745Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     },
     {
       "title": "German Court Rules AI Assistants Cannot File Official Complaints",
@@ -7048,7 +7052,7 @@
       "researchAvailable": true,
       "contentLength": 1690,
       "finalUrl": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 262,
       "extractionValidated": true,
@@ -7057,10 +7061,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.745Z"
+      "createdAt": "2026-12-23T17:33:58.745Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     },
     {
       "title": "KNR Systems Unveils Super Humanoid Robot Capable of Lifting 600 Kilograms",
@@ -7091,7 +7097,7 @@
       "researchAvailable": true,
       "contentLength": 1877,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fknr-systems-roboter-super-humanoid-soll-600-kilogramm-heben-2612-216698.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 268,
       "extractionValidated": true,
@@ -7100,10 +7106,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.745Z"
+      "createdAt": "2026-12-23T17:33:58.745Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     },
     {
       "title": "Tesla Secures German Approval for New Assisted Driving System",
@@ -7134,7 +7142,7 @@
       "researchAvailable": true,
       "contentLength": 1933,
       "finalUrl": "https://winfuture.de/news,163509.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 292,
       "extractionValidated": true,
@@ -7143,10 +7151,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.745Z"
+      "createdAt": "2026-12-23T17:33:58.745Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     },
     {
       "title": "Anthropic’s New Claude Project Messaging Feature Now Available to German Users",
@@ -7177,7 +7187,7 @@
       "researchAvailable": true,
       "contentLength": 1820,
       "finalUrl": "https://stadt-bremerhaven.de/claude-projekte-koennen-sich-jetzt-gegenseitig-nachrichten-schicken/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 273,
       "extractionValidated": true,
@@ -7186,10 +7196,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.745Z"
+      "createdAt": "2026-12-23T17:33:58.745Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     },
     {
       "title": "German Health App Update Removes Persistent Login for E‑Prescription Service",
@@ -7220,7 +7232,7 @@
       "researchAvailable": true,
       "contentLength": 1501,
       "finalUrl": "https://stadt-bremerhaven.de/e-rezept-app-anmeldung-wird-nicht-mehr-dauerhaft-gespeichert/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 226,
       "extractionValidated": true,
@@ -7229,10 +7241,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.745Z"
+      "createdAt": "2026-12-23T17:33:58.745Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     },
     {
       "title": "Apple Discontinues German Support Community, Shifting Users to Global Forums",
@@ -7263,7 +7277,7 @@
       "researchAvailable": true,
       "contentLength": 1922,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fapple-support-community-apples-deutsches-hilfeforum-ist-geschichte-2612-216708.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 292,
       "extractionValidated": true,
@@ -7272,10 +7286,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:33:58.746Z"
+      "createdAt": "2026-12-23T17:33:58.746Z",
+      "approvedAt": "2026-12-23T17:39:00.555077+00:00",
+      "publishAt": "2026-12-23T17:39:00.555077+00:00"
     }
   ],
   "updated": "2026-12-23T17:33:58.746Z",
