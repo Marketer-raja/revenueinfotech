@@ -7385,7 +7385,7 @@
       "researchAvailable": true,
       "contentLength": 1941,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 280,
       "extractionValidated": true,
@@ -7394,10 +7394,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T17:53:32.806Z"
+      "createdAt": "2026-12-23T17:53:32.806Z",
+      "approvedAt": "2026-12-23T17:57:04.373431+00:00",
+      "publishAt": "2026-12-23T17:57:04.373431+00:00"
     }
   ],
   "updated": "2026-12-23T17:53:32.806Z",
