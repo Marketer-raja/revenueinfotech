@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-23T14:33:40.583Z",
+  "updated": "2026-12-23T15:13:17.295Z",
   "items": [
+    {
+      "id": "n8n-1798038797294-0",
+      "title": "Linux Kernel Sees Record-Breaking Number of CVEs in Single Day",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-23T15:13:13.559Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Linux Kernel Sees Record-Breaking Number of CVEs in Single Day",
+        "summary": "The Linux kernel project announced an unprecedented number of Common Vulnerabilities and Exposures (CVE) involving critical flaws affecting various components including TUN network driver, iSCSI target, and perf subsystem.",
+        "articleBody": "In a significant development for the open-source community, the Linux kernel project has identified 548 new vulnerabilities on December 7th—marking a staggering increase from previous weeks. This single day's tally is more than double that seen over the past two weeks combined. Among these are several long-standing issues dating back to as far as September 2012.\n\nOne notable flaw lies in the TUN network driver, which allows unprivileged local users to read kernel memory under specific conditions. The vulnerability stems from leftover pointers after closing device files, leading to potential arbitrary reads of kernel data. While fixes have been available since November and applied by late last week, Debian’s security kernels still lack this update at press time.\n\nAnother critical issue involves an iSCSI target bug affecting Linux storage servers, allowing a client without credentials to crash the system during login negotiations. This flaw has persisted since version 4.12 but remains unfixed on older long-term support (LTS) branches such as those for Debian versions 12 and 13.\n\nThe project's approach to assigning CVEs highlights its cautious stance towards identifying bugs before public disclosure, which can sometimes lead to confusion regarding when these vulnerabilities were first discovered versus announced.",
+        "verificationNotes": "Verification of this news is based directly from The Hacker News article provided by RevenueInfoTech.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798036420582-3",
       "title": "Insurance Giant Sompo Warns of Breach Exposing 27.57 Million Records",
