@@ -3100,15 +3100,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T19:20:28.855396+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T19:20:31.754935+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/6e8e94e9986598bdd49732c6.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T19:20:28.855396+00:00"
+      "publishAt": "2026-12-23T19:20:28.855396+00:00",
+      "slug": "uk-consumers-increasingly-reject-ai-generated-content-major-report-fin-6e8e94e99865"
     }
   ]
 }
