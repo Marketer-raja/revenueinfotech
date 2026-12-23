@@ -2924,15 +2924,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T17:38:43.447103+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T17:38:46.739434+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/830face20f59af7ed5f901ae.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T17:38:43.447103+00:00"
+      "publishAt": "2026-12-23T17:38:43.447103+00:00",
+      "slug": "byd-to-launch-ultra-fast-1-500kw-ev-flash-charging-in-manchester-830face20f59"
     },
     {
       "id": "uk-fff9241b",
@@ -2967,15 +2968,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-23T17:38:43.447103+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-23T17:38:46.739434+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/120bcb97724a3b6048b1bd5a.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-23T17:38:43.447103+00:00"
+      "publishAt": "2026-12-23T17:38:43.447103+00:00",
+      "slug": "proton-launches-annual-charity-fundraiser-supporting-uk-civil-libertie-120bcb97724a"
     }
   ]
 }
