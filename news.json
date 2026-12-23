@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-23T15:13:17.295Z",
+  "updated": "2026-12-23T17:42:55.441Z",
   "items": [
+    {
+      "id": "n8n-1798047775441-0",
+      "title": "InfraTrust Report Warns of Exploited Network Device Flaws and AI-Powered Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-23T17:42:54.045Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "InfraTrust Report Warns of Exploited Network Device Flaws and AI-Powered Attacks",
+        "summary": "Eclypsium's December InfraTrust report highlights critical vulnerabilities in network appliances from major vendors such as Fortinet, F5, Cisco, and Palo Alto Networks, with threat actors increasingly using AI agents to exploit these flaws.",
+        "articleBody": "In a recent report by Eclypsium titled 'December 2026 InfraTrust,' the cybersecurity firm warned about exploited security advisories targeting network devices. The report tracked over 4,499 distinct vulnerabilities across 18 infrastructure vendors between November 20 and December 15, noting that many of them were rated critically severe or could be remotely exploited without authentication.\n\nThe growing use of artificial intelligence (AI) in cyberattacks is another alarming trend highlighted this month. According to reports, 15 out of 22 newly added vulnerabilities to CISA's Known Exploited Vulnerabilities (KEV) catalog on December 16th had been previously identified by Italy’s national computer security incident response team as being targeted using AI agents. Amazon Web Services also reported instances where threat actors used AI-driven tools like Anthropic's Claude Mythos to independently discover and exploit zero-day flaws in medical imaging software MONAI Label.\n\nAdministrators are advised to prioritize patching several critical vulnerabilities affecting Fortinet, F5, Cisco, Palo Alto Networks, Citrix NetScaler, and more. For instance, the CVE-2026-147577 vulnerability in FortiManager/FortiAnalyzer allows for an authentication bypass attack that has already seen exploitation attempts; similarly, the CVE-2026-131524 flaw on devices configured with remote-access VPNs can be exploited by attackers aiming to take over these systems.",
+        "verificationNotes": "The information provided is directly sourced from Eclypsium's December InfraTrust report as detailed in BleepingComputer news article.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798038797294-0",
       "title": "Linux Kernel Sees Record-Breaking Number of CVEs in Single Day",
