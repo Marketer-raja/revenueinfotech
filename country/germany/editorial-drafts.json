@@ -6680,7 +6680,7 @@
       "researchAvailable": true,
       "contentLength": 1697,
       "finalUrl": "https://stadt-bremerhaven.de/kritik-an-netzentgelten-solarhaushalte-zahlen-ab-2029-mehr-auch-mit-alten-anlagen/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 248,
       "extractionValidated": true,
@@ -6689,10 +6689,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:43:45.285Z"
+      "createdAt": "2026-12-23T14:43:45.285Z",
+      "approvedAt": "2026-12-23T14:44:58.859499+00:00",
+      "publishAt": "2026-12-23T14:44:58.859499+00:00"
     },
     {
       "title": "AI‑Driven Simulation Reveals Optimal Coffee Cup Angle for German Commuters",
@@ -6723,7 +6725,7 @@
       "researchAvailable": true,
       "contentLength": 1183,
       "finalUrl": "https://t3n.de/news/kaffeebecher-simulation-richtig-halten-1779896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 193,
       "extractionValidated": true,
@@ -6732,10 +6734,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-23T14:43:45.285Z"
+      "createdAt": "2026-12-23T14:43:45.285Z",
+      "approvedAt": "2026-12-23T14:44:58.859499+00:00",
+      "publishAt": "2026-12-23T14:44:58.859499+00:00"
     }
   ],
   "updated": "2026-12-23T14:43:45.285Z",
