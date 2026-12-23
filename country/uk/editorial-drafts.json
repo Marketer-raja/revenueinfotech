@@ -3012,14 +3012,15 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "draft",
-      "editorApproved": false,
-      "approvedAt": null,
+      "status": "scheduled",
+      "editorApproved": true,
+      "approvedAt": "2026-12-23T17:54:39.529702+00:00",
       "rejectedAt": null,
       "published": false,
       "telegramNotified": false,
       "image": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "publishAt": "2026-12-23T17:54:39.529702+00:00"
     },
     {
       "id": "uk-d6be9e8b",
@@ -3054,14 +3055,15 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "draft",
-      "editorApproved": false,
-      "approvedAt": null,
+      "status": "scheduled",
+      "editorApproved": true,
+      "approvedAt": "2026-12-23T17:54:39.529702+00:00",
       "rejectedAt": null,
       "published": false,
       "telegramNotified": false,
       "image": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "publishAt": "2026-12-23T17:54:39.529702+00:00"
     }
   ]
 }
