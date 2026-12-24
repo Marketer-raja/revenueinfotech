@@ -90,5 +90,11 @@
     "9037258780a7e55ade04046b4a1944b7ebacd94f5c985954edfe7edcac097fa2",
     "8b20d2c6b3d6e8d835b901ed737b46db15aabbd2e1bc92674147c7cdb656476c"
   ],
-  "active": null
+  "active": {
+    "id": "24694ed0dc2d92d344ac31d6",
+    "keys": [
+      "b6f9e379863de76e88c41383f8f6fdf9db5c39ec2eb919feb758115a98308b6e",
+      "159dd415e8099822969d37ab71c6afbfd68d650645ff85169c210948c274488b"
+    ]
+  }
 }
