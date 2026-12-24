@@ -3188,15 +3188,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-24T07:14:30.155606+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-24T07:14:32.799920+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/1d697b7f9f3532c1ca7bd931.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-24T07:14:30.155606+00:00"
+      "publishAt": "2026-12-24T07:14:30.155606+00:00",
+      "slug": "porsche-brings-e-shift-virtual-transmission-software-to-uk-taycan-driv-1d697b7f9f35"
     }
   ]
 }
