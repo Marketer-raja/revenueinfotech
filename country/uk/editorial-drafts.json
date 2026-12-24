@@ -3276,15 +3276,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-24T08:14:28.280131+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-24T08:14:31.693130+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/b65f6a5c10149f6cecda0dc9.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-24T08:14:28.280131+00:00"
+      "publishAt": "2026-12-24T08:14:28.280131+00:00",
+      "slug": "ecovacs-launches-winbot-w2s-pro-omni-autonomous-window-cleaner-in-the-b65f6a5c1014"
     }
   ]
 }
