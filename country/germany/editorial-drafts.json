@@ -7667,7 +7667,7 @@
       "researchAvailable": true,
       "contentLength": 1131,
       "finalUrl": "https://www.deutsche-startups.de/2026/12/24/frohe-weihnachten-decacorns-defensetech-startup-bingo-oviva-hellobetter/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 160,
       "extractionValidated": true,
@@ -7676,10 +7676,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-24T07:05:03.080Z"
+      "createdAt": "2026-12-24T07:05:03.080Z",
+      "approvedAt": "2026-12-24T07:05:41.573830+00:00",
+      "publishAt": "2026-12-24T07:05:41.573830+00:00"
     }
   ],
   "updated": "2026-12-24T07:05:03.080Z",
