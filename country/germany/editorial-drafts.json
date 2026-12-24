@@ -7808,7 +7808,7 @@
       "researchAvailable": true,
       "contentLength": 1400,
       "finalUrl": "https://stadt-bremerhaven.de/jellify-version-2-0-0-bringt-neue-oberflaeche-fuer-den-jellyfin-musikplayer/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 219,
       "extractionValidated": true,
@@ -7817,10 +7817,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-24T07:23:47.650Z"
+      "createdAt": "2026-12-24T07:23:47.650Z",
+      "approvedAt": "2026-12-24T07:25:03.426640+00:00",
+      "publishAt": "2026-12-24T07:25:03.426640+00:00"
     }
   ],
   "updated": "2026-12-24T07:23:47.650Z",
