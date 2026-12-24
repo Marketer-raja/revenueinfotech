@@ -11,7 +11,7 @@
       "4146501c74e74e8b94ae369f": "9b9e0e3a993f3e595bddb7d8c51835843c3a2e6fd1c4a82e038af0e1819780a6"
     },
     "sent": 2,
-    "ready": false
+    "ready": true
   },
   "notifiedIds": [
     "f70a74ea865f1bfaebb14c97",
@@ -179,7 +179,9 @@
     "67f16c11f6c812d3c031d869",
     "589a81017e8f0a87730bc522",
     "2a060c238248cd3e14e9cdc1",
-    "f1d55a6dbb99a983ac05cc0d"
+    "f1d55a6dbb99a983ac05cc0d",
+    "047de910e1e21323f50c0c17",
+    "4146501c74e74e8b94ae369f"
   ],
   "approvedIds": [
     "d4e2c50fc868b415b3699e3d",
