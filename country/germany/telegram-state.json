@@ -1,6 +1,16 @@
 {
   "offset": 384398729,
-  "activeBatch": null,
+  "activeBatch": {
+    "id": "f0a77410f578674891db88b6",
+    "ids": [
+      "3c2ad6db441cd8761828cf98"
+    ],
+    "fingerprints": {
+      "3c2ad6db441cd8761828cf98": "91043d28d408ea4ed813ee130c0485489043e54339a3194904da3f5f9a64f35c"
+    },
+    "sent": 0,
+    "ready": false
+  },
   "notifiedIds": [
     "f70a74ea865f1bfaebb14c97",
     "0329a44059ca813ca2633c80",
