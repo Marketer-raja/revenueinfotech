@@ -7714,7 +7714,7 @@
       "researchAvailable": true,
       "contentLength": 1861,
       "finalUrl": "https://www.computerbase.de/news/in-eigener-sache/von-mensch-zu-mensch-wir-wuenschen-euch-frohe-weihnachten-2026.100861/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 282,
       "extractionValidated": true,
@@ -7723,10 +7723,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-24T07:14:08.400Z"
+      "createdAt": "2026-12-24T07:14:08.400Z",
+      "approvedAt": "2026-12-24T07:15:07.912030+00:00",
+      "publishAt": "2026-12-24T07:15:07.912030+00:00"
     },
     {
       "title": "WhatsApp Transfers Chats Directly Between Phones Without Google Drive",
@@ -7757,7 +7759,7 @@
       "researchAvailable": true,
       "contentLength": 1604,
       "finalUrl": "https://www.netzwelt.de/news/262414-whatsapp-aufs-neue-handy-so-ziehen-chats-ohne-google-drive.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 273,
       "extractionValidated": true,
@@ -7766,10 +7768,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-24T07:14:08.400Z"
+      "createdAt": "2026-12-24T07:14:08.400Z",
+      "approvedAt": "2026-12-24T07:15:07.912030+00:00",
+      "publishAt": "2026-12-24T07:15:07.912030+00:00"
     }
   ],
   "updated": "2026-12-24T07:14:08.400Z",
