@@ -3144,15 +3144,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-24T06:54:29.384237+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-24T06:54:32.338033+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/8e037e31888525b7b2072b75.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-24T06:54:29.384237+00:00"
+      "publishAt": "2026-12-24T06:54:29.384237+00:00",
+      "slug": "uk-tech-enthusiasts-gear-up-to-follow-annual-christmas-eve-santa-track-8e037e318885"
     }
   ]
 }
