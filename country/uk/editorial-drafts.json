@@ -1,7 +1,7 @@
 {
   "country": "United Kingdom",
   "countryCode": "GB",
-  "updated": "2026-12-24T07:13:04.180Z",
+  "updated": "2026-12-24T07:23:17.144Z",
   "items": [
     {
       "id": "uk-6a5f8702",
@@ -3198,6 +3198,48 @@
       "imageUrl": "",
       "publishAt": "2026-12-24T07:14:30.155606+00:00",
       "slug": "porsche-brings-e-shift-virtual-transmission-software-to-uk-taycan-driv-1d697b7f9f35"
+    },
+    {
+      "id": "uk-2ee368bd",
+      "title": "AI Bad Bots Threaten Public Access to UK Cultural Archives and Research Libraries",
+      "originalTitle": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "summary": "UK museums, libraries, and archives report severe website outages, soaring infrastructure costs, and restricted public access due to automated AI scrapers harvesting data to train machine learning models.",
+      "articleBody": "Cultural heritage institutions across the United Kingdom are facing severe operational strains as automated AI scrapers and data-harvesting bots flood their digital platforms, according to reports from university archives and national repositories.\n\nTom Wrobel, a technology lead at the Oxford University Research Archive, stated that the institution experienced a 900% increase in web traffic over the past five years. What initially began as an accidental server crash in 2022 escalated into an avalanche of traffic by 2024, forcing the archive to adopt costly security measures to remain operational. In 2025, a single data harvester overwhelmed the library's services by making 500,000 requests in just seven minutes.\n\nAccording to cultural heritage groups, the majority of this aggressive scraping is driven by smaller outfits training numerous AI models rather than major industry leaders like OpenAI and Anthropic. Jonathan Cates, head of digital experience at the Wellcome Collection in London, noted that organised fleets of bots have increasingly targeted their library, including a single crawler that made over 2.5 million requests across four days during the summer.\n\nThe National Archives has also experienced unprecedented demand. John Sheridan, the chief digital and information officer, reported that requests on legislation.gov.uk have surged from approximately 500,000 a month two years ago to nearly two billion a month. The Discovery catalogue has similarly seen triple the number of requests this November compared to the previous year. Sheridan warned that the organisation is prepared to implement draconian measures, such as temporarily blocking entire countries, to maintain core public services.\n\nA white paper published in October by researchers at the University of Edinburgh, co-authored by Morgan Currie, revealed that non-malicious AI scraping is functionally indistinguishable from a coordinated cyber-attack, leaving institutions playing a perpetual game of whack-a-mole. Other affected institutions include the Wiener Holocaust Library, where digital archive scans launched in 2025 have been rendered unusable for days at a time, and the Stuart Hall Archive at the University of Birmingham, which has experimented with specialised software like Nightshade to poison data and disrupt unauthorised AI models.\n\nWhile representatives from institutions acknowledge potential benefits of AI and chatbot integration, they emphasise that anonymous and unreasonable scraping threatens open scholarship and public access to vital historical and cultural records without urgent investment and infrastructural protection.",
+      "content": "Cultural heritage institutions across the United Kingdom are facing severe operational strains as automated AI scrapers and data-harvesting bots flood their digital platforms, according to reports from university archives and national repositories.\n\nTom Wrobel, a technology lead at the Oxford University Research Archive, stated that the institution experienced a 900% increase in web traffic over the past five years. What initially began as an accidental server crash in 2022 escalated into an avalanche of traffic by 2024, forcing the archive to adopt costly security measures to remain operational. In 2025, a single data harvester overwhelmed the library's services by making 500,000 requests in just seven minutes.\n\nAccording to cultural heritage groups, the majority of this aggressive scraping is driven by smaller outfits training numerous AI models rather than major industry leaders like OpenAI and Anthropic. Jonathan Cates, head of digital experience at the Wellcome Collection in London, noted that organised fleets of bots have increasingly targeted their library, including a single crawler that made over 2.5 million requests across four days during the summer.\n\nThe National Archives has also experienced unprecedented demand. John Sheridan, the chief digital and information officer, reported that requests on legislation.gov.uk have surged from approximately 500,000 a month two years ago to nearly two billion a month. The Discovery catalogue has similarly seen triple the number of requests this November compared to the previous year. Sheridan warned that the organisation is prepared to implement draconian measures, such as temporarily blocking entire countries, to maintain core public services.\n\nA white paper published in October by researchers at the University of Edinburgh, co-authored by Morgan Currie, revealed that non-malicious AI scraping is functionally indistinguishable from a coordinated cyber-attack, leaving institutions playing a perpetual game of whack-a-mole. Other affected institutions include the Wiener Holocaust Library, where digital archive scans launched in 2025 have been rendered unusable for days at a time, and the Stuart Hall Archive at the University of Birmingham, which has experimented with specialised software like Nightshade to poison data and disrupt unauthorised AI models.\n\nWhile representatives from institutions acknowledge potential benefits of AI and chatbot integration, they emphasise that anonymous and unreasonable scraping threatens open scholarship and public access to vital historical and cultural records without urgent investment and infrastructural protection.",
+      "category": "Technology",
+      "source": "theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "originalUrl": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "selectedUrl": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "language": "en",
+      "publishedAt": "2026-12-24T07:00:54.000Z",
+      "generatedAt": "2026-12-24T07:23:15.443Z",
+      "createdAt": "2026-12-24T07:23:17.144Z",
+      "updatedAt": "2026-12-24T07:23:17.144Z",
+      "generatedBy": "Gemini",
+      "aiModel": "gemini-3.5-flash-lite",
+      "finishReason": "stop",
+      "wordCount": 375,
+      "contentLength": 2644,
+      "researchValid": true,
+      "technologyRelevant": true,
+      "ukRelevant": true,
+      "duplicateChecked": true,
+      "sufficient": true,
+      "qualityPassed": true,
+      "qualityStatus": "passed",
+      "readyForEditorialReview": true,
+      "status": "draft",
+      "editorApproved": false,
+      "approvedAt": null,
+      "rejectedAt": null,
+      "published": false,
+      "telegramNotified": false,
+      "image": "",
+      "imageUrl": ""
     }
   ]
 }
