@@ -34,9 +34,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzL2NvbXB1dGVycy1uZXdzLWJlc3Qtc21zZi1hY2NvdW50YW50LWNhaXJucy8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.017Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.017Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "Drova CEO Sam Riley Highlights AI-Powered GRC Solutions to Address Cyber Risk Gaps",
@@ -72,9 +74,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuYXJubmV0LmNvbS5hdS9hcnRpY2xlLzQyNjQ3MzIvY2xvc2luZy10aGUtZ2FwLWluLWN5YmVyLXJpc2stYW5kLWNvbXBsaWFuY2UuaHRtbA",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.017Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.017Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "How Job Management Software Streamlines Administration for Australian Tradies",
@@ -110,9 +114,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2NvbXB1dGVycy1uZXdzL2pvYi1tYW5hZ2VtZW50LXNvZnR3YXJlLWF1c3RyYWxpYS10cmFkaWVzLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.016Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.016Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "Essential Free Digital Tools for Australian PC Gamers",
@@ -148,9 +154,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cudGVjaGd1aWRlLmNvbS5hdS9uZXdzL2dhbWluZy1uZXdzL3NpeC1mcmVlLXdlYnNpdGVzLXRoYXQtdGFrZS10aGUtZ3Vlc3N3b3JrLW91dC1vZi1wYy1nYW1pbmcv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.016Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.016Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "Amazon Australia Removes AI Toys Following Safety Investigation",
@@ -186,9 +194,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9hbWF6b24tcHVsbHMtYWktdG95cy1hZnRlci1hdXN0cmFsaWFuLXByb2JlLWZpbmRzLWNoZW1pY2FsLXdlYXBvbi8",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.016Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.016Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "Australian and New Zealand organisations face vital cybersecurity shifts for 2027",
@@ -224,9 +234,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2l0LXBlb3BsZS1uZXdzL2VudGVycHJpc2Utc3RhZmYvdGhyZWUtY3liZXJzZWN1cml0eS1wcmVkaWN0aW9ucy1mb3ItMjAyNy13aHktZGVmZW5kZXJzLW5lZWQtdG8tcmV0aGluay10aGVpci1wcmlvcml0aWVz",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.016Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.016Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "Federal Government Issues Updated Cyber Travel Advisories Amid Heightened Security Threats",
@@ -262,9 +274,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9nb3Zlcm5tZW50LWlzc3Vlcy11cGRhdGVkLWN5YmVyLXRyYXZlbC13YXJuaW5ncy1hcy1hdHRhY2tzLWRpc3J1cHQv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.016Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.016Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "Legal Tech Startup Dispute Buddy Secures $680,000 Seed Round and Hits $1 Million in Sales",
@@ -300,9 +314,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly93d3cuc3RhcnR1cGRhaWx5Lm5ldC90b3BpYy9mdW5kaW5nL2tpd2ktbGVnYWwtdGVjaC1kaXNwdXRlLWJ1ZGR5LWJhbmtzLTY4MDAwMC1zZWVkLXJhaXNlLWFzLWl0LWhpdHMtMS1taWxsaW9uLWluLXNhbGVzLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.015Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.015Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "US Legislation Tightens AI Chip Export Controls and Semiconductor Tracking",
@@ -338,9 +354,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvZm9yZWlnbi1hZmZhaXJzL3RydW1wLXRvLWFwcHJvdmUtdXMtbGF3LXRpZ2h0ZW5pbmctY29udHJvbHMtb24tYWktY2hpcC1leHBvcnRzLXRvLw",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.014Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.014Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "Electrolux and Sister Brand Websites in Australia Compromised by Card-Skimming Malware",
@@ -376,9 +394,11 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9lbGVjdHJvbHV4LWFuZC1mb3VyLXNpc3Rlci1icmFuZC13ZWJzaXRlcy1pbi1hdXN0cmFsaWEtaGl0LWJ5LWNhcmQv",
-      "status": "draft",
-      "editorApproved": false,
-      "createdAt": "2026-12-25T16:01:05.014Z"
+      "status": "scheduled",
+      "editorApproved": true,
+      "createdAt": "2026-12-25T16:01:05.014Z",
+      "approvedAt": "2026-12-25T16:02:43.639398+00:00",
+      "publishAt": "2026-12-25T16:02:43.639398+00:00"
     },
     {
       "title": "US State Lawsuit Over AI Safety Highlights Global Regulatory Pressures",
