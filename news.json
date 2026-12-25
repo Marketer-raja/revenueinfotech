@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-25T11:40:30.973Z",
+  "updated": "2026-12-25T11:49:52.239Z",
   "items": [
+    {
+      "id": "n8n-1798199392239-0",
+      "title": "PaperCut Warns of AI-Generated Multi-Step Attacks Exploiting Zero-Day Vulnerabilities",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-25T11:49:51.322Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "PaperCut Warns of AI-Generated Multi-Step Attacks Exploiting Zero-Day Vulnerabilities",
+        "summary": "PaperCut has warned about active exploitation of multiple zero-day vulnerabilities in its print management software through advanced, multi-step attacks. The company is releasing fixes and advising customers to take immediate security measures.",
+        "articleBody": "In a recent development, PaperCut has issued an urgent warning regarding the exploitation of several unpatched vulnerabilities within their NG/MF print management software by threat actors using artificial intelligence (AI)-generated, multi-step attack methods. This comes as part of ongoing efforts to counter sophisticated cyber threats targeting enterprise systems.\n\nAccording to PaperCut, these exploits have been detected via confidential briefings from security intelligence groups and Anthropic's security research lab. While specific technical details are not disclosed due to confidentiality agreements, it’s clear that multiple complex exploit chains are involved in this campaign. The company is preparing patches for affected versions 26.0.8 and 25.0.15, scheduled for release on December 28, 2026, at 11 p.m. UTC.\n\nPaperCut advises customers running vulnerable software to block public internet access until the fixes can be applied, conduct thorough checks for signs of compromise, and prepare upgrades as soon as possible. Indicators of potential breaches include unusual administrator actions or changes, suspicious network activity, and unexpected plugin installations among others. PaperCut also notes a likely timing strategy by attackers during year-end holidays when staffing levels are lower.",
+        "verificationNotes": "The information provided is directly sourced from official statements made by PaperCut regarding their security measures against AI-assisted attacks.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798198830973-0",
       "title": "Tech Sector Faces Cyber Threats Amid Holiday Lockdown",
