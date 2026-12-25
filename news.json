@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-25T10:54:01.648Z",
+  "updated": "2026-12-25T11:06:36.786Z",
   "items": [
+    {
+      "id": "n8n-1798196796786-1",
+      "title": "Singapore's NHG Health Experiences Data Breach Involving Potential Use of AI",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "bleepingcomputer.com",
+      "published": "2026-12-25T11:06:35.234Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Singapore's NHG Health Experiences Data Breach Involving Potential Use of AI",
+        "summary": "NHG Health, a major healthcare provider in Singapore, disclosed a data breach affecting approximately 1.1 million people after threat actors potentially used AI tools to exploit vulnerabilities.",
+        "articleBody": "Singapore’s public healthcare group, NHG Health, has reported a significant data breach that impacted around 1.1 million individuals. The breach was discovered on December 22 during routine cybersecurity checks and involved the misuse of an application weakness associated with session keys within their customer relationship management (CRM) system.\n\nAccording to officials from Synapxe, which provides IT services for NHG Health, the attack occurred through a feedback survey tool utilized by patients and residents between August and September 2026. Personal information compromised includes names, contact details, National Registration Identity Card numbers, ages, and administrative codes related to chronic diseases. However, patient medical records and financial information were not exposed due to isolation in another cloud environment.\n\nSingapore's health minister, Ong Ye Kung, stated that no evidence suggests data was modified or stolen during this incident but noted it could have been an opportunistic attack using AI tools. This breach highlights growing vulnerabilities posed by AI-powered cyberattacks on public service systems globally.",
+        "verificationNotes": "The news article is based directly on the provided source content with accurate reporting of facts without invention.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1798196796785-0",
+      "title": "Debian Anacron Backdoor Discovered: Potential Local Root Exploit",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-25T11:06:35.233Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Debian Anacron Backdoor Discovered: Potential Local Root Exploit",
+        "summary": "Google researchers have uncovered a backdoor inserted into Debian’s anacron package between versions 2.3-46 through 2.3-53. The modification allows for execution of arbitrary code with root privileges if specific conditions are met.",
+        "articleBody": "Cybersecurity experts at Google have disclosed the discovery of a sophisticated backdoor embedded in multiple versions of Debian's 'anacron' software, ranging from version 2.3-46 to 2.3-53. This vulnerability was first reported by Charlie Schaezlein on the oss-security mailing list and has been assigned CVE identifier CVE-2026-159651 (CVSS score: 7.0).\n\nThe backdoor was introduced through an update that purportedly added support for checking file hashes but included hidden code within ‘readtab.c’. The payload is designed as a stager capable of executing arbitrary commands with root privileges if specific conditions are met.\n\nSchaezlein explained in his report that during an audit, they found 'anacron' versions from December 2025 had a local code-execution flaw. This issue affects not only Debian systems but also Ubuntu's Stonking release, version 26.10. Although the exact nature and purpose of the payload remain unknown, it can be assumed to serve as a vector for further exploitation by unauthorized users who gain access to create files matching a specified SHA-256 hash.",
+        "verificationNotes": "The information provided is based on reports from Google security researcher Charlie Schaezlein and details available in the original source content.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798196041648-0",
       "title": "Lazarus Group Deploys Rewritten BLINDINGCAN Backdoor to Target Japan",
