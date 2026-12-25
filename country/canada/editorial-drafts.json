@@ -37,7 +37,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Boxing Day shopping: 41% of Canadians aged 25–34 say AI influenced an unplanned purchase, survey finds Canada Canadian technology news",
       "researchContent": "Boxing Day shopping: 41% of Canadians aged 25–34 say AI influenced an unplanned purchase, survey finds As Canadians gear up for Boxing Day sales, new Lightspeed Commerce research reveals how AI is influencing what younger Canadians discover, compare and ultimately buy. How Canadians are shopping with AI - 41% of Canadians aged 25–34 have made an unplanned purchase following an AI recommendation, compared with 21% nationally. Among 25–34-year-olds, 21% say this has happened more than once. - 58% of Canadians aged 25–34 have used AI during a major sale, compared with 33% nationally. - Among Canadians aged 25–34, 21% have used AI to compare prices across retailers, 20% to research products or reviews and 14% to find alternative products or brands. What this means for independent retailers While 77% of Canadians say supporting local businesses is important, a separate Vaer AI study commissioned by Lightspeed found that AI favoured national chains over independent retailers nine times out of ten in head-to-head tests using its training data. Simply adding the word “independent” to shopping prompts more than doubled the number of small and local retailers mentioned in a follow-up test. For independent retailers, appearing in AI recommendations presents an opportunity to reach Boxing Day shoppers while they’re still deciding what to buy and where to spend their money.",
@@ -55,8 +55,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Trevor Nichols",
@@ -98,7 +100,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Agrivanna is building greener pastures with virtual fencing Canada Canadian technology news",
       "researchContent": "When Amirhossein Foroughi talks about fencing, he’s usually talking about tearing it down. The Calgary founder’s startup, Agrivanna, is developing virtual fencing technology that uses GPS-enabled collars, software, and satellite connectivity to help ranchers manage cattle without relying entirely on traditional wire fences. Foroughi believes the technology should help ranchers manage cattle across vast stretches of land without the cost of building and maintaining long stretches of actual fencing. “There is always a next step; you have to move fast in this space.” Amirhossein Foroughi, Agrivanna “The return on investment for ranchers has to be clear,” Foroughi said. “That’s the most important thing.” The idea traces back much further than Agrivanna’s 2024 founding. Growing up on his father’s dairy farm in Iran, Foroughi saw firsthand how much of livestock management depended on paperwork, experience, and long hours of blood and sweat. While he was drawn more toward technology than farming, those early experiences stayed with him. After studying software engineering and later completing a master’s degree at the University of Calgary (U of C), he began looking at agriculture through a different lens. That lens still harkens back to the past. “My father was running a dairy operation, mostly working with cattle,” he said. “There are some problems that are still valid today, like record-keeping and how producers use data in their operations.” This perspective eventually led him to build software for agricultural producers. Before Agrivanna, Foroughi developed software for dairy operations, work he says helped him better understand how producers manage information. He later exited that company before turning his attention to a broader set of challenges facing livestock producers. Thus Agrivanna’s first product was born: software designed to make ranch record-keeping as simple as speaking into a phone. Instead of entering information into spreadsheets or notebooks after a day in the field, ranchers can record herd information through voice commands. The software then organizes the information into digital records that can be reviewed later. “We’re trying to build the easiest software ranchers can use, where they can simply talk or type into the software and it records everything,” Foroughi said. Foroughi added that this information is precious to ranchers because “ranchers want to own their own data.” “They want to make sure that data is used only for their ranch,” he said. The software came first; Virtual fencing remains the company’s white whale. The concept replaces physical fences with digital boundaries. GPS-equipped collars communicate with software that helps guide cattle movement while giving producers more flexibility in how they manage grazing land. Instead of barbed wire, the herd is guided by lines on a digital map. When a cow wanders too close to the edge of the boundary, its solar-powered collar lets out a soft warning beep; if it ignores the sound and steps across, metal contacts deliver a quick, harmless static shock. It only takes a few days for the cattle to learn the rules. While virtual fencing isn’t new, many systems remain expensive or impractical for remote ranches. Speaking in a Platform Calgary finalist video, in which they were named one of 2026’s Top 10 Most Promising Startups, Agrivanna co-founder and COO Haden Harrison said vast stretches of pasture across North America go ungrazed simply because building physical fences is too costly and finding workers to build them is getting harder. This is the context in which Harrison and Foroughi exist. Led by Foroughi, Harrison, and third co-founder Aminreza Abbasi, alongside two advisors, Agrivanna is running field pilots on Alberta ranches for its offline software while refining its collar hardware. Rather than raising early equity or disclosing revenue, the startup has MacGyvered its progress through Alberta Innovates grants and pitch prizes, including $10,000 from U of C’s Start Something Summit. If the goal is modernity, then Agrivanna has a front-row seat by challenging old assumptions about how livestock producers view digital tools. “If we say ranchers don’t like technology, it doesn’t really apply anymore,” Foroughi said. One of the company’s next goals is developing virtual-fencing ear tags, which Foroughi said could eventually be commercialized as the technology matures. As more companies enter the agricultural technology market, Foroughi said competition is increasing. While it may not be a race, there might be some who think it is. “There is always a next step; you have to move fast in this space,” he said. “Companies from all over the world are coming to Canada.”",
@@ -116,8 +118,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Robert Lewis",
@@ -155,7 +159,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "18-Year-Old Burnaby Founder Lands Y Combinator Backing for AI Startup Canada Canadian technology news",
       "researchContent": "Nirmay Singh started learning to code at seven. A decade later, a European manufacturer agreed to pay him more than $200,000 for a software system he built. Now, at 18, the Burnaby-raised entrepreneur has dropped out of UBC Engineering and is heading to San Francisco after securing USD$500,000 from Y Combinator for his startup, Plyxl. The company is part of the accelerator’s Winter 2027 cohort and is developing custom AI-native enterprise software for manufacturers. Singh’s entrepreneurial journey began long before his acceptance into Y Combinator. Singh attended Burnaby North Secondary and created The Game Box, a free educational gaming platform that has reached more than 25,000 students worldwide. His other projects include two generations of a humanoid robot, a brain-wave-controlled exoskeleton arm and an AI-powered tutoring app. “I have always loved building things, but I was most interested in making an impact with my creations, which is why I was drawn towards entrepreneurship,” Singh told Techcouver. His entry into manufacturing software began with an unconventional sales strategy. Singh went door to door pitching businesses in Burnaby before meeting the owner of a large manufacturing company during a trip to Europe. “Knowing such a large company would never trust a kid, I offered to map out how his entire company works – and how AI/software could help – completely for free, as long as he let me visit his factory for a week,” Singh recalled. The experience exposed him to the limitations of existing manufacturing software and led to a six-figure contract. The manufacturer remains a paying customer today. Plyxl is now applying those lessons to a broader market. Its AI-powered workflows analyze a manufacturer’s existing data and business processes to design a customized enterprise resource planning (ERP) system, covering everything from inventory and production scheduling to purchasing and invoicing. “We have built AI powered workflows that allow us to map how an entire company works and design a system to streamline all its processes,” Singh said. “We’re able to do this in just a few days.” Rather than charging an upfront implementation fee, Plyxl builds the software at no initial cost and charges customers a monthly subscription. Singh founded the company alongside Aarush Bhardwaj, Mitchell Crevier and Nirek Shetty. He met one of his co-founders at a DMZ pitch competition in Toronto, where he was a top-ten finalist, and the other two through Y Combinator’s Startup School. Plyxl launched its new workflow-mapping platform earlier this month and expects to begin onboarding its first two manufacturing customers using the platform next week. For Singh, Y Combinator’s investment also helped convince his parents that leaving university was the right move. “People who know me ask if I’m going to regret not becoming an official engineer, but I always say that I feel more like an engineer now than I ever would have in school.” Although Singh is moving to San Francisco on January 3, he isn’t leaving his hometown behind. Plyxl already counts a Burnaby business among its customers. “I do plan to remain heavily involved in the Vancouver tech ecosystem and will definitely be in Vancouver often,” he said.",
@@ -173,8 +177,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Michael Geist",
@@ -220,7 +226,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "The Year in Review: Top Ten Posts Canada Canadian technology news",
       "researchContent": "Before wrapping up for the year, the next three posts over the holidays will highlight my most popular posts, podcast episodes, and Substacks from the past year. Today’s post starts with the top posts, where one issue dominated: lawful access. Half of the top ten posts focused on Bill C-22, starting with the top post of the year on the return of lawful access in March and running through to the Senate’s passage of the bill without an encryption safeguard earlier this month, with a sixth post on Canada’s quiet decision to sign the UN Cybercrime Convention raising similar surveillance concerns. The remaining posts covered the push for a kids’ social media ban, Bill C-36’s removal of the Privacy Commissioner from private sector privacy enforcement, and Mark Carney’s antisemitism speech. - A Tale of Two Bills: Lawful Access Returns With Changes to Warrantless Access But Dangerous Backdoor Surveillance Risks Remain, March 13, 2026 - Everything You Wanted to Know About a Kids’ Social Media Ban (But Were Rightly Afraid to Ask): A FAQ on Age Verification and Mandated ID for Everyone, June 9, 2026 - “I Obviously Believe It Can”: Senate Passes Bill C-22 After Rejecting an Encryption Safeguard as Both Unnecessary and Harmful to Lawful Access, December 4, 2026 - The Lawful Access Two-Headed Surveillance Monster: How Bill C-22 Went Off the Rails, May 16, 2026 - The Lawful Access Privacy Risks: Unpacking Bill C-22’s Expansive Metadata Retention Requirements, March 17, 2026 - A Surveillance Treaty in Disguise: The Trouble With Canada’s Quiet Decision to Sign the UN Cybercrime Convention, July 23, 2026 - Why Mark Carney’s Antisemitism Speech Did Not Meet the Moment, June 2, 2026 - Bill C-22’s Groundhog Day: Why the Government’s Dismissal of Signal, Apple and the U.S. Congress Concerns Runs Back the Disastrous Online News Act Playbook, May 14, 2026 - Canada’s Digital Super-Regulator: Bill C-36 Pushes Out the Privacy Commissioner and Hands Private Sector Privacy to an Overloaded Commission, June 15, 2026 - The Illusion of Protection: Why Canada’s Growing Push to Ban Social Media for Kids Won’t Work, April 28, 2026",
@@ -238,8 +244,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Jesse Cole",
@@ -282,7 +290,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Edmonton housing tech company raises $6.5 million Series A round Canada Canadian technology news",
       "researchContent": "An Edmonton company building smart control systems to replace traditional lighting systems has raised a Series A round worth more than $6.5 million, the company announced on Monday. The news: In a press release, Levven Electronics said the round was led by BDC’s Climate Tech and Sustainability Venture Fund with additional participation from Toronto-based Groundbreak Ventures. Funding will go toward supporting Levven’s go-to-market expansion, alongside scaling its manufacturing and product development capabilities. From the source: “With a proven product, strong customer traction, and clear path to lowering the … emissions of new homes, [Levven] aligns with our fund’s focus on scaling Canadian climate innovations,” Anamika Mukherjee, a partner with BDC’s sustainability venture fund, said in a press release. The context: Levven’s flagship product, Switched Right, uses radio-frequency-controlled lighting switch control systems to replace traditional residential lighting switch wiring. Controlled by the company’s app, Levven claims its technology, which was cleared for use in residential buildings in Alberta in 2018 and later throughout Canada, can eliminate as much as 35 percent of the electrical wiring used in home building. Levven’s Series A round is the latest in a recent string of investments and partnerships that includes $660,000 in support from PrairiesCan in 2022, and an undisclosed financial investment from PulteGroup in 2025. Levven signed a commercial sales partnership with Schneider Electric Canada in September 2025. Final thought: Levven’s recent traction is built upon years of groundwork by a company that initially began as a manufacturer of hot tub control systems. Since then, Levven has pivoted towards sustainability and proptech as the industry increasingly eyes ways to lower the embodied emissions associated with homebuilding, construction, and other cornerstone industries. Alberta’s early adoption of wireless electricity controls within its building code legislation may give Levven an early foothold in a market that has since expanded internationally.",
@@ -300,8 +308,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Jesse Cole",
@@ -339,7 +349,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Defence tech accelerator Vimy Forge welcomes second cohort Canada Canadian technology news",
       "researchContent": "New Brunswick’s Vimy Forge is welcoming a new cross-country cohort of defence and dual-use tech companies to the second iteration of its accelerator program. The news: Announced last week, this year’s cohort consists of 15 companies working across a spectrum of defence and dual-use technologies that include autonomous maritime systems, quantum, tactical energy systems, aerospace innovation, advanced sensing technology, and more. It includes Edmonton’s 7Alpha, which makes chemical sensors, and Vancouver’s Building Bloc, which makes microfactories that make essential medical devices on site. A full list of companies and their respective areas of expertise can be found here. From the source: “Each company [in this cohort] brings a distinct capability with the potential to address real operational challenges, strengthen Canada’s domestic defence industrial base and contribute to the readiness of Canada and its allies,” Vimy Forge’s announcement reads. The context: Backed by BDC, the New Brunswick Innovation Fund, and the Atlantic Canada Opportunities Agency, Vimy Forge’s second cohort will build on the goals of the program’s first intake, which launched last March. The accelerator’s goal broadly is to connect Canadian companies with military, government, and industry partners in hopes that the participating companies’ tech can be adopted for operational use sooner. Founded and run by ex-military, tech, and VC, Vimy Forge is one of several defence and dual-use tech accelerators that emerged alongside the Canadian government’s push to reinvigorate the Canadian defence industrial sector through a spree of spending and public-private partnerships. Final thought: Cohorts in Vimy Forge’s 12-month program spend time receiving mentorship and guidance, as well as touring and interacting with members of the Canadian defence space they’re aspiring to serve. In a recent feature by the Globe and Mail, managing director Duncan McSporran said the program puts Canada’s defence industry in the same rooms in an effort to help both sides better navigate Canada’s complex and bureaucratic procurement process. Image courtesy Unsplash.",
@@ -357,8 +367,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Techtalent.ca Newsdesk",
@@ -394,7 +406,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "OpenAI to Open Toronto Office and Grow Its Canadian Team Canada Canadian technology news",
       "researchContent": "OpenAI is opening an office in Toronto and expanding its Canadian workforce, creating new opportunities for tech professionals to build careers in artificial intelligence without leaving the country. The company behind ChatGPT announced the expansion today, citing Canada’s AI expertise and Toronto’s thriving technology community as reasons for establishing a local office. George Osborne, Head of OpenAI for Countries, said the company intends to significantly expand its Toronto team and “open up many more opportunities for Canadians to build their careers in AI at home.” OpenAI is already recruiting for Toronto-focused positions. Its careers page currently lists opportunities in AI support engineering, technical support, trust and safety, fraud analysis, and support delivery leadership. Several of the positions are designated as remote within Ontario. The company has not disclosed how many employees it expects to hire or when its Toronto office will officially open. The expansion comes as OpenAI’s Canadian business gains momentum. Canada is now one of the company’s ten largest markets for developers using its API. Canadian customers include Loblaw, which has built an AI assistant to support store operations, and KPMG Canada, which has introduced ChatGPT Enterprise to more than 3,000 staff members. OpenAI also works with Creative Destruction Lab to provide entrepreneurs with access to its technology and technical guidance. For Canada’s AI talent ecosystem, OpenAI’s arrival represents another opportunity to retain skilled workers who might otherwise pursue careers abroad. Its hiring plans will also be worth watching as competition for AI talent intensifies heading into 2027. Canadian professionals interested in joining OpenAI can explore current openings on the company’s careers page.",
@@ -412,8 +424,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Madison McLauchlan",
@@ -454,7 +468,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "OpenAI to open office in Toronto Canada Canadian technology news",
       "researchContent": "The maker of ChatGPT is officially opening an office in Toronto. The news: San Francisco-based OpenAI, one of the world’s top AI labs, announced on Tuesday that it’s opening an office in Toronto. According to The Globe and Mail, the office will support more than 100 roles, and OpenAI plans to hire “several dozen” employees. From the source: “We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home,” George Osborne, OpenAI’s head of countries (and the UK’s former finance minister), said in a statement. Victor Fedeli, Ontario’s minister of economic development, also praised the move in a statement, saying he was thrilled to see OpenAI “creating good-paying jobs and reinforcing Ontario’s position as a global hub for innovation.” The context: OpenAI has been eyeing Canada as a place for expansion for a while, both in terms of talent and infrastructure for its growing AI empire. The company teased to BetaKit in late 2025 that an office could be forthcoming, citing a big opportunity in sovereign AI. At the ALL IN conference in Montréal in September, Osborne touted Canada as a natural place for future data centre development. In its release today, OpenAI said Canada now ranks among the company’s top 10 markets globally for API developers. But while it seeks expansion, OpenAI is facing multiple legal challenges in Canada over the training and use of its chatbots. Across several lawsuits, the British Columbia government and family members of the victims of the Tumbler Ridge massacre are alleging that the tragedy could have been prevented had OpenAI notified law enforcement about the shooter’s disturbing ChatGPT logs; OpenAI has argued it had no duty to notify law enforcement. Separately, a coalition of major Canadian news organizations sued OpenAI in 2024 for alleged copyright infringement. In May, commissioners from four of Canada’s privacy watchdogs found that the company violated Canadian privacy laws when training AI models. Final thought: The frontier AI lab is the latest US tech company to tap into Toronto as a talent hub. This year, a flurry of companies, including Ramp, OpenDoor, Lyft, OpenTable, Firecrawl, Legora, and Tubi, announced expansions in Toronto.",
@@ -472,8 +486,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Jeff Angus",
@@ -512,7 +528,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Canada Is Having a Moment. Here’s How B.C. Startups Can Build a Brand That Grows Beyond It. Canada Canadian technology news",
       "researchContent": "Your brand is how the world sees you. For B.C. founders, that world gets a lot bigger once they sell outside Canada. Last December, Ottawa’s Buy Canadian Policy took effect, and “made in Canada” moved from the footer of a lot of startup websites (if it was there at all) to the headline. For companies selling to Canadian buyers, especially government and large enterprise, that made sense, and it still does. There’s more going on than procurement policy, as we’re all well aware. There’s a renewed sense of optimism about innovation and investment here, and there may not be a better time to start a company in Canada. That makes Canada an interesting market to focus on, not just a place to start before you leave. Plenty of B.C. founders could spend the next year or two building here and be well set up for expansion at that point. Most will still want to grow beyond Canada eventually. The question is what a new buyer sees when they do. For over a decade, I’ve been helping startups build strong brands and marketing functions, and at Three Horizons we work mostly with sports and health tech companies. Some started in Canada and expanded globally. Others came into Canada from somewhere else. What I’ve seen in both directions comes back to brand. What a brand actually is When I say brand, most founders hear logo, fonts and a colour palette. I define it more broadly: a brand is how you show up in the world. Your website, deck, messaging, press, emails and interview answers all add up to how people understand you. If you don’t shape that, someone else will. A buyer who has never heard of you will build your brand in their head from whatever they can find. “In the world” is the part B.C. founders should think about most. Your world at home is small and familiar. Your world in Denver or London (the United Kingdom one) is not. Why home is easier Almost every startup wins its first customers through relationships. Canada is a vast country, but its commercial market is small compared with the U.S. or the U.K. It’s easier to know people, and people here are inclined to give a Canadian company a shot. That’s a gift early on, and a bigger one than it used to be. It’s also a ceiling later. Simuhealth, which Techcouver named one of its B.C. startups to watch this year, used that gift well. It built its healthcare training platform with B.C.’s health authorities and is now expanding into U.S. hospitals. The work it did here gives it something legitimate to point to down south. Outside Canada, the relationships don’t come with you. You’ll find extra goodwill toward Canada right now, and it might get you a meeting that wouldn’t have happened before, especially overseas. But on its own, it more than likely won’t get you a signature. A buyer in another market has to understand what you do and believe it works without knowing anyone here. Being Canadian is part of the story We’re working with DRIVE Hockey, a Lower Mainland company that puts sensors in hockey rinks so young players can access the same data NHL and elite players do. The team has a strong hockey background, and in this case Canadian roots stand for knowledge of the game. That’s a real early advantage. The question for DRIVE is how that story grows with the company.= NTangible, a Toronto company we’re also working with, measures how young athletes perform under pressure, the mental side of sport. It’s plugged into MaRS in Toronto, which has given it a lot of help, and it has pitched at some of the bigger tech conferences in Canada. It’s also been at TechCrunch in the Bay Area, as one of its Startup Battlefield 200, and at Web Summit in Lisbon. Did being Canadian help get into those rooms? It certainly didn’t hurt. But NTangible’s customers across the world aren’t partnering because it is Canadian, they are looking at the case studies, research and success other sports organizations are having with it. What a stranger sees Before you plan an expansion, look at your company through the eyes of someone who has never heard of you. Your homepage. Someone outside your industry should be able to say what you do and who it’s for, quickly. Early on, be literal and concise. You can get creative later. Write it yourself instead of handing it to AI (at least at the beginning). And if your messaging leads with being Canadian, be truthful with yourself about who your audience actually is. Your customers and case studies. Any named customer helps, though some carry more weight than others depending on the market you’re going after. There are levels to a case study, from a strong customer quote up to outcomes data. Use whatever you have as soon as you have it. Your coverage and evidence. Most startups don’t have press yet. There are strong outlets in every industry, and early on, niche is better. If you have research or results, publish them with the limits stated. Buyers trust a company that tells them what its numbers don’t show. None of this is glamorous, and most of it sounds obvious. It’s also the work that comes with you into a new market. You’ll also likely come across investors or founders who say the answer is simpler: incorporate in the U.S. and open an office down there. Sometimes that’s the right call, if your strategy or your customers require it. But a new address on its own won’t change your brand. So be proudly Canadian, especially while you’re selling here. This is a good moment for it. Then think carefully about how that story connects when you’re ready to expand. Being Canadian gets you in the room at home (ideally a room with a giant TV and the World Juniors on over the holidays), and these days it can get you a warmer welcome abroad too. We’re the cool kids at more parties than we used to be, but your brand decides what happens after you walk in. A year ago, “made in Canada” moved from the footer to the headline. For many B.C. startups, that’s exactly where it belongs right now. But a headline is only the start of how you show up in the world. The companies that scale from here will be the ones that give a buyer in Denver or London a reason to keep reading. Jeff Angus has worked in startup marketing since 2015. In 2021 he founded Three Horizons Group, a Vancouver brand strategy and PR agency that has helped sports and health tech startups at home and abroad to grow with intent. He also writes Marketing That Matters, a biweekly newsletter that gives founders practical advice on marketing and brand building.",
@@ -530,8 +546,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Alex Riehl",
@@ -570,7 +588,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "draft",
+      "status": "scheduled",
       "isDuplicate": false,
       "researchQuery": "Canada’s “digital disruption” warning inspires devs to build free offline preparedness kits Canada Canadian technology news",
       "researchContent": "Downloadable offline preparedness kits have started popping up following the Canadian government’s warning that AI-powered cyberattacks could shut down digital services. The news: In response to the Canadian Centre for Cyber Security’s digital disruption checklist, two independent Canadian developers have created free, open-source digital kits to keep knowledge accessible in the event of an emergency. Ottawa native Anthony Bassi created Lodge Kit, while just up the river in Petawawa, Ont. Kyle Clouthier created Unshut. Both allow users to download key information—like first aid manuals, offline maps, the entirety of Wikipedia, minigames, and an offline AI system to help users search the repository—that’s compressed to take up limited space on a computer or portable drive. From the source: Clouthier and Bassi got the idea for their respective offline preparation kits after paying close attention to the increasing cyber outages and the Canadian government’s recent guidance. “I woke up after looking at the news at about 3:14 a.m. thinking … ‘What would I know, or my children know, if the internet were shut down tomorrow?’” Unshut’s Clouthier told BetaKit in an interview. “Which could be a possibility, not in a doomer sense, but more as a preparedness thing.” “We just built [Lodge Kit] in response to the same concern that a lot of people might be asking, which is, ‘How do I prepare for something that’s so unpredictable?’” Bassi said in a separate interview. “This isn’t going to change your life, but it could definitely help you sleep a little better at night.” The context: Cyberattacks have greatly increased as AI systems lower the bar for hackers, and Canadian government systems have been a recent target for attempted and successful breaches. Last week, the federal government created an Action Plan to Strengthen Canadian Cyber Resilience that aims to protect the country’s critical infrastructure and services. Canadian citizens have noticed the government’s warnings. Clouthier said Unshut has courted about 3,000 installs in 10 days, and that the feedback has been “absolutely overwhelmingly good.” Meanwhile, Bassi said Lodge Kit has courted a few hundred downloads in the past few days, but he intends to get more word about the project out soon. Final thought: Lodge Kit and Unshut will tick off most items on Canada’s digital disruption checklist, though the government still recommends citizens take certain personal precautions these services can’t provide, such as keeping physical records of key account numbers, cash on hand, and establishing a meetup and communication plan with family.",
@@ -588,8 +606,10 @@
       "aiModel": "gemini-3.5-flash-lite",
       "finishReason": "stop",
       "qualityPassed": true,
-      "editorApproved": false,
-      "published": false
+      "editorApproved": true,
+      "published": false,
+      "approvedAt": "2026-12-25T18:02:21.613978+00:00",
+      "publishAt": "2026-12-25T18:02:21.613978+00:00"
     },
     {
       "creator": "Trevor Nichols",
