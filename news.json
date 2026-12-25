@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-24T07:13:05.418Z",
+  "updated": "2026-12-25T10:54:01.648Z",
   "items": [
+    {
+      "id": "n8n-1798196041648-0",
+      "title": "Lazarus Group Deploys Rewritten BLINDINGCAN Backdoor to Target Japan",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-25T10:54:00.086Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Lazarus Group Deploys Rewritten BLINDINGCAN Backdoor to Target Japan",
+        "summary": "Cybersecurity researchers have uncovered new details about BLINDINGCAN, a backdoor used by North Korea-linked Lazarus Group for targeted attacks. The latest version of this malware was deployed against machines in Japan and incorporates advanced cryptographic techniques.",
+        "articleBody": "In recent developments, cybersecurity experts from Gen Digital have identified an updated variant of the notorious BLINDINGCAN backdoor, which has been retooled and utilized by the Lazarus Group (also known as Hidden Cobra) in their ongoing cyber operations targeting Japanese systems since November 2026.\n\nAccording to Alexandru-Cristian Bardaș's analysis published on December 15th, 2026, at The Hacker News, the new generation of BLINDINGCAN features a complete rewrite with enhanced security measures such as X25519 key agreement, ChaCha20 encryption, LZMA compression, and libcurl for transport. This version also includes indirect system calls, making it more sophisticated than its predecessors.\n\nDelivered via phishing emails that mimic job offers or postings, this remote access trojan (RAT) serves multiple functions including reconnaissance, file management, process control, arbitrary code execution, and credential theft. It establishes persistence by creating services in privileged groups like netsvcs and loading itself into lsass.exe on subsequent boots through LSA security packages.\n\nThe malware communicates over HTTPS POST requests, employing a series of commands to manage tasks such as sleeping, exiting, downloading modules, and executing payloads. Notably, BLINDINGCAN can sideload additional DLLs containing keylogging functionalities and tools for stealing data from Chromium-based browsers using ABE encryption methods.",
+        "verificationNotes": "Verification is based directly on the provided source content which includes detailed analysis and technical specifications.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798096385418-0",
       "title": "U.S. CISA Adds Four Vulnerabilities from Quantum CatDV Server and Six Apart Movable Type to Known Exploited List",
