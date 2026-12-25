@@ -3716,15 +3716,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T15:26:27.178073+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T15:26:29.719180+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/49903a62ef179a74960129ef.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T15:26:27.178073+00:00"
+      "publishAt": "2026-12-25T15:26:27.178073+00:00",
+      "slug": "former-civil-service-chief-urges-ai-to-modernise-whitehall-and-bolster-49903a62ef17"
     }
   ]
 }
