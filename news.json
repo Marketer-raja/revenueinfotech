@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-25T11:06:36.786Z",
+  "updated": "2026-12-25T11:40:30.973Z",
   "items": [
+    {
+      "id": "n8n-1798198830973-0",
+      "title": "Tech Sector Faces Cyber Threats Amid Holiday Lockdown",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-25T11:40:30.254Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Cybersecurity",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Tech Sector Faces Cyber Threats Amid Holiday Lockdown",
+        "summary": "Government websites in Australia are taking precautionary measures during the holiday season as cyber threats continue to rise. Meanwhile, a significant breach at The Intercept's Signal tip line raises concerns about state-sponsored espionage targeting journalists.",
+        "articleBody": "In response to increasing cybersecurity risks, several Australian government agencies have announced temporary shutdowns of their online services for Christmas and New Year holidays. The Australian Securities and Investments Commission (ASIC) will suspend access from December 23 to January 4, while the Department of Employment and Workplace Relations is also disconnecting selected systems over this period. These actions aim to reduce exposure to potential cyberattacks by limiting internet connectivity outside operational hours.\n\nMeanwhile, researchers uncovered evidence that hackers had been actively using compromised accounts on platforms like PyPI, a Python package index repository. Two malicious releases were identified in early December, which could potentially lead to broader security breaches if not properly managed. Security experts warn about the increasing use of artificial intelligence by cybercriminals, making attacks more sophisticated and harder to detect.\n\nIn another development, Anthropic's AI platform Claude received an update allowing it to save user passwords for automated sign-ins, enhancing convenience while maintaining encryption standards. However, this feature also introduces new privacy concerns regarding data management practices.\n\nThe most concerning incident involves The Intercept’s Signal tip line being hijacked by suspected Chinese state-affiliated hackers. This breach highlights ongoing espionage efforts targeting journalists handling sensitive information. The Hewa Network investigation revealed that attackers exploited a vulnerability in Signal usernames to claim control over the tip line, engaging with compromised users during normal office hours in mainland China.",
+        "verificationNotes": "All details are substantiated from provided sources and do not require external verification.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798196796786-1",
       "title": "Singapore's NHG Health Experiences Data Breach Involving Potential Use of AI",
