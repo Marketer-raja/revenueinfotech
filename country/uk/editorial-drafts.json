@@ -3760,15 +3760,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T17:14:43.690809+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T17:14:47.772805+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/f0e2404461c84aa2d7e1db09.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T17:14:43.690809+00:00"
+      "publishAt": "2026-12-25T17:14:43.690809+00:00",
+      "slug": "techradar-highlights-top-2026-vinyl-releases-for-uk-turntable-owners-f0e2404461c8"
     }
   ]
 }
