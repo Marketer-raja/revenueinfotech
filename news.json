@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-25T11:49:52.239Z",
+  "updated": "2026-12-25T17:36:19.355Z",
   "items": [
+    {
+      "id": "n8n-1798220179355-0",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw Affecting Docker Users",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "thehackernews.com",
+      "published": "2026-12-25T17:36:18.253Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw Affecting Docker Users",
+        "summary": "Adminer version 6.3.4 addresses a critical pre-authentication remote code execution (RCE) vulnerability that could allow attackers to run arbitrary commands on the web server via the login page.",
+        "articleBody": "Adminer, an open-source database management tool, has released version 6.3.4 to address a severe security flaw. The vulnerability allows unauthenticated visitors to execute malicious code through the PostgreSQL connection functionality of Adminer's login page. According to the maintainer’s advisory, this issue is rated at 9.8 out of 10 in terms of severity and affects not only versions up to 6.3.3 but also Docker images shipping with older releases.\n\nThe critical flaw lies within how Adminer handles connections: it opens them before verifying credentials, making strong passwords ineffective against attacks. A NUL byte injected into the database name can cause PHP to prematurely terminate the connection string, leading to an injection point where attackers can load a file as a program library via a request parameter. This allows for executing arbitrary code on the server under the web server's account permissions.\n\nDocker users face additional challenges due to outdated tags pointing at vulnerable versions even after new updates were pushed last week. The official image still references version 6.3.2 until updated manually or through container recreation. Administrators are advised to replace affected files with those from release 6.3.4 and ensure network-level restrictions prevent access to sensitive components of Adminer.",
+        "verificationNotes": "The information is derived directly from the provided source content, which includes detailed technical explanations and specific steps for mitigation.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798199392239-0",
       "title": "PaperCut Warns of AI-Generated Multi-Step Attacks Exploiting Zero-Day Vulnerabilities",
