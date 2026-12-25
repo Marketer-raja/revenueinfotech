@@ -7855,7 +7855,7 @@
       "researchAvailable": true,
       "contentLength": 1570,
       "finalUrl": "https://winfuture.de/news,163537.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 252,
       "extractionValidated": true,
@@ -7864,10 +7864,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-25T14:36:57.694Z"
+      "createdAt": "2026-12-25T14:36:57.694Z",
+      "approvedAt": "2026-12-25T14:38:59.910744+00:00",
+      "publishAt": "2026-12-25T14:38:59.910744+00:00"
     },
     {
       "title": "Backdoor in Debian’s anacron Service Exposed After a Year",
@@ -7898,7 +7900,7 @@
       "researchAvailable": true,
       "contentLength": 1790,
       "finalUrl": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 269,
       "extractionValidated": true,
@@ -7907,10 +7909,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-25T14:36:57.694Z"
+      "createdAt": "2026-12-25T14:36:57.694Z",
+      "approvedAt": "2026-12-25T14:38:59.910744+00:00",
+      "publishAt": "2026-12-25T14:38:59.910744+00:00"
     },
     {
       "title": "Local AI Models Lag Behind Cloud by Eleven Months, Golem.de Reports",
@@ -7941,7 +7945,7 @@
       "researchAvailable": true,
       "contentLength": 1927,
       "finalUrl": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fopen-weight-lokale-ki-modelle-liegen-elf-monate-hinter-der-cloud-zurueck-2612-216723.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 285,
       "extractionValidated": true,
@@ -7950,10 +7954,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-25T14:36:57.694Z"
+      "createdAt": "2026-12-25T14:36:57.694Z",
+      "approvedAt": "2026-12-25T14:38:59.910744+00:00",
+      "publishAt": "2026-12-25T14:38:59.910744+00:00"
     },
     {
       "title": "WinPOPBit Tool Enables Windows 11 27H2 on Legacy PCs",
@@ -7984,7 +7990,7 @@
       "researchAvailable": true,
       "contentLength": 1695,
       "finalUrl": "https://winfuture.de/news,163536.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 255,
       "extractionValidated": true,
@@ -7993,10 +7999,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-25T14:36:57.694Z"
+      "createdAt": "2026-12-25T14:36:57.694Z",
+      "approvedAt": "2026-12-25T14:38:59.910744+00:00",
+      "publishAt": "2026-12-25T14:38:59.910744+00:00"
     },
     {
       "title": "German Users Can Block Data Tracking on Fire TV, Apple TV, and Chromecast",
@@ -8027,7 +8035,7 @@
       "researchAvailable": true,
       "contentLength": 1656,
       "finalUrl": "https://www.netzwelt.de/news/262500-nur-fernseher-sammeln-daten-so-stoppt-tracking-fire-tv-stick-apple-tv-chromecast.html",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 255,
       "extractionValidated": true,
@@ -8036,10 +8044,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-25T14:36:57.694Z"
+      "createdAt": "2026-12-25T14:36:57.694Z",
+      "approvedAt": "2026-12-25T14:38:59.910744+00:00",
+      "publishAt": "2026-12-25T14:38:59.910744+00:00"
     },
     {
       "title": "Loewe Unveils Bespoke OLED TV and Soundbar Bundle for Germany’s High‑End Market",
@@ -8070,7 +8080,7 @@
       "researchAvailable": true,
       "contentLength": 1536,
       "finalUrl": "https://stadt-bremerhaven.de/loewe-atelier-kombination-aus-oled-tv-und-soundsystem-fuer-die-oberen-10-000/",
-      "status": "draft",
+      "status": "scheduled",
       "sufficient": true,
       "wordCount": 242,
       "extractionValidated": true,
@@ -8079,10 +8089,12 @@
       "author": "RevenueInfoTech Editorial Desk",
       "image": "https://revenueinfotech.com/logo/logo.png",
       "section": "latest",
-      "editorApproved": false,
+      "editorApproved": true,
       "generatedBy": "Groq",
       "aiModel": "openai/gpt-oss-20b",
-      "createdAt": "2026-12-25T14:36:57.694Z"
+      "createdAt": "2026-12-25T14:36:57.694Z",
+      "approvedAt": "2026-12-25T14:38:59.910744+00:00",
+      "publishAt": "2026-12-25T14:38:59.910744+00:00"
     }
   ],
   "updated": "2026-12-25T14:36:57.694Z",
