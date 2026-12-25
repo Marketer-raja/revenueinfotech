@@ -66,7 +66,17 @@
     "5913d2f81718ed735dacc6db",
     "b8de76efe6eaed8a91392ff3",
     "9536c5e72817b0c17f644e30",
-    "31bfc59ea7dac2cb5c276fd6"
+    "31bfc59ea7dac2cb5c276fd6",
+    "2f04edaac1a26be68ef78b76",
+    "4c8f2cd0ba737d15046ab2e2",
+    "e1f89acf7f0bc2badb5a204d",
+    "d3faafbef00fff56b3a4fa98",
+    "cd0ca5a2f2c43cc326f147ad",
+    "85a6618740fe27012e88361f",
+    "ace49467d5dc7261abc13719",
+    "ae0579d1f7798b3a29e930d3",
+    "ebc6477d9f842d2442aaf7d9",
+    "54bc1ef201e3e25dd58e5fba"
   ],
   "approvedIds": [
     "d1e590f6aa1906a15f63abad",
@@ -164,6 +174,6 @@
       "54bc1ef201e3e25dd58e5fba": "8573c05d20916e06666ac95c6a2fedfa0ab795e2cda5996b7e2f65b5e8dece7a"
     },
     "sent": 10,
-    "ready": false
+    "ready": true
   }
 }
