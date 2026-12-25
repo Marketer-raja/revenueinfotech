@@ -3320,15 +3320,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/1859bc57229d07db1158491a.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "uk-faces-growing-backlash-over-disputed-2026-tech-trends-from-smart-gl-1859bc57229d"
     },
     {
       "id": "uk-b344c704",
@@ -3363,15 +3364,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/0eb4f9026e4ce3467ef47eaf.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "uk-consumers-advised-to-secure-new-christmas-tech-and-home-networks-ag-0eb4f9026e4c"
     },
     {
       "id": "uk-d49efc10",
@@ -3406,15 +3408,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/9d1eab08ff5fa324b9dfdc42.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "uk-cleantech-innovation-turns-disused-coal-mines-into-sustainable-heat-9d1eab08ff5f"
     },
     {
       "id": "uk-cec8e950",
@@ -3449,15 +3452,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/377307680777c8b864514cd0.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "polling-reveals-widespread-public-discomfort-over-smart-glasses-in-bri-377307680777"
     },
     {
       "id": "uk-ae2cd6ef",
@@ -3492,15 +3496,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/11afdf049564aa1f78322a28.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "sony-xperia-1-viii-launches-in-the-uk-premium-media-smartphone-arrives-11afdf049564"
     },
     {
       "id": "uk-b18be54c",
@@ -3535,15 +3540,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/ecda0d1d2a3912d167f666bb.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "geekom-launches-a9-mega-mini-pc-in-the-uk-with-powerful-ai-capabilitie-ecda0d1d2a39"
     },
     {
       "id": "uk-1f76ac6f",
@@ -3578,15 +3584,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/a90d6fafccf71a947c8c5030.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "barclays-job-cuts-highlight-urgency-for-uk-firms-to-prioritise-workfor-a90d6fafccf7"
     },
     {
       "id": "uk-9d131b77",
@@ -3621,15 +3628,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/7f36ba5d35aa3cad8e479672.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "uk-and-international-workers-replaced-by-ai-rehired-at-lower-pay-to-tr-7f36ba5d35aa"
     },
     {
       "id": "uk-814cd48e",
@@ -3664,15 +3672,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-25T14:56:45.824322+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-25T14:56:50.651717+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/6d498c7860be69f38056be01.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-25T14:56:45.824322+00:00"
+      "publishAt": "2026-12-25T14:56:45.824322+00:00",
+      "slug": "uk-businesses-urged-to-take-responsibility-for-software-testing-amid-r-6d498c7860be"
     }
   ]
 }
