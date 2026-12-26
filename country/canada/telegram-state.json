@@ -96,7 +96,8 @@
     "1f5a25abcfc1b3e6702e5474",
     "7861e02420a23c31f30443c5",
     "871ca51dd96bd6873c6accac",
-    "e337cc5a7b9d3c074fe73b44"
+    "e337cc5a7b9d3c074fe73b44",
+    "b0802c5b43f5a8c002bb0feb"
   ],
   "approvedIds": [
     "d1e590f6aa1906a15f63abad",
@@ -206,6 +207,6 @@
       "b0802c5b43f5a8c002bb0feb": "62fc7144469b03e90ab8b5c130d165616b42ba937ae772bf302da298724c029d"
     },
     "sent": 1,
-    "ready": false
+    "ready": true
   }
 }
