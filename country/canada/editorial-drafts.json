@@ -38,7 +38,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Bill C-22 is a “catastrophe” Canada Canadian technology news",
       "researchContent": "Last week, Public Safety Minister Gary Anandasangaree announced a new federal action plan to increase Canada’s resilience against cyber attacks. This came at the same time the federal government issued guidance to all Canadians to prepare for at least 72 hours without internet, mobile connectivity, or banking access due to the increased threat of AI-driven cyberattacks across the nation’s critical infrastructure. It’s a genuinely scary warning, and a sign of growing social uncertainty about how to manage a world with such powerful digital tools. “We cannot be asking services and companies to deliberately weaken encryption while also asking the internet to undergo one of its largest cryptographic transitions ever. It doesn’t make sense.” We’re not talking about that this week on The BetaKit Podcast. This week, we’re talking about what happened the day after, when Bill C-22 (or the Lawful Access Act) received royal assent. If you’re not familiar, Bill C-22 gives Canadian law enforcement and national security agencies (among other things) a back door to monitor and collect personal communications and metadata for digital services operating in Canada. A back door that those digital services can’t shut off if it is found to be used by bad actors. Negative response to this bill has been broad and vocal: civil liberty advocates have called it a “generational mistake”; privacy expert Michael Geist has called it a “surveillance time machine”; and tech companies from Signal to Meta to Canada’s own Windscribe and Tailscale have threatened to leave the country or modify access to their services if the act is upheld as it stands. So far, those complaints have mostly fallen on deaf ears from the feds. Subscribe: Apple Podcasts, Spotify, YouTube, Overcast, Pocket Casts, RSS I don’t want to undermine the privacy issues connected to this bill, but I do want to focus on the fact that the federal government has pushed through regressive tech policy at a time when strengthening our collective cybersecurity has never been more important. That’s according to Natalie Campbell, senior director of North American government and regulatory affairs at the Internet Society, who joined me to discuss Bill C-22 days before it received royal assent. She walks me through the bill, what it allows, and why that’s such a bad idea for Canadian privacy and security. We also discuss how the feds have bullied this bill into law, rejecting measured feedback from both the Senate and the tech companies that now face an incredibly difficult decision: add a back door into their apps and services, or leave Canada. So: why is this happening, how bad will it be for Canadians, and now that C-22 has royal assent, what comes next? Let’s dig in. Related Links: PRESENTED BY The BetaKit Podcast is presented by BetaKit Most Ambitious. Amid global uncertainty, the path forward is clear: Canada’s moment to build is now. Presented by Uber Canada, DMZ, and National Bank of Canada, BetaKit Most Ambitious is back, telling stories of nearly 100 Canadian innovators strengthening our nation’s autonomy, security, and prosperity. Read BetaKit Most Ambitious now. Recorded and edited by Toronto Podcasts.",
@@ -57,9 +57,11 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-26T16:11:15.287126+00:00",
       "approvedAt": "2026-12-26T16:09:12.637380+00:00",
-      "publishAt": "2026-12-26T16:09:12.637380+00:00"
+      "publishAt": "2026-12-26T16:09:12.637380+00:00",
+      "slug": "tech-experts-slam-bill-c-22-as-a-cybersecurity-and-privacy-catastrophe-b0802c5b43f5",
+      "image": "https://revenueinfotech.com/country/canada/images/b0802c5b43f5a8c002bb0feb.svg"
     },
     {
       "creator": "Fabiano Droguetti",
