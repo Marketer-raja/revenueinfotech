@@ -36,7 +36,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Samsung Boxing Day deals: save big on Galaxy phones, tablets and wearables Canada Canadian technology news",
       "researchContent": "Samsung Canada is offering significant discounts and trade-in promotions on its smartphones, tablets, wearables, TVs, and other devices for Boxing Day, with offers set to end on December 27. If you’ve been holding off on picking up a new device from the tech giant, now might be the best time to pull the trigger. If you’re looking to upgrade your existing device and would like to trade it in, these deals could be worth looking at: - Galaxy S26 Ultra: Save up to $1,153 with an eligible trade-in. - Galaxy S26+: Save up to $888 with an eligible trade-in. - Galaxy Z Fold 8 Ultra: Save up to $1,204 with an eligible trade-in. - Galaxy Z Fold 8: Save up to $1,204 with an eligible trade-in. - Galaxy S26: Save up to $708 with an eligible trade-in. - Galaxy S26 FE: Save up to $340 with an eligible trade-in. - Galaxy Z Flip 8: Save up to $738 with an eligible trade-in. A few promotions pair some of Samsung’s new smartphones and tablets with Galaxy Buds. Check ’em out below: - Galaxy S26 512GB Silver Shadow + Galaxy Buds 4 Black: $1,499.99 (save $429.99). - Galaxy S26 512GB Pink Gold + Galaxy Buds 4 Pro Pink Gold: $1,599.99 (save $409.99). - Galaxy Flip 8 512GB Cream + Galaxy Buds 4 Pro White: $1,729.99 (save $429.99). - Galaxy S26U 1TB Black + Galaxy Buds 4 Pro: $2,499.99 (save $679.99). - Galaxy Tab S12+ Grey + Galaxy Buds 4 Black: $1,499.99 (save $400). - Galaxy Tab S10+ Grey + Galaxy Buds 4 Black: $1,349.99 (save $400). Beyond bundles, Samsung is also offering standalone discounts on tablets, wearables, and laptops: - Select Galaxy Tab S12 Series: Save up to $940 with an eligible trade-in. - Select Galaxy Tab S12 Series: Save up to 15% with an eligible purchase. - Select Galaxy Watch: Save up to $150. - Select Galaxy Book 6 series: Save up to $400. - Select Galaxy Tab S11: Save up to $250. - Select Galaxy Buds Series: Save up to $75. Find all of Samsung Canada’s Boxing Week deals here. You can also find other noteworthy carrier, gadget, and gaming deals within our dedicated roundup.",
@@ -55,9 +55,11 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-26T18:53:17.408046+00:00",
       "approvedAt": "2026-12-26T18:53:14.160861+00:00",
-      "publishAt": "2026-12-26T18:53:14.160861+00:00"
+      "publishAt": "2026-12-26T18:53:14.160861+00:00",
+      "slug": "samsung-canada-launches-major-boxing-day-hardware-and-trade-in-promoti-1e7df8f2afcd",
+      "image": "https://revenueinfotech.com/country/canada/images/1e7df8f2afcd5795e61111cc.svg"
     },
     {
       "creator": "Editor",
