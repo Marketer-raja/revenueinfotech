@@ -36,7 +36,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Walmart Boxing Day deals: save on everything from AirPods to robot vacuums Canada Canadian technology news",
       "researchContent": "Walmart Canada’s Boxing Day deals are live now, and there’s a lot worth picking up if you’re in the market for new tech. The retailer’s promotion runs until December 30, giving you a few more days to browse and secure discounts on phones, tablets, wearables, gaming accessories, and a lot more. The promotion includes notable discounts on Apple’s tech, including the Apple Watch Series 11, AirPods 5, AirTags, and more. We’ve rounded up several of the retailer’s most noteworthy tech deals below: Apple: - AirPods 5 with Wireless Charging Case: $169 (regularly $199.98) - Apple Pencil (USB-C): $94 (regularly $109) - Apple AirTag 4-pack: $109 (regularly $129) - Apple Watch Series 11 GPS 42mm Jet Black: $319 (regularly $549) Google: - Google Fitbit Inspire 3 Fitness Tracker Black: $99.98 (regularly $129.94) - Google Fitbit Charge 6 Advanced: $169.94 (regularly $219.98) - Google Fitbit Sense 2 Smartwatch: $219.94 (regularly $329.98) - Google Fitbit Versa 4 Fitness Smartwatch: $209.94 (regularly $259.98) - Google Nest Audio: $149.99 (regularly $189.99) JBL: - JBL Vibe Beam 2 wireless earbuds: $49.98 (regularly $99.98) - JBL Go 5: $49.98 (regularly $79.98) - JBL Clip 5: $69.98 (regularly $99.98) - JBL Flip 7: $139.98 (regularly $189.98) - JBL Xtreme 5: $319.98 (regularly $469.98) - JBL Boombox 4: $399.98 (regularly $629.98) Other noteworthy discounts: - Samsung Galaxy Tab S10 Lite (128GB): $399.98 (regularly $579.98) - Sony WH-CH720N wireless headphones: $99.99 (regularly $249.99) - Nex Playground: $319.96 (regularly $399.96) - Philips 65-inch 4K UHD QLED: $528 (regularly $648) - LG 65-Inch QNED73B Mini-LED 4K UHD Smart TV: $628 (regularly $698) - Roborock Qrevo Curv robot vacuum and mop: $799.99 (regularly $2,099.99) - Roborock Qrevo 2 ProX robot vacuum and mop: $699.99 (regularly $1,299.99) - Ecovacs Deebot N10 Max+ robot vacuum and mop: $179.99 (regularly $299.99) Find all of Walmart Canada’s Boxing Week deals here. You can also find other noteworthy carrier, gadget, and gaming deals within our dedicated roundup.",
@@ -55,9 +55,11 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-27T08:23:17.912024+00:00",
       "approvedAt": "2026-12-27T08:23:13.808484+00:00",
-      "publishAt": "2026-12-27T08:23:13.808484+00:00"
+      "publishAt": "2026-12-27T08:23:13.808484+00:00",
+      "slug": "walmart-canada-launches-boxing-day-tech-deals-featuring-apple-google-a-caa7279ff62a",
+      "image": "https://revenueinfotech.com/country/canada/images/caa7279ff62a0cbf57007cf8.svg"
     },
     {
       "creator": "Karandeep Oberoi",
