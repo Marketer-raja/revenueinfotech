@@ -36,7 +36,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Half of Canada’s Tech Professionals Plan to Look for a New Job in 2027 Canada Canadian technology news",
       "researchContent": "Tech professionals in Canada are heading into 2027 with one eye on the exit, according to new research from Robert Half. Half of the tech professionals surveyed plan to look for a new job during the first half of the year, compared with one in three professionals overall. TechTalent.ca reported similar restlessness in June, when nearly half of professionals planned to look for work in 2026. The overall figure has cooled since then, but tech has not. Millennials and Gen Z workers are the next most likely to search, at 38% and 36% respectively, in a survey of more than 1,200 professionals in Canada conducted in November. Among those planning to look, 51% cited a lack of career growth, while 43% felt underpaid and 33% were concerned about job security. “Professionals want to feel they’re progressing in their careers and have opportunities to continue developing their skills,” says Koula Vasilopoulos, senior managing director for Canada and South America at Robert Half. “When opportunities for growth become limited or job security becomes a concern with their current employer, they may begin exploring what other companies have to offer,” she stated. Respondents do not expect the search to be easy, with 94% describing it as challenging. Increased competition was cited by 63%, followed by AI-generated assessments and interviews at 47%, lengthy hiring processes at 45%, and scam recruiters promoting fake jobs at 32%. Nearly half of respondents, 48%, say they use AI tools for resumes, applications, or interview preparation. Others are developing new skills before applying (43%), applying to more jobs (40%), or seeking a referral before applying (39%). “It’s important for job seekers to be intentional about how they approach their search,” Vasilopoulos offers. “Rather than focusing solely on the number of applications they submit, professionals should target opportunities that align with their skills and experience, demonstrate what makes them stand out and invest time in building professional relationships that can open doors to new opportunities.” Recent pay data from ADP Canada also favours job-changers over employees who stay put. Median annual base pay rose 3.0% year-over-year in November for job-stayers in Canada, according to ADP Research, while job-changers saw base pay climb 5.7%. Gross pay rose 4.6% for stayers and 10.6% for changers across roughly 1.6 million Canadian workers in ADP’s payroll data. The full survey is available from Robert Half.",
@@ -55,9 +55,11 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-28T16:41:30.158148+00:00",
       "approvedAt": "2026-12-28T16:33:10.555608+00:00",
-      "publishAt": "2026-12-28T16:33:10.555608+00:00"
+      "publishAt": "2026-12-28T16:33:10.555608+00:00",
+      "slug": "half-of-canadian-tech-professionals-plan-to-seek-new-jobs-in-early-202-c8a68a8eb011",
+      "image": "https://revenueinfotech.com/country/canada/images/c8a68a8eb011c216148a9156.svg"
     },
     {
       "creator": "Techtalent.ca Newsdesk",
