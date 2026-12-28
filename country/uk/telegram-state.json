@@ -163,5 +163,19 @@
     "f0e2404461c84aa2d7e1db09"
   ],
   "rejectedIds": [],
-  "activeBatch": null
+  "activeBatch": {
+    "id": "b7b159f8607f4dea3af8c433",
+    "ids": [
+      "410e6163f77918a695458f31",
+      "c9301c9c463be68afd2e3a82",
+      "e8798151830f2f1b1be8c80d"
+    ],
+    "fingerprints": {
+      "410e6163f77918a695458f31": "9656e6ad8c7ad9fe3078d85932dc707f7e2a8e5fd6d8a9f8db1ca6579dd17216",
+      "c9301c9c463be68afd2e3a82": "795b8cf5fe89addcf28a28e6f87bdcfc40fe6215b6d6ebc8197300749f07c622",
+      "e8798151830f2f1b1be8c80d": "0edf4b3945589b12778d9557f3ba81821a2332c6f9a5ce957dcc2c6064c0e52a"
+    },
+    "sent": 0,
+    "ready": false
+  }
 }
