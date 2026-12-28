@@ -3804,15 +3804,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-28T16:30:30.848687+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-28T16:30:34.269922+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/410e6163f77918a695458f31.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-28T16:30:30.848687+00:00"
+      "publishAt": "2026-12-28T16:30:30.848687+00:00",
+      "slug": "former-mp-darren-jones-launches-ai-powered-apocalypse-app-amid-rising-410e6163f779"
     },
     {
       "id": "uk-97953781",
@@ -3847,15 +3848,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-28T16:30:30.848687+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-28T16:30:34.269922+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/c9301c9c463be68afd2e3a82.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-28T16:30:30.848687+00:00"
+      "publishAt": "2026-12-28T16:30:30.848687+00:00",
+      "slug": "ai-generated-cake-designs-put-uk-bakers-under-pressure-c9301c9c463b"
     },
     {
       "id": "uk-80db8f47",
@@ -3890,15 +3892,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-28T16:30:30.848687+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-28T16:30:34.269922+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/e8798151830f2f1b1be8c80d.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-28T16:30:30.848687+00:00"
+      "publishAt": "2026-12-28T16:30:30.848687+00:00",
+      "slug": "king-charles-cautions-against-ai-s-white-heat-in-christmas-address-e8798151830f"
     }
   ]
 }
