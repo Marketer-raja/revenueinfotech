@@ -3936,15 +3936,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-29T16:34:29.571460+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-29T16:34:35.131664+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/8ae73541b1f508c801419d8f.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-29T16:34:29.571460+00:00"
+      "publishAt": "2026-12-29T16:34:29.571460+00:00",
+      "slug": "ai-drives-massive-job-cuts-in-uk-recruitment-market-reed-ceo-warns-8ae73541b1f5"
     },
     {
       "id": "uk-f62a4094",
@@ -3979,15 +3980,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2026-12-29T16:34:29.571460+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2026-12-29T16:34:35.131664+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/cbb7695def924f4c57c6d333.svg",
       "imageUrl": "",
-      "publishAt": "2026-12-29T16:34:29.571460+00:00"
+      "publishAt": "2026-12-29T16:34:29.571460+00:00",
+      "slug": "2038-y2k-style-glitch-threatens-millions-of-uk-dtt-televisions-cbb7695def92"
     }
   ]
 }
