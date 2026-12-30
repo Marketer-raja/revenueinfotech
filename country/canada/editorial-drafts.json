@@ -37,7 +37,7 @@
       "duplicate": false,
       "researchValid": true,
       "researchStatus": "validated",
-      "status": "scheduled",
+      "status": "published",
       "isDuplicate": false,
       "researchQuery": "Google says hacker stole Gemini code in data breach Canada Canadian technology news",
       "researchContent": "Google has revealed that hackers have stolen code related to its Gemini AI assistant. In a blog post, the company confirmed that the breach took place on Dec. 24 and 25 and involved “a standalone cloud testing environment hosting Gemini models.” Per the company, the attacker was able to exploit a vulnerability in an employee credential, allowing them to obtain copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. As Google points out, these are two “widely available” AI models, making this breach particularly notable. With all of that said, Google stresses that there are “no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.” It adds that it hasn’t seen any evidence that the perpetrator was able to access other models, including unreleased, next-gen ones. For now, Google says its products and operations “continue to operate normally” as it works with law enforcement to investigate the breach. With the rise of AI, many companies have been hit with cyberattacks in recent months, including Interac, Indigo, and DoorDash. Even a non-profit like Canadian Blood Services had its appointment system taken down due to a breach, leading it to issue an appeal to Canadians for walk-in donations. Source: Google",
@@ -56,9 +56,11 @@
       "finishReason": "stop",
       "qualityPassed": true,
       "editorApproved": true,
-      "published": false,
+      "published": "2026-12-30T15:07:15.500096+00:00",
       "approvedAt": "2026-12-30T15:03:23.148673+00:00",
-      "publishAt": "2026-12-30T15:03:23.148673+00:00"
+      "publishAt": "2026-12-30T15:03:23.148673+00:00",
+      "slug": "google-confirms-theft-of-gemini-ai-code-following-holiday-data-breach-f1e37b910ffb",
+      "image": "https://revenueinfotech.com/country/canada/images/f1e37b910ffb9f3108238948.svg"
     },
     {
       "creator": "Jonathan Lamont",
