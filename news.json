@@ -1,6 +1,25 @@
 {
-  "updated": "2027-01-01T11:27:51.118Z",
+  "updated": "2027-01-01T11:48:26.090Z",
   "items": [
+    {
+      "id": "n8n-1798804106090-0",
+      "title": "AI-Powered Autonomous Pentesting Becomes Critical in Enterprise Security",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "thehackernews.com",
+      "published": "2027-01-01T11:48:22.983Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Technology",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "AI-Powered Autonomous Pentesting Becomes Critical in Enterprise Security",
+        "summary": "As AI labs transform vulnerability discovery methods, autonomous penetration testing is increasingly adopted by enterprises. This shift aims to address the gap between annual tests and rapid changes in digital environments.",
+        "articleBody": "Over recent years, advancements in artificial intelligence (AI) have significantly altered how vulnerabilities are discovered and managed within enterprise security strategies. One key development has been the rise of autonomous penetration testing—a method that leverages AI agents for continuous assessment without human intervention.\n\nAccording to data from Verizon's 2026 Data Breach Investigations Report, only 26% of known exploited vulnerabilities were remediated last year, marking a decline compared to previous years. Annual or quarterly manual assessments can no longer keep pace with the frequency of new application updates, infrastructure modifications, and newly disclosed vulnerabilities. This gap highlights the need for more frequent automated tests capable of keeping up with rapid changes in digital environments.\n\nThe adoption of AI-powered pentesting is expected to accelerate further into 2027 as organizations seek ways to validate findings, prioritize critical issues, and ensure that security teams are addressing exploitable vulnerabilities effectively rather than merely discovering them.",
+        "verificationNotes": "Information provided by the source content was accurate and relevant without any contradictions.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798802871118-0",
       "title": "U.S. Cybersecurity Agency Orders Patching of Newly Exploited Security Flaw in HaloPSA Platform",
