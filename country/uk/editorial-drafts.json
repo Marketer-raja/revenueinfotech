@@ -4024,15 +4024,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2027-01-01T08:44:39.725375+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2027-01-01T08:44:44.590594+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/d7cba276b8b54524360a9e9f.svg",
       "imageUrl": "",
-      "publishAt": "2027-01-01T08:44:39.725375+00:00"
+      "publishAt": "2027-01-01T08:44:39.725375+00:00",
+      "slug": "mp-warns-uk-datacentre-boom-could-hit-economy-and-climate-goals-d7cba276b8b5"
     },
     {
       "id": "uk-88254fa7",
@@ -4067,15 +4068,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2027-01-01T08:44:39.725375+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2027-01-01T08:44:44.590594+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/699f7eb67057f44137a81b9a.svg",
       "imageUrl": "",
-      "publishAt": "2027-01-01T08:44:39.725375+00:00"
+      "publishAt": "2027-01-01T08:44:39.725375+00:00",
+      "slug": "uk-markets-eye-2027-growth-amid-ai-rate-hikes-and-political-uncertaint-699f7eb67057"
     },
     {
       "id": "uk-5f0b61dd",
@@ -4110,15 +4112,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2027-01-01T08:44:39.725375+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2027-01-01T08:44:44.590594+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/ac57e892eaacadb2c3173df7.svg",
       "imageUrl": "",
-      "publishAt": "2027-01-01T08:44:39.725375+00:00"
+      "publishAt": "2027-01-01T08:44:39.725375+00:00",
+      "slug": "ncsc-urges-uk-organisations-to-accelerate-post-quantum-cryptography-mi-ac57e892eaac"
     },
     {
       "id": "uk-cc781ab2",
@@ -4153,15 +4156,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2027-01-01T08:44:39.725375+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2027-01-01T08:44:44.590594+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/5c312da4843bc0b61a35a4e9.svg",
       "imageUrl": "",
-      "publishAt": "2027-01-01T08:44:39.725375+00:00"
+      "publishAt": "2027-01-01T08:44:39.725375+00:00",
+      "slug": "uk-to-lead-global-ai-safety-efforts-amid-rising-cyber-attack-concerns-5c312da4843b"
     },
     {
       "id": "uk-760a85d0",
@@ -4196,15 +4200,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2027-01-01T08:44:39.725375+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2027-01-01T08:44:44.590594+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/3a2dc8feb79ff566cb9401b6.svg",
       "imageUrl": "",
-      "publishAt": "2027-01-01T08:44:39.725375+00:00"
+      "publishAt": "2027-01-01T08:44:39.725375+00:00",
+      "slug": "ai-agents-threaten-to-automate-disinformation-campaigns-warn-uk-resear-3a2dc8feb79f"
     }
   ]
 }
