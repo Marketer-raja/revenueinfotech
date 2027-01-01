@@ -1,6 +1,25 @@
 {
-  "updated": "2027-01-01T11:21:40.575Z",
+  "updated": "2027-01-01T11:27:51.118Z",
   "items": [
+    {
+      "id": "n8n-1798802871118-0",
+      "title": "U.S. Cybersecurity Agency Orders Patching of Newly Exploited Security Flaw in HaloPSA Platform",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "thehackernews.com",
+      "published": "2027-01-01T11:27:49.068Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "U.S. Cybersecurity Agency Orders Patching of Newly Exploited Security Flaw in HaloPSA Platform",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added a newly patched security flaw to its Known Exploited Vulnerabilities catalog, requiring federal agencies to apply fixes by January 3, 2027.",
+        "articleBody": "In response to ongoing exploitation attempts on the HaloPSA platform, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) has taken action by adding CVE-2026-160777—referred to as Halo2Shell—to its list of known exploited vulnerabilities. This move mandates that all affected entities must address this critical issue promptly.\n\nAccording to CISA's advisory, the vulnerability in question is an authentication bypass using an alternate path or channel within the /api/Tickets endpoint. An unauthenticated attacker can leverage it to execute SQL operations with database login privileges, enabling them to create administrator API applications, reset passwords, and delete tickets. The severity level for this flaw was rated at a CVSS v4 score of 9.3, indicating high risk.\n\nBritish software company Halo Service Solutions has acknowledged detecting exploitation attempts against some self-hosted instances prior to public disclosure. They have advised customers running such versions to take their instance offline immediately while updating to specific stable (2.250.115) and beta (2.264.9) releases released earlier in the year.",
+        "verificationNotes": "The information is based on official statements from CISA and Halo Service Solutions as well as reports by threat intelligence firm Lupovis.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798802500575-1",
       "title": "Zapier Discloses Security Incident Involving Customer Records",
