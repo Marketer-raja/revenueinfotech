@@ -3,6 +3,7 @@ import json, re, os
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from generate_news_images import ensure_image
+from ai_images import add_ai_images
 ROOT = Path(__file__).resolve().parent.parent
 
 def parse(value):
@@ -50,6 +51,7 @@ def main():
                 break
     published = sorted((i for i in data['items'] if approved(i)), key=lambda i: parse(i.get('published')) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
     images = sum(ensure_image(i, ROOT) for i in published)
+        images += add_ai_images(published, ROOT)
     # Keep older legacy articles, but remove competing hero/brief assignments.
     sections_changed = False
     if published:
