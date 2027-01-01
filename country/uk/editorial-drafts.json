@@ -4244,15 +4244,16 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "approvedAt": "2027-01-01T09:06:31.662213+00:00",
       "rejectedAt": null,
-      "published": false,
+      "published": "2027-01-01T09:06:34.825183+00:00",
       "telegramNotified": false,
-      "image": "",
+      "image": "https://revenueinfotech.com/country/uk/images/1d2f7f1267390e4ccf7c655a.svg",
       "imageUrl": "",
-      "publishAt": "2027-01-01T09:06:31.662213+00:00"
+      "publishAt": "2027-01-01T09:06:31.662213+00:00",
+      "slug": "computacenter-s-ai-driven-surge-highlights-uk-hardware-demand-1d2f7f126739"
     }
   ]
 }
