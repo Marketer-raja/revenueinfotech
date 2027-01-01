@@ -4244,14 +4244,15 @@
       "qualityPassed": true,
       "qualityStatus": "passed",
       "readyForEditorialReview": true,
-      "status": "draft",
-      "editorApproved": false,
-      "approvedAt": null,
+      "status": "scheduled",
+      "editorApproved": true,
+      "approvedAt": "2027-01-01T09:06:31.662213+00:00",
       "rejectedAt": null,
       "published": false,
       "telegramNotified": false,
       "image": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "publishAt": "2027-01-01T09:06:31.662213+00:00"
     }
   ]
 }
