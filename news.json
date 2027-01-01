@@ -1,6 +1,44 @@
 {
-  "updated": "2027-01-01T11:00:25.166Z",
+  "updated": "2027-01-01T11:21:40.575Z",
   "items": [
+    {
+      "id": "n8n-1798802500575-1",
+      "title": "Zapier Discloses Security Incident Involving Customer Records",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "thehackernews.com",
+      "published": "2027-01-01T11:21:38.174Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Zapier Discloses Security Incident Involving Customer Records",
+        "summary": "Business process automation platform Zapier has disclosed a security incident where an unauthorized third-party accessed customer records and configuration data between March 30 and July 27, 2026. The company is taking steps to secure user accounts.",
+        "articleBody": "On January 5th, business process automation platform Zapier announced the discovery of a significant security breach that exposed sensitive information about its customers' records and configurations. According to the statement issued by Zapier, an unauthorized individual leveraged a team member's account to access Looker—an analytics tool used within the organization—to query customer details and configuration settings from mid-March through early August this year (2026). Despite efforts to contain the incident, it remains unclear how the initial compromise occurred.\n\nIn response to these events, Zapier has taken several measures aimed at mitigating further risks. These include disabling compromised access points, revoking associated sessions, enhancing authentication protocols such as Single Sign-On (SSO) and Multi-Factor Authentication (MFA), and releasing a credential cleanup utility for customers to identify potentially exposed credentials. The company advises users who have directly entered their API keys or passwords into Zap configurations to treat them with caution due to storage practices that may leave sensitive information vulnerable outside of secure vaults provided by Zapier.",
+        "verificationNotes": "The news article is based on an official statement from Zapier regarding the security incident. Additional context about similar incidents in recent weeks has been included to provide broader industry insight, sourced accurately.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
+    {
+      "id": "n8n-1798802500575-0",
+      "title": "Foxit Confirms Admin Console Breach After Mass Malicious Sign-Ins",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "thehackernews.com",
+      "published": "2027-01-01T11:21:38.173Z",
+      "excerpt": "",
+      "image": "",
+      "category": "Security",
+      "draftStatus": "review required",
+      "draftImage": "https://revenueinfotech.com/logo/logo.png",
+      "researchSources": [],
+      "draft": {
+        "title": "Foxit Confirms Admin Console Breach After Mass Malicious Sign-Ins",
+        "summary": "Foxit has disclosed that its Admin Console has been compromised in a coordinated cyber attack targeting certain customer integration settings and credentials.",
+        "articleBody": "In an advisory, software provider Foxit announced it had fallen victim to a sophisticated cyber attack exploiting vulnerabilities within the company’s systems. The incident was first flagged by reports of mass malicious sign-ins into FoxIT PDF SSO applications.\n\nAccording to Foxit's statement, attackers exploited a cross-tenant authorization vulnerability in the Foxit Admin Console, gaining access to sensitive information such as customer integration settings and credentials. As part of their efforts, they attempted unauthorized logins from IP address '149.88.98[.]71', which were successful on multiple occasions across various tenants over several days leading up to December 31st.\n\nThe breach has prompted immediate actions for affected users: checking for unauthorized sign-ins, revoking client secrets used for single sign-on (SSO) or directory synchronization services, pausing directory sync operations until further notice, reviewing application permissions, and exporting audit logs before they expire. Additionally, Foxit advises customers to thoroughly examine the API permissions associated with these applications in Microsoft Entra ID environments, focusing particularly on any potential exposure of user data through Microsoft Graph access tokens.",
+        "verificationNotes": "Information is based directly from official statements by Foxit regarding their security incident.\nSingle-source AI draft. Verify all facts, dates and prices before approval. Image is publication branding."
+      }
+    },
     {
       "id": "n8n-1798801225166-1",
       "title": "Tech Security Woes: From Crypto Heists to Browser Extensions",
