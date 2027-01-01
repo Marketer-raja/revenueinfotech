@@ -34,11 +34,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL3lvdXItaXQtbmV3cy9ob21lLWl0L21ldGEtcmVjYWxscy1maXZlLXNtYXJ0LWdsYXNzZXMtbW9kZWxzLWluLWF1c3RyYWxpYS1vdmVyLWJ1cm4tcmlzay1hbmQtdGhlLWZpeC1pcy1zb2Z0d2FyZS10aGF0LXN3aXRjaGVzLXRoZW0tb2Zm",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2027-01-01T07:30:45.983Z",
       "approvedAt": "2027-01-01T07:33:48.916625+00:00",
-      "publishAt": "2027-01-01T07:33:48.916625+00:00"
+      "publishAt": "2027-01-01T07:33:48.916625+00:00",
+      "published": "2027-01-01T07:33:52.196150+00:00",
+      "slug": "meta-recalls-five-smart-glasses-models-in-australia-over-burn-risks-979691547dc5",
+      "image": "https://revenueinfotech.com/country/australia/images/979691547dc51f759ffa4042.svg"
     },
     {
       "title": "Artificial Intelligence Delivers Mixed Results for Australian Apartment Owners",
@@ -74,11 +77,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS9haS1wcm92ZXMtdG8tYmUtYS1taXhlZC1ibGVzc2luZy1mb3ItYXVzdHJhbGlhLXMtaGlnaC1yaXNlLWFwYXJ0bWVudC1vd25lcnMtY2hyaXMtZ3JpZmZpdGg",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2027-01-01T07:30:45.982Z",
       "approvedAt": "2027-01-01T07:33:48.916625+00:00",
-      "publishAt": "2027-01-01T07:33:48.916625+00:00"
+      "publishAt": "2027-01-01T07:33:48.916625+00:00",
+      "published": "2027-01-01T07:33:52.196150+00:00",
+      "slug": "artificial-intelligence-delivers-mixed-results-for-australian-apartmen-d225d736695c",
+      "image": "https://revenueinfotech.com/country/australia/images/d225d736695c73cec69866b3.svg"
     },
     {
       "title": "Australian iPhones Targeted by Web-Based Exploit Kits Exploiting Unpatched Flaws",
@@ -114,11 +120,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3Mvc2VjdXJpdHkvY3JpbWluYWxzLWFyZS1pbmZlY3Rpbmctb2xkLWlwaG9uZXMtdGhyb3VnaC1ldmVyeWRheS13ZWJzaXRlcy1hbmQtdGhlLWZpeC1pcy1hbHJlYWR5LXdhaXRpbmctaW4teW91ci1zZXR0aW5ncy1hcHA",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2027-01-01T07:30:45.982Z",
       "approvedAt": "2027-01-01T07:33:48.916625+00:00",
-      "publishAt": "2027-01-01T07:33:48.916625+00:00"
+      "publishAt": "2027-01-01T07:33:48.916625+00:00",
+      "published": "2027-01-01T07:33:52.196150+00:00",
+      "slug": "australian-iphones-targeted-by-web-based-exploit-kits-exploiting-unpat-790d18ad4820",
+      "image": "https://revenueinfotech.com/country/australia/images/790d18ad482048b9124836dd.svg"
     },
     {
       "title": "PlayStation Australian Privacy Policy Updates Allow AI Training Without Opt-Out Switch",
@@ -154,11 +163,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9pdHdpcmUuY29tL2J1c2luZXNzLWl0LW5ld3MvZGF0YS9zb255LXNheXMtaXQtY2FuLXRyYWluLWFpLW9uLXlvdXItcGxheXN0YXRpb24tbGlmZS1hbmQtYXVzdHJhbGlhbnMtZG9udC1nZXQtYW4tb2ZmLXN3aXRjaA",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2027-01-01T07:30:45.982Z",
       "approvedAt": "2027-01-01T07:33:48.916625+00:00",
-      "publishAt": "2027-01-01T07:33:48.916625+00:00"
+      "publishAt": "2027-01-01T07:33:48.916625+00:00",
+      "published": "2027-01-01T07:33:52.196150+00:00",
+      "slug": "playstation-australian-privacy-policy-updates-allow-ai-training-withou-b89ace0835d5",
+      "image": "https://revenueinfotech.com/country/australia/images/b89ace0835d551f3c30740f6.svg"
     },
     {
       "title": "Limestone Coast Conservation Project Combines Indigenous Knowledge with Artificial Intelligence",
@@ -194,11 +206,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvZ2VuZXJhbC9hbmNpZW50LWluZGlnZW5vdXMtc2Vhc29uYWwta25vd2xlZGdlLWNvbWJpbmVkLXdpdGgtbW9kZXJuLWFpLWluLw",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2027-01-01T07:30:45.982Z",
       "approvedAt": "2027-01-01T07:33:48.916625+00:00",
-      "publishAt": "2027-01-01T07:33:48.916625+00:00"
+      "publishAt": "2027-01-01T07:33:48.916625+00:00",
+      "published": "2027-01-01T07:33:52.196150+00:00",
+      "slug": "limestone-coast-conservation-project-combines-indigenous-knowledge-wit-2be8a39221b7",
+      "image": "https://revenueinfotech.com/country/australia/images/2be8a39221b75ceb9af56cb8.svg"
     },
     {
       "title": "Peter Alexander and Smiggle Confirm Customer Data Breach",
@@ -234,11 +249,14 @@
       "aiModel": "gemini-3.5-flash-lite",
       "qualityPassed": true,
       "id": "aHR0cHM6Ly9mZWRlcmFsbmV3cy5jb20uYXUvdGVjaC9wZXRlci1hbGV4YW5kZXItYW5kLXNtaWdnbGUtY29uZmlybS1jdXN0b21lci1kYXRhLXN0b2xlbi1pbi1jeWJlci8",
-      "status": "scheduled",
+      "status": "published",
       "editorApproved": true,
       "createdAt": "2027-01-01T07:30:45.982Z",
       "approvedAt": "2027-01-01T07:33:48.916625+00:00",
-      "publishAt": "2027-01-01T07:33:48.916625+00:00"
+      "publishAt": "2027-01-01T07:33:48.916625+00:00",
+      "published": "2027-01-01T07:33:52.196150+00:00",
+      "slug": "peter-alexander-and-smiggle-confirm-customer-data-breach-e2fdb40f5d1d",
+      "image": "https://revenueinfotech.com/country/australia/images/e2fdb40f5d1d2b0a65b4d5a3.svg"
     },
     {
       "title": "Australia Pursues Middle Power Coalitions to Shape Global Artificial Intelligence Rules",
