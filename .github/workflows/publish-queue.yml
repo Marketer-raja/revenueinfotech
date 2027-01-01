@@ -25,8 +25,9 @@ jobs:
       - name: Release up to ten approved articles and build pages
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}                  
         run: |
+          python3 -m pip install --user --break-system-packages pillow==11.3.0
           python3 scripts/publish_scheduled.py
           if ! git diff --quiet -- home-news.json; then python3 scripts/build_articles.py; fi
        
